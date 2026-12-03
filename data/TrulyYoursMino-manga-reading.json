@@ -4,8 +4,8 @@
       "id": 183650,
       "title": "A Regressor's Tale of Cultivation",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/manga/1/328866.jpg",
-        "large": "https://cdn.myanimelist.net/images/manga/1/328866l.jpg"
+        "medium": "https://cdn.myanimelist.net/images/manga/1/328866.webp",
+        "large": "https://cdn.myanimelist.net/images/manga/1/328866l.webp"
       },
       "alternative_titles": {
         "synonyms": [
@@ -40,8 +40,8 @@
       "num_chapters": 0,
       "start_date": "2025-06-19",
       "mean": 8.06,
-      "rank": 759,
-      "popularity": 4386,
+      "rank": 749,
+      "popularity": 4377,
       "nsfw": "white",
       "media_type": "manhwa",
       "status": "currently_publishing"
@@ -58,11 +58,63 @@
   },
   {
     "node": {
+      "id": 172750,
+      "title": "Absolute Regression",
+      "main_picture": {
+        "medium": "https://cdn.myanimelist.net/images/manga/2/308267.jpg",
+        "large": "https://cdn.myanimelist.net/images/manga/2/308267l.jpg"
+      },
+      "alternative_titles": {
+        "synonyms": [
+          "Jeoldae Hoegwi"
+        ],
+        "en": "Absolute Regression",
+        "ja": "절대회귀"
+      },
+      "genres": [
+        {
+          "id": 1,
+          "name": "Action"
+        },
+        {
+          "id": 10,
+          "name": "Fantasy"
+        },
+        {
+          "id": 17,
+          "name": "Martial Arts"
+        },
+        {
+          "id": 79,
+          "name": "Time Travel"
+        }
+      ],
+      "synopsis": "The past has changed, but like a fiery comet, he still comes. Mugi Hwa, the one without equal, slashed through Murim's skies with his sword, toppling every lord who dared to face him—even Cheonma, Mugeuk Geom's father. But Mugeuk didn't accept defeat. Instead, he turned to the forbidden: a time-bending ritual that hurled him into his own past. Now, retracing his steps, he races against the clock until Mugi emerges once again. But this time, it's not just about power, but mending old wounds and forging new bonds to unite his people and prepare for the bloodtide to come.\n\n(Source: Webtoon Entertainment)",
+      "num_chapters": 0,
+      "start_date": "2024-07-29",
+      "mean": 8.18,
+      "rank": 532,
+      "popularity": 1368,
+      "nsfw": "white",
+      "media_type": "manhwa",
+      "status": "currently_publishing"
+    },
+    "list_status": {
+      "status": "reading",
+      "is_rereading": false,
+      "num_volumes_read": 0,
+      "num_chapters_read": 17,
+      "score": 0,
+      "updated_at": "2026-12-02T13:18:19+00:00"
+    }
+  },
+  {
+    "node": {
       "id": 170974,
       "title": "Blink Master of the Magic Academy",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/manga/2/303869.jpg",
-        "large": "https://cdn.myanimelist.net/images/manga/2/303869l.jpg"
+        "medium": "https://cdn.myanimelist.net/images/manga/2/303869.webp",
+        "large": "https://cdn.myanimelist.net/images/manga/2/303869l.webp"
       },
       "alternative_titles": {
         "synonyms": [
@@ -100,7 +152,7 @@
       "num_chapters": 0,
       "start_date": "2024-06-08",
       "mean": 7.59,
-      "rank": 2626,
+      "rank": 2670,
       "popularity": 1146,
       "nsfw": "white",
       "media_type": "manhwa",
@@ -121,8 +173,8 @@
       "id": 147847,
       "title": "Descended from Divinity",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/manga/1/262444.jpg",
-        "large": "https://cdn.myanimelist.net/images/manga/1/262444l.jpg"
+        "medium": "https://cdn.myanimelist.net/images/manga/1/262444.webp",
+        "large": "https://cdn.myanimelist.net/images/manga/1/262444l.webp"
       },
       "alternative_titles": {
         "synonyms": [
@@ -150,7 +202,7 @@
       "num_chapters": 0,
       "start_date": "2021-06-14",
       "mean": 7.69,
-      "rank": 2031,
+      "rank": 2032,
       "popularity": 1256,
       "nsfw": "white",
       "media_type": "manhwa",
@@ -171,8 +223,8 @@
       "id": 147317,
       "title": "Lout of Count's Family",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/manga/2/261316.webp",
-        "large": "https://cdn.myanimelist.net/images/manga/2/261316l.webp"
+        "medium": "https://cdn.myanimelist.net/images/manga/2/261316.jpg",
+        "large": "https://cdn.myanimelist.net/images/manga/2/261316l.jpg"
       },
       "alternative_titles": {
         "synonyms": [
@@ -200,7 +252,7 @@
       "num_chapters": 0,
       "start_date": "2020-08-31",
       "mean": 7.76,
-      "rank": 1669,
+      "rank": 1671,
       "popularity": 580,
       "nsfw": "white",
       "media_type": "manhwa",
@@ -246,7 +298,7 @@
       "start_date": "2023-11-29",
       "mean": 7.74,
       "rank": 1756,
-      "popularity": 2273,
+      "popularity": 2269,
       "nsfw": "white",
       "media_type": "manhwa",
       "status": "currently_publishing"
@@ -293,7 +345,7 @@
       "num_chapters": 0,
       "start_date": "2023-10-07",
       "mean": 7.09,
-      "rank": 8393,
+      "rank": 8397,
       "popularity": 3320,
       "nsfw": "white",
       "media_type": "manhwa",
@@ -348,8 +400,8 @@
       "start_date": "2022-03-27",
       "end_date": "2025-12-04",
       "mean": 7.44,
-      "rank": 3765,
-      "popularity": 2120,
+      "rank": 3766,
+      "popularity": 2118,
       "nsfw": "white",
       "media_type": "manhwa",
       "status": "discontinued"
@@ -405,8 +457,8 @@
       "num_chapters": 0,
       "start_date": "2023-08-29",
       "mean": 6.56,
-      "rank": 17571,
-      "popularity": 4675,
+      "rank": 17488,
+      "popularity": 4671,
       "nsfw": "white",
       "media_type": "manhwa",
       "status": "currently_publishing"
@@ -447,7 +499,7 @@
       "num_chapters": 0,
       "start_date": "2013-08-22",
       "mean": 7.91,
-      "rank": 1113,
+      "rank": 1114,
       "popularity": 413,
       "nsfw": "white",
       "media_type": "light_novel",
@@ -500,7 +552,7 @@
       "start_date": "2023-12-28",
       "mean": 8.26,
       "rank": 414,
-      "popularity": 644,
+      "popularity": 643,
       "nsfw": "white",
       "media_type": "manhwa",
       "status": "currently_publishing"
@@ -548,7 +600,7 @@
       "num_chapters": 0,
       "start_date": "2021-03-05",
       "mean": 7.2,
-      "rank": 6604,
+      "rank": 6606,
       "popularity": 1092,
       "nsfw": "white",
       "media_type": "manhwa",
@@ -598,7 +650,7 @@
       "num_chapters": 0,
       "start_date": "2022-12-30",
       "mean": 7.83,
-      "rank": 1390,
+      "rank": 1424,
       "popularity": 490,
       "nsfw": "white",
       "media_type": "manhwa",
@@ -700,9 +752,9 @@
       "synopsis": "In the Age of Catastrophe, five heroes saved the world from a primordial evil. One of the heroes, now reborn as Leo Plove, is excited to revisit his glorious past—only to find his name erased from history. Determined to uncover the truth, he joins Lumerne, a hero military academy, unaware he's about to discover dark secrets surrounding his reincarnation. Why are his past records hidden, and who wants to keep them that way? Will Leo be able to set things right and reclaim the credit he deserves?\n\n(Source: Tapas Media)",
       "num_chapters": 0,
       "start_date": "2024-12-28",
-      "mean": 7.18,
-      "rank": 6917,
-      "popularity": 2729,
+      "mean": 7.17,
+      "rank": 7185,
+      "popularity": 2712,
       "nsfw": "white",
       "media_type": "manhwa",
       "status": "currently_publishing"
@@ -722,8 +774,8 @@
       "id": 147536,
       "title": "The Legendary Moonlight Sculptor",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/manga/1/261859.webp",
-        "large": "https://cdn.myanimelist.net/images/manga/1/261859l.webp"
+        "medium": "https://cdn.myanimelist.net/images/manga/1/261859.jpg",
+        "large": "https://cdn.myanimelist.net/images/manga/1/261859l.jpg"
       },
       "alternative_titles": {
         "synonyms": [
@@ -755,8 +807,8 @@
       "start_date": "2015-02-16",
       "end_date": "2020-11-30",
       "mean": 7.49,
-      "rank": 3393,
-      "popularity": 2301,
+      "rank": 3394,
+      "popularity": 2300,
       "nsfw": "white",
       "media_type": "manhwa",
       "status": "on_hiatus"
@@ -775,8 +827,8 @@
       "id": 122663,
       "title": "Tower of God",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/manga/2/223694.webp",
-        "large": "https://cdn.myanimelist.net/images/manga/2/223694l.webp"
+        "medium": "https://cdn.myanimelist.net/images/manga/2/223694.jpg",
+        "large": "https://cdn.myanimelist.net/images/manga/2/223694l.jpg"
       },
       "alternative_titles": {
         "synonyms": [
@@ -811,7 +863,7 @@
       "num_chapters": 0,
       "start_date": "2010-07-05",
       "mean": 8.33,
-      "rank": 333,
+      "rank": 332,
       "popularity": 43,
       "nsfw": "white",
       "media_type": "manhwa",
