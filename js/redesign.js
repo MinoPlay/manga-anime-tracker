@@ -67,6 +67,13 @@
     const e=state.entries.find(x=>String(x.id)===String(id));if(!e)return;state.selected=e;
     const t=Number(e.type==='manga'?e.chapters:e.episodes)||0,p=progressOf(e);
     $('#detail-content').innerHTML='<div class="detail-hero"><img src="'+esc(image(e))+'" alt="" onerror="this.style.opacity=.15"><div><div class="eyebrow">'+esc(e.type.toUpperCase())+' · MAL '+esc(e.malId||'—')+'</div><h2 id="detail-title">'+esc(e.title)+'</h2><p>'+esc(e.englishTitle||e.alternative_titles_en||'')+'</p><div class="detail-tags">'+(e.genres||[]).slice(0,4).map(g=>'<span>'+esc(typeof g==='string'?g:g.name)+'</span>').join('')+'</div></div></div><div class="detail-form"><label class="field-label">Status<select id="edit-status"><option value="watching">In progress</option><option value="plan-to-watch">Plan to watch</option><option value="completed">Completed</option><option value="dropped">Dropped</option><option value="on_hold">On hold</option></select></label><label class="field-label">Your rating (0–10)<input id="edit-score" type="number" min="0" max="10" step="1" value="'+esc(e.userScore||0)+'"></label></div><div class="detail-progress"><div class="detail-progress-top"><span>Progress · '+(e.type==='manga'?'Chapters':'Episodes')+'</span><b id="progress-value">'+p+(t?' / '+t:'')+'</b></div><input id="edit-progress" type="range" min="0" max="'+Math.max(t,p,1)+'" value="'+p+'"></div><div class="modal-actions"><button class="secondary-btn" id="delete-entry">Remove title</button><button class="primary-btn" id="save-entry">Save changes</button></div>';
+    const malId=[e.malId,e.jikanId].find(id=>/^[1-9]\d*$/.test(String(id)));
+    if(malId&&(e.type==='anime'||e.type==='manga')){
+      const link=document.createElement('a');
+      link.href='https://myanimelist.net/'+e.type+'/'+malId;
+      link.target='_blank';link.rel='noopener noreferrer';link.className='text-link';link.textContent='View on MyAnimeList ↗';
+      $('.detail-tags',$('#detail-content')).after(link);
+    }
     $('#edit-status').value=e.status||'plan-to-watch';
     $('#edit-status').addEventListener('change',()=>{if($('#edit-status').value==='completed'&&t){$('#edit-progress').value=t;$('#progress-value').textContent=t+' / '+t;}});
     $('#edit-progress').addEventListener('input',ev=>$('#progress-value').textContent=ev.target.value+(t?' / '+t:''));
