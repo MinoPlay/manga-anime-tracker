@@ -33,11 +33,13 @@ class StorageManager {
    * Load library from sanitized_data/user_summary.json or GitHub
    */
   async loadLibrary() {
+    this.loadError = null;
     try {
       if (this.ghConfig) {
         const filePath = this.ghConfig.path || 'user_summary.json';
         console.log(`[StorageManager] Loading from GitHub: ${this.ghConfig.user}/${this.ghConfig.repo}/${filePath}`);
         const response = await fetch(`https://api.github.com/repos/${this.ghConfig.user}/${this.ghConfig.repo}/contents/${filePath}`, {
+          cache: 'no-cache',
           headers: {
             'Authorization': `token ${this.ghConfig.pat}`,
             'Accept': 'application/vnd.github.v3.raw'
@@ -46,11 +48,13 @@ class StorageManager {
         
         if (response.ok) {
           const summaryData = await response.json();
+          if (!Array.isArray(summaryData.entries)) throw new Error('Invalid library data');
           this.library = summaryData;
           console.log(`Loaded GitHub summary from ${filePath} with ${this.library.entries.length} entries`);
           return this.library;
         } else if (response.status === 404) {
           console.warn(`${filePath} not found in GitHub repo. Initializing empty.`);
+          this.loadError = `${filePath} not found in GitHub repo`;
           this.library = { entries: [], lastSynced: new Date().toISOString() };
           return this.library;
         }
@@ -58,19 +62,44 @@ class StorageManager {
       }
 
       // Default local load
-      const response = await fetch('./sanitized_data/user_summary.json');
+      const response = await fetch('./sanitized_data/user_summary.json', { cache: 'no-cache' });
       if (!response.ok) throw new Error(`Failed to load summary: ${response.status}`);
       
       const summaryData = await response.json();
+      if (!Array.isArray(summaryData.entries)) throw new Error('Invalid library data');
       this.library = summaryData;
       console.log(`Loaded summary with ${this.library.entries.length} entries`);
       return this.library;
     } catch (error) {
       console.error(`Load library failed: ${error.message}`);
+      this.loadError = error.message;
       // Return empty library if load fails
       this.library = { entries: [], lastSynced: new Date().toISOString() };
       return this.library;
     }
+  }
+
+  /**
+   * Combine the latest source data with browser-local changes.
+   */
+  static mergeLibrary(source, local, previousEntries = [], deletedIds = []) {
+    const previous = new Map(previousEntries.map(entry => [entry.id, entry]));
+    const localEntries = new Map(local.entries.map(entry => [entry.id, entry]));
+    const sourceIds = new Set(source.entries.map(entry => entry.id));
+    const deleted = new Set(deletedIds);
+    const entries = source.entries.filter(entry => !deleted.has(entry.id)).map(entry => {
+      const cached = localEntries.get(entry.id);
+      if (!cached) return entry;
+      const base = previous.get(entry.id);
+      if (!base) return { ...entry, ...cached };
+      const merged = { ...entry };
+      for (const [key, value] of Object.entries(cached)) {
+        if (JSON.stringify(value) !== JSON.stringify(base[key])) merged[key] = value;
+      }
+      return merged;
+    });
+    entries.push(...local.entries.filter(entry => !sourceIds.has(entry.id) && !deleted.has(entry.id)));
+    return { ...source, ...local, entries };
   }
 
   /**

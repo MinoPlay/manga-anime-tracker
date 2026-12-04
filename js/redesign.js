@@ -4,6 +4,7 @@
   const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const STORE_KEY = 'myshelf-redesign-library-v1';
   const state = { page:'dashboard', type:'all', filter:'all', query:'', sort:'updated', discoverType:'anime', entries:[], selected:null, searchTimer:null };
+  let sync = { sourceId:'', entries:[], deletedIds:[] };
   const totalOf = e => Number(state.selected?.type === 'manga' ? e.chapters : e.episodes) || 0;
   const units = e => e.type === 'manga' ? 'chapters' : 'episodes';
   const progressOf = e => Number(e.progress) || 0;
@@ -12,17 +13,29 @@
   const image = e => e.logoUrl || e.thumbnail || '';
   const count = (filter,type='all') => state.entries.filter(e=>(type==='all'||e.type===type)&&(filter==='all'||e.status===filter)).length;
   function toast(message){const el=$('#toast');el.textContent=message;el.classList.add('show');clearTimeout(toast.timer);toast.timer=setTimeout(()=>el.classList.remove('show'),2300);}
-  function persist(){try{localStorage.setItem(STORE_KEY,JSON.stringify(storage.library));$('#data-status').textContent='Saved in this browser';}catch(e){toast('Could not save locally. Export a backup.');}}
+  function persist(){try{localStorage.setItem(STORE_KEY,JSON.stringify({...storage.library,_sync:sync}));$('#data-status').textContent='Saved in this browser';return true;}catch(e){toast('Could not save locally. Export a backup.');return false;}}
   function refresh(){state.entries=Array.isArray(storage.library?.entries)?storage.library.entries:[];renderAll();}
   async function init(){
     $('#data-status').textContent='Loading your library…';
     await storage.loadLibrary();
     const cached=localStorage.getItem(STORE_KEY);
-    if(cached){try{const local=JSON.parse(cached);if(Array.isArray(local.entries))storage.library=local;}catch(e){console.warn('Local library cache could not be read',e);}}
-    refresh();
+    let local=null;
+    if(cached){try{const parsed=JSON.parse(cached);if(Array.isArray(parsed.entries)){const {_sync,...library}=parsed;local=library;if(_sync&&Array.isArray(_sync.entries)&&Array.isArray(_sync.deletedIds))sync=_sync;}}catch(e){console.warn('Local library cache could not be read',e);}}
     const cfg=storage.ghConfig||{};
+    const sourceId=cfg.user&&cfg.repo?`github:${cfg.user}/${cfg.repo}/${cfg.path||'user_summary.json'}`:'published';
+    if(sync.sourceId!==sourceId)sync={sourceId,entries:[],deletedIds:[]};
+    if(storage.loadError){
+      if(local)storage.library=local;
+      $('#data-status').textContent=local?'Could not refresh collection; using browser data':'Could not load collection';
+      toast('Could not refresh collection from GitHub');
+    }else{
+      const source=storage.library;
+      if(local)storage.library=StorageManager.mergeLibrary(source,local,sync.entries,sync.deletedIds);
+      sync.entries=JSON.parse(JSON.stringify(source.entries));
+      $('#data-status').textContent=persist()?'Updated from GitHub · saved in this browser':'Loaded collection; browser save failed';
+    }
+    refresh();
     $('#gh-user').value=cfg.user||'';$('#gh-repo').value=cfg.repo||'';$('#gh-path').value=cfg.path||'user_summary.json';$('#gh-pat').value=cfg.pat||'';
-    if(!cached)persist();
   }
   function navigate(page,filter){state.page=page;if(filter!==undefined){state.filter=filter;state.type='all';} $$('.page').forEach(p=>p.classList.toggle('active',p.id==='page-'+page));$$('[data-page]').forEach(b=>b.classList.toggle('active',b.dataset.page===page));$('#crumb-current').textContent=({dashboard:'Overview',library:'My library',add:'Discover & add',insights:'Insights'})[page];if(page==='library')renderLibrary();window.scrollTo({top:0,behavior:'smooth'});}
   function statCard(label,value,foot,icon,accent){return '<div class="stat-card" style="--accent:'+accent+';--glow:'+accent+'"><div class="stat-top"><span>'+label+'</span><span class="stat-icon">'+icon+'</span></div><div class="stat-value">'+value+'</div><div class="stat-foot">'+foot+'</div></div>';}
@@ -78,7 +91,7 @@
     $('#edit-status').addEventListener('change',()=>{if($('#edit-status').value==='completed'&&t){$('#edit-progress').value=t;$('#progress-value').textContent=t+' / '+t;}});
     $('#edit-progress').addEventListener('input',ev=>$('#progress-value').textContent=ev.target.value+(t?' / '+t:''));
     $('#save-entry').onclick=()=>{const status=$('#edit-status').value;const progress=Number($('#edit-progress').value)||0;const score=Math.max(0,Math.min(10,Number($('#edit-score').value)||0));storage.updateEntry(e.id,{status,progress,userScore:score,lastUpdated:new Date().toISOString()});persist();refresh();closeModal('detail-modal');toast('Changes saved');};
-    $('#delete-entry').onclick=()=>{if(confirm('Remove '+e.title+' from your library?')){storage.deleteEntry(e.id);persist();refresh();closeModal('detail-modal');toast('Title removed');}};
+    $('#delete-entry').onclick=()=>{if(confirm('Remove '+e.title+' from your library?')){storage.deleteEntry(e.id);if(!sync.deletedIds.includes(e.id))sync.deletedIds.push(e.id);persist();refresh();closeModal('detail-modal');toast('Title removed');}};
     $('#detail-modal').classList.add('open');
   }
   function closeModal(id){(id?$('#'+id):null)?.classList.remove('open');}
@@ -93,6 +106,7 @@
   function addFromMal(x,type){
     if(state.entries.some(e=>Number(e.malId)===Number(x.mal_id)&&e.type===type)){toast('Already in your library');return;}
     const entry={id:type+'_'+x.mal_id+'_mal',malId:x.mal_id,type,title:x.title,englishTitle:x.title_english||'',japaneseTitle:x.title_japanese||'',episodes:type==='anime'?x.episodes:null,chapters:type==='manga'?x.chapters:null,volumes:x.volumes||null,logoUrl:x.images?.webp?.large_image_url||x.images?.jpg?.large_image_url||'',synopsis:x.synopsis||'',genres:(x.genres||[]).map(g=>g.name),score:x.score||0,userScore:0,status:'plan-to-watch',progress:0,rewatch_count:0,dateAdded:new Date().toISOString(),lastUpdated:new Date().toISOString()};
+    sync.deletedIds=sync.deletedIds.filter(id=>id!==entry.id);
     storage.library.entries.unshift(entry);persist();refresh();toast('Added to your library');navigate('library');
   }
   document.addEventListener('click',e=>{
@@ -110,7 +124,7 @@
   $('#discover-submit').onclick=searchTitles;$('#discover-input').addEventListener('keydown',e=>{if(e.key==='Enter')searchTitles();});
   $('#discover-input').addEventListener('input',()=>{clearTimeout(state.searchTimer);state.searchTimer=setTimeout(()=>{if($('#discover-input').value.trim().length>2)searchTitles();},700);});
   $('#export-btn').onclick=exportLibrary;$('#export-top').onclick=exportLibrary;
-  $('#import-file').onchange=async e=>{const f=e.target.files[0];if(!f)return;try{const data=JSON.parse(await f.text());if(!Array.isArray(data.entries))throw new Error('Invalid library file');storage.library=data;persist();refresh();toast('Library imported');}catch(err){toast('Import failed: '+err.message);}e.target.value='';};
+  $('#import-file').onchange=async e=>{const f=e.target.files[0];if(!f)return;try{const data=JSON.parse(await f.text());if(!Array.isArray(data.entries))throw new Error('Invalid library file');storage.library=data;sync.deletedIds=[];persist();refresh();toast('Library imported');}catch(err){toast('Import failed: '+err.message);}e.target.value='';};
   function showSettings(){$('#settings-modal').classList.add('open');}
   $('#settings-open').onclick=showSettings;$('#settings-top').onclick=showSettings;
   $('#github-sync').onclick=async()=>{const user=$('#gh-user').value.trim(),repo=$('#gh-repo').value.trim(),pat=$('#gh-pat').value.trim(),path=$('#gh-path').value.trim()||'user_summary.json';if(!user||!repo||!pat){$('#settings-message').textContent='Enter username, repository and token to sync.';return;}storage.saveGhConfig(user,repo,pat,path);storage.library={...storage.library,entries:state.entries};$('#settings-message').textContent='Syncing…';const ok=await storage.saveLibrary();$('#settings-message').textContent=ok?'Synced to GitHub.':'Sync failed. Check token permissions and repository path.';if(ok)toast('GitHub sync complete');};
