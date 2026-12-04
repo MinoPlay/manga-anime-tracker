@@ -1,18 +1,18 @@
 [
   {
     "username": "TrulyYoursMino",
-    "fetchedAt": "2026-12-03T04:40:32.510Z",
+    "fetchedAt": "2026-12-04T05:46:14.657Z",
     "statistics": {
-      "totalAnime": 280,
+      "totalAnime": 309,
       "totalManga": 19,
-      "totalEntries": 299,
+      "totalEntries": 328,
       "animeProgress": {
-        "totalEpisodesWatched": 8181,
+        "totalEpisodesWatched": 9605,
         "byStatus": {
           "completed": {
-            "count": 218,
-            "episodesWatched": 6795,
-            "averageScore": 0.10550458715596331
+            "count": 246,
+            "episodesWatched": 7644,
+            "averageScore": 0.09349593495934959
           },
           "plan_to_watch": {
             "count": 33,
@@ -22,6 +22,11 @@
           "watching": {
             "count": 28,
             "episodesWatched": 1369,
+            "averageScore": 0
+          },
+          "on_hold": {
+            "count": 1,
+            "episodesWatched": 575,
             "averageScore": 0
           },
           "dropped": {
