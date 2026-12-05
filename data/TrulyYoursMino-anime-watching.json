@@ -37,8 +37,8 @@
       "start_date": "2025-10-07",
       "end_date": "2025-12-23",
       "mean": 6.55,
-      "rank": 7794,
-      "popularity": 1479,
+      "rank": 7795,
+      "popularity": 1477,
       "nsfw": "white",
       "media_type": "tv",
       "status": "finished_airing"
@@ -84,7 +84,7 @@
       "start_date": "2026-10-03",
       "mean": 8.89,
       "rank": 26,
-      "popularity": 1515,
+      "popularity": 1509,
       "nsfw": "white",
       "media_type": "tv",
       "status": "currently_airing"
@@ -102,8 +102,8 @@
       "id": 60420,
       "title": "Cang Yuan Tu 2",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1403/155838.jpg",
-        "large": "https://cdn.myanimelist.net/images/anime/1403/155838l.jpg"
+        "medium": "https://cdn.myanimelist.net/images/anime/1403/155838.webp",
+        "large": "https://cdn.myanimelist.net/images/anime/1403/155838l.webp"
       },
       "alternative_titles": {
         "synonyms": [
@@ -143,7 +143,7 @@
       "end_date": "2025-08-01",
       "mean": 8.2,
       "rank": 450,
-      "popularity": 11814,
+      "popularity": 11811,
       "nsfw": "white",
       "media_type": "ona",
       "status": "finished_airing"
@@ -196,7 +196,7 @@
       "num_episodes": 202,
       "start_date": "2023-06-24",
       "mean": 8.02,
-      "rank": 740,
+      "rank": 742,
       "popularity": 8262,
       "nsfw": "white",
       "media_type": "ona",
@@ -257,7 +257,7 @@
       "end_date": "2026-11-15",
       "mean": 8.52,
       "rank": 150,
-      "popularity": 6682,
+      "popularity": 6683,
       "nsfw": "white",
       "media_type": "ona",
       "status": "finished_airing"
@@ -302,7 +302,7 @@
       "start_date": "2022-07-10",
       "end_date": "2022-07-10",
       "mean": 8.1,
-      "rank": 604,
+      "rank": 605,
       "popularity": 681,
       "nsfw": "white",
       "media_type": "tv_special",
@@ -322,8 +322,8 @@
       "id": 47160,
       "title": "Goblin Slayer II",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1100/138338.webp",
-        "large": "https://cdn.myanimelist.net/images/anime/1100/138338l.webp"
+        "medium": "https://cdn.myanimelist.net/images/anime/1100/138338.jpg",
+        "large": "https://cdn.myanimelist.net/images/anime/1100/138338l.jpg"
       },
       "alternative_titles": {
         "synonyms": [
@@ -355,7 +355,7 @@
       "start_date": "2023-10-06",
       "end_date": "2023-12-22",
       "mean": 7.21,
-      "rank": 3758,
+      "rank": 3759,
       "popularity": 650,
       "nsfw": "white",
       "media_type": "tv",
@@ -374,8 +374,8 @@
       "id": 54362,
       "title": "Hametsu no Oukoku",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1610/138189.jpg",
-        "large": "https://cdn.myanimelist.net/images/anime/1610/138189l.jpg"
+        "medium": "https://cdn.myanimelist.net/images/anime/1610/138189.webp",
+        "large": "https://cdn.myanimelist.net/images/anime/1610/138189l.webp"
       },
       "alternative_titles": {
         "synonyms": [],
@@ -414,7 +414,7 @@
       "end_date": "2023-12-23",
       "mean": 6.22,
       "rank": 9888,
-      "popularity": 1226,
+      "popularity": 1227,
       "nsfw": "white",
       "media_type": "tv",
       "status": "finished_airing"
@@ -432,8 +432,8 @@
       "id": 41312,
       "title": "Kami-tachi ni Hirowareta Otoko",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1654/108801.webp",
-        "large": "https://cdn.myanimelist.net/images/anime/1654/108801l.webp"
+        "medium": "https://cdn.myanimelist.net/images/anime/1654/108801.jpg",
+        "large": "https://cdn.myanimelist.net/images/anime/1654/108801l.jpg"
       },
       "alternative_titles": {
         "synonyms": [
@@ -471,7 +471,7 @@
       "start_date": "2020-10-04",
       "end_date": "2020-12-20",
       "mean": 6.95,
-      "rank": 5205,
+      "rank": 5204,
       "popularity": 1112,
       "nsfw": "white",
       "media_type": "tv",
@@ -491,8 +491,8 @@
       "id": 58514,
       "title": "Kusuriya no Hitorigoto 2nd Season",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1025/147458.jpg",
-        "large": "https://cdn.myanimelist.net/images/anime/1025/147458l.jpg"
+        "medium": "https://cdn.myanimelist.net/images/anime/1025/147458.webp",
+        "large": "https://cdn.myanimelist.net/images/anime/1025/147458l.webp"
       },
       "alternative_titles": {
         "synonyms": [
@@ -575,7 +575,7 @@
       "start_date": "2024-07-13",
       "end_date": "2024-09-28",
       "mean": 6.22,
-      "rank": 9907,
+      "rank": 9908,
       "popularity": 1843,
       "nsfw": "white",
       "media_type": "tv",
@@ -622,8 +622,8 @@
       "num_episodes": 580,
       "start_date": "2021-07-16",
       "mean": 7.25,
-      "rank": 3520,
-      "popularity": 10394,
+      "rank": 3521,
+      "popularity": 10395,
       "nsfw": "white",
       "media_type": "ona",
       "status": "currently_airing"
@@ -671,8 +671,8 @@
       "start_date": "2026-01-10",
       "end_date": "2026-03-28",
       "mean": 6.78,
-      "rank": 6282,
-      "popularity": 2546,
+      "rank": 6283,
+      "popularity": 2545,
       "nsfw": "white",
       "media_type": "tv",
       "status": "finished_airing"
@@ -742,8 +742,8 @@
       "id": 52684,
       "title": "Shen Yin Wangzuo 2nd Season",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1897/150028.webp",
-        "large": "https://cdn.myanimelist.net/images/anime/1897/150028l.webp"
+        "medium": "https://cdn.myanimelist.net/images/anime/1897/150028.jpg",
+        "large": "https://cdn.myanimelist.net/images/anime/1897/150028l.jpg"
       },
       "alternative_titles": {
         "synonyms": [
@@ -828,7 +828,7 @@
       "end_date": "2024-05-30",
       "mean": 7.62,
       "rank": 1747,
-      "popularity": 12349,
+      "popularity": 12350,
       "nsfw": "white",
       "media_type": "ona",
       "status": "finished_airing"
@@ -880,7 +880,7 @@
       "start_date": "2022-01-09",
       "end_date": "2022-03-27",
       "mean": 8.11,
-      "rank": 600,
+      "rank": 601,
       "popularity": 112,
       "nsfw": "white",
       "media_type": "tv",
@@ -900,8 +900,8 @@
       "id": 50602,
       "title": "Spy x Family Part 2",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1111/127508.jpg",
-        "large": "https://cdn.myanimelist.net/images/anime/1111/127508l.jpg"
+        "medium": "https://cdn.myanimelist.net/images/anime/1111/127508.webp",
+        "large": "https://cdn.myanimelist.net/images/anime/1111/127508l.webp"
       },
       "alternative_titles": {
         "synonyms": [],
@@ -954,8 +954,8 @@
       "id": 61207,
       "title": "Tensei shitara Dragon no Tamago datta",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1250/156107.webp",
-        "large": "https://cdn.myanimelist.net/images/anime/1250/156107l.webp"
+        "medium": "https://cdn.myanimelist.net/images/anime/1250/156107.jpg",
+        "large": "https://cdn.myanimelist.net/images/anime/1250/156107l.jpg"
       },
       "alternative_titles": {
         "synonyms": [],
@@ -989,8 +989,8 @@
       "start_date": "2026-01-10",
       "end_date": "2026-03-28",
       "mean": 6.43,
-      "rank": 8626,
-      "popularity": 3550,
+      "rank": 8627,
+      "popularity": 3549,
       "nsfw": "white",
       "media_type": "tv",
       "status": "finished_airing"
@@ -1009,8 +1009,8 @@
       "id": 51553,
       "title": "Tongari Boushi no Atelier",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1726/155542.jpg",
-        "large": "https://cdn.myanimelist.net/images/anime/1726/155542l.jpg"
+        "medium": "https://cdn.myanimelist.net/images/anime/1726/155542.webp",
+        "large": "https://cdn.myanimelist.net/images/anime/1726/155542l.webp"
       },
       "alternative_titles": {
         "synonyms": [
@@ -1035,7 +1035,7 @@
       "end_date": "2026-06-29",
       "mean": 8.46,
       "rank": 189,
-      "popularity": 563,
+      "popularity": 562,
       "nsfw": "white",
       "media_type": "tv",
       "status": "finished_airing"
@@ -1046,6 +1046,62 @@
       "num_episodes_watched": 3,
       "is_rewatching": false,
       "updated_at": "2026-04-18T20:26:30+00:00"
+    }
+  },
+  {
+    "node": {
+      "id": 59741,
+      "title": "Tsuihou sareta Tensei Juukishi wa Game Chishiki de Musou suru",
+      "main_picture": {
+        "medium": "https://cdn.myanimelist.net/images/anime/1322/158711.jpg",
+        "large": "https://cdn.myanimelist.net/images/anime/1322/158711l.jpg"
+      },
+      "alternative_titles": {
+        "synonyms": [
+          "The Exiled Reincarnated Heavy Knight is Unrivaled in Game Knowledge"
+        ],
+        "en": "The Exiled Heavy Knight Knows How to Game the System",
+        "ja": "追放された転生重騎士はゲーム知識で無双する"
+      },
+      "genres": [
+        {
+          "id": 1,
+          "name": "Action"
+        },
+        {
+          "id": 2,
+          "name": "Adventure"
+        },
+        {
+          "id": 10,
+          "name": "Fantasy"
+        },
+        {
+          "id": 62,
+          "name": "Isekai"
+        },
+        {
+          "id": 72,
+          "name": "Reincarnation"
+        }
+      ],
+      "synopsis": "\"You useless son of mine! You were supposed to pull master swordsman, but I never thought it would be this tragic!\"\n\nThe day a child turns fifteen, they undergo the Ritual of Divine Blessing. Already descended from a line of master swordsman, Elymas was supposed to succeed his father. However, he pulls the defective class, the Heavy Knight, and not only loses his status as future head of the household, but he's also exiled. With their unbalanced stats and seemingly useless skills, Heavy Knights are spoked of as a class for cowards and the lazy. However, Elymas knows the truth. The world he lives in is the same as the one of the game he used to play... It is the Heavy Knight that is the most powerful class of them all. Using memories from his past life, Elymas has set out to effectively conquer this entire world.\n\n(Source: Kodansha USA)",
+      "num_episodes": 26,
+      "start_date": "2026-07-03",
+      "mean": 6.8,
+      "rank": 6172,
+      "popularity": 2246,
+      "nsfw": "white",
+      "media_type": "tv",
+      "status": "currently_airing"
+    },
+    "list_status": {
+      "status": "watching",
+      "score": 0,
+      "num_episodes_watched": 4,
+      "is_rewatching": false,
+      "updated_at": "2026-12-05T13:05:08+00:00",
+      "start_date": "2026-12-05"
     }
   },
   {
@@ -1092,7 +1148,7 @@
       "start_date": "2023-10-03",
       "mean": 8.32,
       "rank": 322,
-      "popularity": 8716,
+      "popularity": 8715,
       "nsfw": "white",
       "media_type": "ona",
       "status": "currently_airing"
@@ -1111,8 +1167,8 @@
       "id": 52765,
       "title": "Wan Jie Du Zun 2nd Season",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1937/127040.jpg",
-        "large": "https://cdn.myanimelist.net/images/anime/1937/127040l.jpg"
+        "medium": "https://cdn.myanimelist.net/images/anime/1937/127040.webp",
+        "large": "https://cdn.myanimelist.net/images/anime/1937/127040l.webp"
       },
       "alternative_titles": {
         "synonyms": [],
@@ -1147,7 +1203,7 @@
       "end_date": "2024-10-01",
       "mean": 7.29,
       "rank": 3302,
-      "popularity": 11737,
+      "popularity": 11740,
       "nsfw": "white",
       "media_type": "ona",
       "status": "finished_airing"
@@ -1203,7 +1259,7 @@
       "start_date": "2021-04-23",
       "mean": 7.85,
       "rank": 1073,
-      "popularity": 6340,
+      "popularity": 6342,
       "nsfw": "white",
       "media_type": "ona",
       "status": "currently_airing"
@@ -1259,8 +1315,8 @@
       "num_episodes": 776,
       "start_date": "2020-03-08",
       "mean": 7.59,
-      "rank": 1869,
-      "popularity": 8572,
+      "rank": 1868,
+      "popularity": 8574,
       "nsfw": "white",
       "media_type": "ona",
       "status": "currently_airing"
@@ -1315,7 +1371,7 @@
       "start_date": "2023-09-25",
       "mean": 8.47,
       "rank": 182,
-      "popularity": 6592,
+      "popularity": 6590,
       "nsfw": "white",
       "media_type": "ona",
       "status": "currently_airing"
@@ -1370,8 +1426,8 @@
       "start_date": "2023-09-24",
       "end_date": "2026-05-24",
       "mean": 7.3,
-      "rank": 3237,
-      "popularity": 12210,
+      "rank": 3236,
+      "popularity": 12212,
       "nsfw": "white",
       "media_type": "ona",
       "status": "finished_airing"
@@ -1433,7 +1489,7 @@
       "end_date": "2025-07-22",
       "mean": 8.28,
       "rank": 365,
-      "popularity": 9809,
+      "popularity": 9810,
       "nsfw": "white",
       "media_type": "ona",
       "status": "finished_airing"
@@ -1480,7 +1536,7 @@
       "start_date": "2026-01-04",
       "end_date": "2026-03-22",
       "mean": 6.66,
-      "rank": 7114,
+      "rank": 7113,
       "popularity": 1730,
       "nsfw": "white",
       "media_type": "tv",
