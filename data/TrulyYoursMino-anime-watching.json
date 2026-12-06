@@ -37,7 +37,7 @@
       "start_date": "2025-10-07",
       "end_date": "2025-12-23",
       "mean": 6.55,
-      "rank": 7795,
+      "rank": 7792,
       "popularity": 1477,
       "nsfw": "white",
       "media_type": "tv",
@@ -84,7 +84,7 @@
       "start_date": "2026-10-03",
       "mean": 8.89,
       "rank": 26,
-      "popularity": 1509,
+      "popularity": 1506,
       "nsfw": "white",
       "media_type": "tv",
       "status": "currently_airing"
@@ -102,8 +102,8 @@
       "id": 60420,
       "title": "Cang Yuan Tu 2",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1403/155838.webp",
-        "large": "https://cdn.myanimelist.net/images/anime/1403/155838l.webp"
+        "medium": "https://cdn.myanimelist.net/images/anime/1403/155838.jpg",
+        "large": "https://cdn.myanimelist.net/images/anime/1403/155838l.jpg"
       },
       "alternative_titles": {
         "synonyms": [
@@ -257,7 +257,7 @@
       "end_date": "2026-11-15",
       "mean": 8.52,
       "rank": 150,
-      "popularity": 6683,
+      "popularity": 6679,
       "nsfw": "white",
       "media_type": "ona",
       "status": "finished_airing"
@@ -355,7 +355,7 @@
       "start_date": "2023-10-06",
       "end_date": "2023-12-22",
       "mean": 7.21,
-      "rank": 3759,
+      "rank": 3760,
       "popularity": 650,
       "nsfw": "white",
       "media_type": "tv",
@@ -374,8 +374,8 @@
       "id": 54362,
       "title": "Hametsu no Oukoku",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1610/138189.webp",
-        "large": "https://cdn.myanimelist.net/images/anime/1610/138189l.webp"
+        "medium": "https://cdn.myanimelist.net/images/anime/1610/138189.jpg",
+        "large": "https://cdn.myanimelist.net/images/anime/1610/138189l.jpg"
       },
       "alternative_titles": {
         "synonyms": [],
@@ -471,7 +471,7 @@
       "start_date": "2020-10-04",
       "end_date": "2020-12-20",
       "mean": 6.95,
-      "rank": 5204,
+      "rank": 5202,
       "popularity": 1112,
       "nsfw": "white",
       "media_type": "tv",
@@ -491,8 +491,8 @@
       "id": 58514,
       "title": "Kusuriya no Hitorigoto 2nd Season",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1025/147458.webp",
-        "large": "https://cdn.myanimelist.net/images/anime/1025/147458l.webp"
+        "medium": "https://cdn.myanimelist.net/images/anime/1025/147458.jpg",
+        "large": "https://cdn.myanimelist.net/images/anime/1025/147458l.jpg"
       },
       "alternative_titles": {
         "synonyms": [
@@ -526,7 +526,7 @@
       "end_date": "2025-07-04",
       "mean": 8.9,
       "rank": 23,
-      "popularity": 445,
+      "popularity": 444,
       "nsfw": "white",
       "media_type": "tv",
       "status": "finished_airing"
@@ -622,7 +622,7 @@
       "num_episodes": 580,
       "start_date": "2021-07-16",
       "mean": 7.25,
-      "rank": 3521,
+      "rank": 3522,
       "popularity": 10395,
       "nsfw": "white",
       "media_type": "ona",
@@ -671,7 +671,7 @@
       "start_date": "2026-01-10",
       "end_date": "2026-03-28",
       "mean": 6.78,
-      "rank": 6283,
+      "rank": 6280,
       "popularity": 2545,
       "nsfw": "white",
       "media_type": "tv",
@@ -722,7 +722,7 @@
       "start_date": "2022-07-05",
       "end_date": "2022-09-27",
       "mean": 8.05,
-      "rank": 692,
+      "rank": 693,
       "popularity": 384,
       "nsfw": "white",
       "media_type": "tv",
@@ -735,6 +735,62 @@
       "is_rewatching": false,
       "updated_at": "2024-06-23T17:25:29+00:00",
       "start_date": "2024-06-23"
+    }
+  },
+  {
+    "node": {
+      "id": 50380,
+      "title": "Paripi Koumei",
+      "main_picture": {
+        "medium": "https://cdn.myanimelist.net/images/anime/1970/122297.jpg",
+        "large": "https://cdn.myanimelist.net/images/anime/1970/122297l.jpg"
+      },
+      "alternative_titles": {
+        "synonyms": [
+          "Party People Koumei"
+        ],
+        "en": "Ya Boy Kongming!",
+        "ja": "パリピ孔明"
+      },
+      "genres": [
+        {
+          "id": 50,
+          "name": "Adult Cast"
+        },
+        {
+          "id": 4,
+          "name": "Comedy"
+        },
+        {
+          "id": 19,
+          "name": "Music"
+        },
+        {
+          "id": 72,
+          "name": "Reincarnation"
+        },
+        {
+          "id": 75,
+          "name": "Showbiz"
+        }
+      ],
+      "synopsis": "Zhuge Kongming earned a reputation as one of the greatest tacticians of the Three Kingdoms period of third-century China. Having led his army through countless grueling victories, Kongming falls gravely ill during the Battle of Wuzhang Plains. The weariness and regret stemming from the seemingly never-ending war catch up to him, and as he draws his final breath, Kongming wishes that if he were to reincarnate, he would be reborn in a more peaceful era.\n\nHis wish comes true, and Kongming wakes up in modern-day Tokyo with a younger body and his memories intact. Thrust into an unfamiliar world, he finds his way into a nightclub and meets Eiko Tsukimi, an aspiring singer whose performance immediately captivates him. Pitying his confusion, Eiko takes Kongming under her wing and teaches him about the current world, which leads to Kongming's interest in contemporary music. Seeing Eiko's immense musical potential, Kongming vows to make the world recognize her and soon takes on the role of her manager.\n\nUnsurprisingly, the music industry is unforgiving to those who make even the slightest mistakes. Still, Kongming is determined to accomplish his goals—even if he must utilize the war stratagems he famously used in his previous life!\n\n[Written by MAL Rewrite]\n",
+      "num_episodes": 12,
+      "start_date": "2022-04-05",
+      "end_date": "2022-06-21",
+      "mean": 8.08,
+      "rank": 650,
+      "popularity": 866,
+      "nsfw": "white",
+      "media_type": "tv",
+      "status": "finished_airing"
+    },
+    "list_status": {
+      "status": "watching",
+      "score": 0,
+      "num_episodes_watched": 4,
+      "is_rewatching": false,
+      "updated_at": "2026-12-06T12:40:51+00:00"
     }
   },
   {
@@ -771,7 +827,7 @@
       "start_date": "2022-11-10",
       "end_date": "2026-04-23",
       "mean": 8.26,
-      "rank": 381,
+      "rank": 382,
       "popularity": 8043,
       "nsfw": "white",
       "media_type": "ona",
@@ -828,7 +884,7 @@
       "end_date": "2024-05-30",
       "mean": 7.62,
       "rank": 1747,
-      "popularity": 12350,
+      "popularity": 12351,
       "nsfw": "white",
       "media_type": "ona",
       "status": "finished_airing"
@@ -900,8 +956,8 @@
       "id": 50602,
       "title": "Spy x Family Part 2",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1111/127508.webp",
-        "large": "https://cdn.myanimelist.net/images/anime/1111/127508l.webp"
+        "medium": "https://cdn.myanimelist.net/images/anime/1111/127508.jpg",
+        "large": "https://cdn.myanimelist.net/images/anime/1111/127508l.jpg"
       },
       "alternative_titles": {
         "synonyms": [],
@@ -954,8 +1010,8 @@
       "id": 61207,
       "title": "Tensei shitara Dragon no Tamago datta",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1250/156107.jpg",
-        "large": "https://cdn.myanimelist.net/images/anime/1250/156107l.jpg"
+        "medium": "https://cdn.myanimelist.net/images/anime/1250/156107.webp",
+        "large": "https://cdn.myanimelist.net/images/anime/1250/156107l.webp"
       },
       "alternative_titles": {
         "synonyms": [],
@@ -990,7 +1046,7 @@
       "end_date": "2026-03-28",
       "mean": 6.43,
       "rank": 8627,
-      "popularity": 3549,
+      "popularity": 3548,
       "nsfw": "white",
       "media_type": "tv",
       "status": "finished_airing"
@@ -1009,8 +1065,8 @@
       "id": 51553,
       "title": "Tongari Boushi no Atelier",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1726/155542.webp",
-        "large": "https://cdn.myanimelist.net/images/anime/1726/155542l.webp"
+        "medium": "https://cdn.myanimelist.net/images/anime/1726/155542.jpg",
+        "large": "https://cdn.myanimelist.net/images/anime/1726/155542l.jpg"
       },
       "alternative_titles": {
         "synonyms": [
@@ -1034,7 +1090,7 @@
       "start_date": "2026-04-06",
       "end_date": "2026-06-29",
       "mean": 8.46,
-      "rank": 189,
+      "rank": 190,
       "popularity": 562,
       "nsfw": "white",
       "media_type": "tv",
@@ -1089,7 +1145,7 @@
       "num_episodes": 26,
       "start_date": "2026-07-03",
       "mean": 6.8,
-      "rank": 6172,
+      "rank": 6170,
       "popularity": 2246,
       "nsfw": "white",
       "media_type": "tv",
@@ -1148,7 +1204,7 @@
       "start_date": "2023-10-03",
       "mean": 8.32,
       "rank": 322,
-      "popularity": 8715,
+      "popularity": 8714,
       "nsfw": "white",
       "media_type": "ona",
       "status": "currently_airing"
@@ -1167,8 +1223,8 @@
       "id": 52765,
       "title": "Wan Jie Du Zun 2nd Season",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1937/127040.webp",
-        "large": "https://cdn.myanimelist.net/images/anime/1937/127040l.webp"
+        "medium": "https://cdn.myanimelist.net/images/anime/1937/127040.jpg",
+        "large": "https://cdn.myanimelist.net/images/anime/1937/127040l.jpg"
       },
       "alternative_titles": {
         "synonyms": [],
@@ -1202,8 +1258,8 @@
       "start_date": "2022-08-16",
       "end_date": "2024-10-01",
       "mean": 7.29,
-      "rank": 3302,
-      "popularity": 11740,
+      "rank": 3301,
+      "popularity": 11742,
       "nsfw": "white",
       "media_type": "ona",
       "status": "finished_airing"
@@ -1222,8 +1278,8 @@
       "id": 47405,
       "title": "Wanmei Shijie",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1809/153679.jpg",
-        "large": "https://cdn.myanimelist.net/images/anime/1809/153679l.jpg"
+        "medium": "https://cdn.myanimelist.net/images/anime/1809/153679.webp",
+        "large": "https://cdn.myanimelist.net/images/anime/1809/153679l.webp"
       },
       "alternative_titles": {
         "synonyms": [
@@ -1277,8 +1333,8 @@
       "id": 41409,
       "title": "Wushen Zhuzai",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1738/107609.jpg",
-        "large": "https://cdn.myanimelist.net/images/anime/1738/107609l.jpg"
+        "medium": "https://cdn.myanimelist.net/images/anime/1738/107609.webp",
+        "large": "https://cdn.myanimelist.net/images/anime/1738/107609l.webp"
       },
       "alternative_titles": {
         "synonyms": [
@@ -1316,7 +1372,7 @@
       "start_date": "2020-03-08",
       "mean": 7.59,
       "rank": 1868,
-      "popularity": 8574,
+      "popularity": 8576,
       "nsfw": "white",
       "media_type": "ona",
       "status": "currently_airing"
@@ -1371,7 +1427,7 @@
       "start_date": "2023-09-25",
       "mean": 8.47,
       "rank": 182,
-      "popularity": 6590,
+      "popularity": 6588,
       "nsfw": "white",
       "media_type": "ona",
       "status": "currently_airing"
@@ -1389,8 +1445,8 @@
       "id": 56717,
       "title": "Xianwu Zhuan 2nd Season",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1878/157623.jpg",
-        "large": "https://cdn.myanimelist.net/images/anime/1878/157623l.jpg"
+        "medium": "https://cdn.myanimelist.net/images/anime/1878/157623.webp",
+        "large": "https://cdn.myanimelist.net/images/anime/1878/157623l.webp"
       },
       "alternative_titles": {
         "synonyms": [
@@ -1426,8 +1482,8 @@
       "start_date": "2023-09-24",
       "end_date": "2026-05-24",
       "mean": 7.3,
-      "rank": 3236,
-      "popularity": 12212,
+      "rank": 3235,
+      "popularity": 12215,
       "nsfw": "white",
       "media_type": "ona",
       "status": "finished_airing"
@@ -1445,8 +1501,8 @@
       "id": 56215,
       "title": "Yi Nian Yong Heng 3rd Season",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1105/150044.jpg",
-        "large": "https://cdn.myanimelist.net/images/anime/1105/150044l.jpg"
+        "medium": "https://cdn.myanimelist.net/images/anime/1105/150044.webp",
+        "large": "https://cdn.myanimelist.net/images/anime/1105/150044l.webp"
       },
       "alternative_titles": {
         "synonyms": [
@@ -1507,8 +1563,8 @@
       "id": 61128,
       "title": "Yuusha Party wo Oidasareta Kiyoubinbou",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1486/153135.webp",
-        "large": "https://cdn.myanimelist.net/images/anime/1486/153135l.webp"
+        "medium": "https://cdn.myanimelist.net/images/anime/1486/153135.jpg",
+        "large": "https://cdn.myanimelist.net/images/anime/1486/153135l.jpg"
       },
       "alternative_titles": {
         "synonyms": [
