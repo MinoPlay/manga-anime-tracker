@@ -41,7 +41,7 @@
       "start_date": "2025-06-19",
       "mean": 8.07,
       "rank": 744,
-      "popularity": 4341,
+      "popularity": 4338,
       "nsfw": "white",
       "media_type": "manhwa",
       "status": "currently_publishing"
@@ -61,8 +61,8 @@
       "id": 172750,
       "title": "Absolute Regression",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/manga/2/308267.webp",
-        "large": "https://cdn.myanimelist.net/images/manga/2/308267l.webp"
+        "medium": "https://cdn.myanimelist.net/images/manga/2/308267.jpg",
+        "large": "https://cdn.myanimelist.net/images/manga/2/308267l.jpg"
       },
       "alternative_titles": {
         "synonyms": [
@@ -223,8 +223,8 @@
       "id": 147317,
       "title": "Lout of Count's Family",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/manga/2/261316.webp",
-        "large": "https://cdn.myanimelist.net/images/manga/2/261316l.webp"
+        "medium": "https://cdn.myanimelist.net/images/manga/2/261316.jpg",
+        "large": "https://cdn.myanimelist.net/images/manga/2/261316l.jpg"
       },
       "alternative_titles": {
         "synonyms": [
@@ -317,8 +317,8 @@
       "id": 164754,
       "title": "Necromancer Academy and the Genius Summoner",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/manga/1/292639.jpg",
-        "large": "https://cdn.myanimelist.net/images/manga/1/292639l.jpg"
+        "medium": "https://cdn.myanimelist.net/images/manga/1/292639.webp",
+        "large": "https://cdn.myanimelist.net/images/manga/1/292639l.webp"
       },
       "alternative_titles": {
         "synonyms": [
@@ -365,8 +365,8 @@
       "id": 152612,
       "title": "Returning With Absolutely Nothing",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/manga/2/270200.webp",
-        "large": "https://cdn.myanimelist.net/images/manga/2/270200l.webp"
+        "medium": "https://cdn.myanimelist.net/images/manga/2/270200.jpg",
+        "large": "https://cdn.myanimelist.net/images/manga/2/270200l.jpg"
       },
       "alternative_titles": {
         "synonyms": [
@@ -401,7 +401,7 @@
       "end_date": "2025-12-04",
       "mean": 7.44,
       "rank": 3762,
-      "popularity": 2117,
+      "popularity": 2118,
       "nsfw": "white",
       "media_type": "manhwa",
       "status": "discontinued"
@@ -519,8 +519,8 @@
       "id": 166865,
       "title": "The Extra's Academy Survival Guide",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/manga/2/296379.webp",
-        "large": "https://cdn.myanimelist.net/images/manga/2/296379l.webp"
+        "medium": "https://cdn.myanimelist.net/images/manga/2/296379.jpg",
+        "large": "https://cdn.myanimelist.net/images/manga/2/296379l.jpg"
       },
       "alternative_titles": {
         "synonyms": [
@@ -571,8 +571,8 @@
       "id": 148156,
       "title": "The Frozen Player Returns",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/manga/2/262892.webp",
-        "large": "https://cdn.myanimelist.net/images/manga/2/262892l.webp"
+        "medium": "https://cdn.myanimelist.net/images/manga/2/262892.jpg",
+        "large": "https://cdn.myanimelist.net/images/manga/2/262892l.jpg"
       },
       "alternative_titles": {
         "synonyms": [
@@ -600,7 +600,7 @@
       "num_chapters": 0,
       "start_date": "2021-03-05",
       "mean": 7.2,
-      "rank": 6606,
+      "rank": 6605,
       "popularity": 1093,
       "nsfw": "white",
       "media_type": "manhwa",
@@ -670,8 +670,8 @@
       "id": 170427,
       "title": "The Knight Only Lives Today",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/manga/1/303264.webp",
-        "large": "https://cdn.myanimelist.net/images/manga/1/303264l.webp"
+        "medium": "https://cdn.myanimelist.net/images/manga/1/303264.jpg",
+        "large": "https://cdn.myanimelist.net/images/manga/1/303264l.jpg"
       },
       "alternative_titles": {
         "synonyms": [
@@ -720,8 +720,8 @@
       "id": 177451,
       "title": "The Legendary Hero Is an Academy Honors Student",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/manga/2/317060.webp",
-        "large": "https://cdn.myanimelist.net/images/manga/2/317060l.webp"
+        "medium": "https://cdn.myanimelist.net/images/manga/2/317060.jpg",
+        "large": "https://cdn.myanimelist.net/images/manga/2/317060l.jpg"
       },
       "alternative_titles": {
         "synonyms": [
@@ -807,7 +807,7 @@
       "start_date": "2015-02-16",
       "end_date": "2020-11-30",
       "mean": 7.48,
-      "rank": 3420,
+      "rank": 3421,
       "popularity": 2299,
       "nsfw": "white",
       "media_type": "manhwa",
