@@ -11,16 +11,20 @@ const cacheKey = 'myshelf-redesign-library-v1';
 function createApp(cache, source, failure = false) {
   const values = new Map(cache ? [[cacheKey, JSON.stringify(cache)]] : []);
   const elements = new Map();
+  const requests = [];
+  let confirmed = true;
   const element = () => ({
     textContent: '', value: '', innerHTML: '',
     classList: { add() {}, remove() {}, toggle() {} },
     style: { setProperty() {} },
+    setAttribute() {}, removeAttribute() {},
     addEventListener() {},
     querySelector() { return element(); },
     querySelectorAll() { return []; }
   });
   const context = vm.createContext({
     console, setTimeout, clearTimeout,
+    confirm: () => confirmed,
     localStorage: {
       getItem: key => values.get(key) || null,
       setItem: (key, value) => values.set(key, value),
@@ -35,14 +39,20 @@ function createApp(cache, source, failure = false) {
       addEventListener() {}
     },
     window: { scrollTo() {} },
-    fetch: async () => {
+    fetch: async (url, options) => {
+      requests.push({ url, options });
       if (failure) throw new Error('offline');
       return { ok: true, json: async () => source };
     }
   });
   vm.runInContext(storageScript, context);
   vm.runInContext(redesignScript, context);
-  return { values, elements };
+  return {
+    values, elements, requests,
+    setSource: value => { source = value; },
+    setFailure: value => { failure = value; },
+    setConfirmed: value => { confirmed = value; }
+  };
 }
 
 async function load(cache, source, failure) {
@@ -95,4 +105,48 @@ test('retains the browser cache and reports a failed refresh', async () => {
   const result = await load(cached, null, true);
   assert.deepEqual(result.cache, cached);
   assert.match(result.status, /Could not refresh/);
+});
+
+test('force refresh replaces stale browser data with the latest source and persists it', async () => {
+  const cached = {
+    entries: [{ id: 'a', title: 'Local edit' }, { id: 'local', title: 'Added' }],
+    _sync: { sourceId: 'published', entries: [{ id: 'a', title: 'Old' }], deletedIds: ['b'] }
+  };
+  const app = createApp(cached, { entries: [{ id: 'a', title: 'Old' }] });
+  await new Promise(resolve => setImmediate(resolve));
+  const source = { entries: [{ id: 'a', title: 'Updated' }, { id: 'b', title: 'New' }] };
+  app.setSource(source);
+  const pending = app.elements.get('#refresh-top').onclick();
+  assert.equal(app.elements.get('#refresh-top').disabled, true);
+  await pending;
+  const saved = JSON.parse(app.values.get(cacheKey));
+  assert.deepEqual(saved.entries, source.entries);
+  assert.deepEqual(saved._sync.entries, source.entries);
+  assert.deepEqual(saved._sync.deletedIds, []);
+  assert.equal(app.requests.at(-1).options.cache, 'no-store');
+  assert.match(app.requests.at(-1).url, /\?t=\d+$/);
+  assert.match(app.elements.get('#library-grid').innerHTML, /Updated/);
+  assert.equal(app.elements.get('#refresh-top').disabled, false);
+});
+
+test('cancelled force refresh leaves the library untouched without fetching', async () => {
+  const app = createApp(null, { entries: [{ id: 'a', title: 'Original' }] });
+  await new Promise(resolve => setImmediate(resolve));
+  const saved = app.values.get(cacheKey);
+  app.setConfirmed(false);
+  await app.elements.get('#refresh-top').onclick();
+  assert.equal(app.values.get(cacheKey), saved);
+  assert.equal(app.requests.length, 1);
+});
+
+test('failed force refresh preserves browser data and allows retrying', async () => {
+  const app = createApp(null, { entries: [{ id: 'a', title: 'Original' }] });
+  await new Promise(resolve => setImmediate(resolve));
+  const saved = app.values.get(cacheKey);
+  app.setFailure(true);
+  await app.elements.get('#refresh-top').onclick();
+  assert.equal(app.values.get(cacheKey), saved);
+  assert.match(app.elements.get('#library-grid').innerHTML, /Original/);
+  assert.match(app.elements.get('#data-status').textContent, /Could not refresh/);
+  assert.equal(app.elements.get('#refresh-top').disabled, false);
 });

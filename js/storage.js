@@ -32,14 +32,14 @@ class StorageManager {
   /**
    * Load library from sanitized_data/user_summary.json or GitHub
    */
-  async loadLibrary() {
+  async loadLibrary(forceRefresh = false) {
     this.loadError = null;
     try {
       if (this.ghConfig) {
         const filePath = this.ghConfig.path || 'user_summary.json';
         console.log(`[StorageManager] Loading from GitHub: ${this.ghConfig.user}/${this.ghConfig.repo}/${filePath}`);
         const response = await fetch(`https://api.github.com/repos/${this.ghConfig.user}/${this.ghConfig.repo}/contents/${filePath}`, {
-          cache: 'no-cache',
+          cache: forceRefresh ? 'no-store' : 'no-cache',
           headers: {
             'Authorization': `token ${this.ghConfig.pat}`,
             'Accept': 'application/vnd.github.v3.raw'
@@ -62,7 +62,8 @@ class StorageManager {
       }
 
       // Default local load
-      const response = await fetch('./sanitized_data/user_summary.json', { cache: 'no-cache' });
+      const summaryUrl = forceRefresh ? `./sanitized_data/user_summary.json?t=${Date.now()}` : './sanitized_data/user_summary.json';
+      const response = await fetch(summaryUrl, { cache: forceRefresh ? 'no-store' : 'no-cache' });
       if (!response.ok) throw new Error(`Failed to load summary: ${response.status}`);
       
       const summaryData = await response.json();

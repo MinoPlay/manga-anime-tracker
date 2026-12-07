@@ -15,9 +15,9 @@
   function toast(message){const el=$('#toast');el.textContent=message;el.classList.add('show');clearTimeout(toast.timer);toast.timer=setTimeout(()=>el.classList.remove('show'),2300);}
   function persist(){try{localStorage.setItem(STORE_KEY,JSON.stringify({...storage.library,_sync:sync}));$('#data-status').textContent='Saved in this browser';return true;}catch(e){toast('Could not save locally. Export a backup.');return false;}}
   function refresh(){state.entries=Array.isArray(storage.library?.entries)?storage.library.entries:[];renderAll();}
-  async function init(){
+  async function init(forceRefresh=false){
     $('#data-status').textContent='Loading your library…';
-    await storage.loadLibrary();
+    await storage.loadLibrary(forceRefresh);
     const cached=localStorage.getItem(STORE_KEY);
     let local=null;
     if(cached){try{const parsed=JSON.parse(cached);if(Array.isArray(parsed.entries)){const {_sync,...library}=parsed;local=library;if(_sync&&Array.isArray(_sync.entries)&&Array.isArray(_sync.deletedIds))sync=_sync;}}catch(e){console.warn('Local library cache could not be read',e);}}
@@ -30,12 +30,14 @@
       toast('Could not refresh collection from GitHub');
     }else{
       const source=storage.library;
-      if(local)storage.library=StorageManager.mergeLibrary(source,local,sync.entries,sync.deletedIds);
+      if(forceRefresh)sync.deletedIds=[];
+      else if(local)storage.library=StorageManager.mergeLibrary(source,local,sync.entries,sync.deletedIds);
       sync.entries=JSON.parse(JSON.stringify(source.entries));
       $('#data-status').textContent=persist()?'Updated from GitHub · saved in this browser':'Loaded collection; browser save failed';
     }
     refresh();
     $('#gh-user').value=cfg.user||'';$('#gh-repo').value=cfg.repo||'';$('#gh-path').value=cfg.path||'user_summary.json';$('#gh-pat').value=cfg.pat||'';
+    $('#refresh-top').disabled=false;
   }
   function navigate(page,filter){state.page=page;if(filter!==undefined){state.filter=filter;state.type='all';} $$('.page').forEach(p=>p.classList.toggle('active',p.id==='page-'+page));$$('[data-page]').forEach(b=>b.classList.toggle('active',b.dataset.page===page));$('#crumb-current').textContent=({dashboard:'Overview',library:'My library',add:'Discover & add',insights:'Insights'})[page];if(page==='library')renderLibrary();window.scrollTo({top:0,behavior:'smooth'});}
   function statCard(label,value,foot,icon,accent){return '<div class="stat-card" style="--accent:'+accent+';--glow:'+accent+'"><div class="stat-top"><span>'+label+'</span><span class="stat-icon">'+icon+'</span></div><div class="stat-value">'+value+'</div><div class="stat-foot">'+foot+'</div></div>';}
@@ -124,6 +126,7 @@
   $('#discover-submit').onclick=searchTitles;$('#discover-input').addEventListener('keydown',e=>{if(e.key==='Enter')searchTitles();});
   $('#discover-input').addEventListener('input',()=>{clearTimeout(state.searchTimer);state.searchTimer=setTimeout(()=>{if($('#discover-input').value.trim().length>2)searchTitles();},700);});
   $('#export-btn').onclick=exportLibrary;$('#export-top').onclick=exportLibrary;
+  $('#refresh-top').onclick=async()=>{const button=$('#refresh-top');if(button.disabled||!confirm('Replace this browser\'s library with the latest data from GitHub? Local edits, additions and removals will be discarded.'))return;button.disabled=true;button.setAttribute('aria-busy','true');try{await init(true);}finally{button.disabled=false;button.removeAttribute('aria-busy');}};
   $('#import-file').onchange=async e=>{const f=e.target.files[0];if(!f)return;try{const data=JSON.parse(await f.text());if(!Array.isArray(data.entries))throw new Error('Invalid library file');storage.library=data;sync.deletedIds=[];persist();refresh();toast('Library imported');}catch(err){toast('Import failed: '+err.message);}e.target.value='';};
   function showSettings(){$('#settings-modal').classList.add('open');}
   $('#settings-open').onclick=showSettings;$('#settings-top').onclick=showSettings;
