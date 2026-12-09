@@ -36,11 +36,12 @@
       "num_episodes": 0,
       "start_date": "1999-10-20",
       "mean": 8.72,
-      "rank": 61,
+      "rank": 62,
       "popularity": 17,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "currently_airing"
+      "status": "currently_airing",
+      "average_episode_duration": 1440
     },
     "list_status": {
       "status": "on_hold",

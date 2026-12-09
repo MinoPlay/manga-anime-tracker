@@ -41,11 +41,12 @@
       "start_date": "2023-04-12",
       "end_date": "2023-06-28",
       "mean": 8.52,
-      "rank": 155,
+      "rank": 156,
       "popularity": 173,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1837
     },
     "list_status": {
       "status": "completed",
@@ -60,8 +61,8 @@
       "id": 55791,
       "title": "[Oshi no Ko] 2nd Season",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1006/143302.jpg",
-        "large": "https://cdn.myanimelist.net/images/anime/1006/143302l.jpg"
+        "medium": "https://cdn.myanimelist.net/images/anime/1006/143302.webp",
+        "large": "https://cdn.myanimelist.net/images/anime/1006/143302l.webp"
       },
       "alternative_titles": {
         "synonyms": [
@@ -93,11 +94,12 @@
       "start_date": "2024-07-03",
       "end_date": "2024-10-06",
       "mean": 8.49,
-      "rank": 174,
+      "rank": 175,
       "popularity": 476,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1520
     },
     "list_status": {
       "status": "completed",
@@ -146,10 +148,11 @@
       "end_date": "2026-03-25",
       "mean": 8.66,
       "rank": 86,
-      "popularity": 929,
+      "popularity": 928,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1621
     },
     "list_status": {
       "status": "plan_to_watch",
@@ -194,10 +197,11 @@
       ],
       "synopsis": "Final season of [Oshi no Ko].",
       "num_episodes": 0,
-      "popularity": 2865,
+      "popularity": 2864,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "not_yet_aired"
+      "status": "not_yet_aired",
+      "average_episode_duration": 0
     },
     "list_status": {
       "status": "plan_to_watch",
@@ -249,7 +253,8 @@
       "popularity": 191,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1420
     },
     "list_status": {
       "status": "plan_to_watch",
@@ -264,8 +269,8 @@
       "id": 59730,
       "title": "A-Rank Party wo Ridatsu shita Ore wa, Moto Oshiego-tachi to Meikyuu Shinbu wo Mezasu.",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1897/149800.webp",
-        "large": "https://cdn.myanimelist.net/images/anime/1897/149800l.webp"
+        "medium": "https://cdn.myanimelist.net/images/anime/1897/149800.jpg",
+        "large": "https://cdn.myanimelist.net/images/anime/1897/149800l.jpg"
       },
       "alternative_titles": {
         "synonyms": [
@@ -301,11 +306,12 @@
       "start_date": "2025-01-12",
       "end_date": "2025-06-29",
       "mean": 6.54,
-      "rank": 7842,
+      "rank": 7844,
       "popularity": 2096,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1370
     },
     "list_status": {
       "status": "completed",
@@ -321,8 +327,8 @@
       "id": 11759,
       "title": "Accel World",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1002/135430.jpg",
-        "large": "https://cdn.myanimelist.net/images/anime/1002/135430l.jpg"
+        "medium": "https://cdn.myanimelist.net/images/anime/1002/135430.webp",
+        "large": "https://cdn.myanimelist.net/images/anime/1002/135430l.webp"
       },
       "alternative_titles": {
         "synonyms": [
@@ -358,11 +364,12 @@
       "start_date": "2012-04-07",
       "end_date": "2012-09-22",
       "mean": 7.19,
-      "rank": 3869,
+      "rank": 3870,
       "popularity": 315,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1440
     },
     "list_status": {
       "status": "completed",
@@ -410,11 +417,12 @@
       "start_date": "2003-04-02",
       "end_date": "2003-10-01",
       "mean": 6.95,
-      "rank": 5187,
-      "popularity": 3991,
+      "rank": 5189,
+      "popularity": 3990,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1440
     },
     "list_status": {
       "status": "completed",
@@ -467,7 +475,8 @@
       "popularity": 31,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1420
     },
     "list_status": {
       "status": "completed",
@@ -517,7 +526,8 @@
       "popularity": 33,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1380
     },
     "list_status": {
       "status": "completed",
@@ -532,8 +542,8 @@
       "id": 30654,
       "title": "Ansatsu Kyoushitsu 2nd Season",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/8/77966.webp",
-        "large": "https://cdn.myanimelist.net/images/anime/8/77966l.webp"
+        "medium": "https://cdn.myanimelist.net/images/anime/8/77966.jpg",
+        "large": "https://cdn.myanimelist.net/images/anime/8/77966l.jpg"
       },
       "alternative_titles": {
         "synonyms": [
@@ -570,7 +580,8 @@
       "popularity": 87,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1380
     },
     "list_status": {
       "status": "completed",
@@ -618,11 +629,12 @@
       "start_date": "2025-10-07",
       "end_date": "2025-12-23",
       "mean": 6.55,
-      "rank": 7790,
-      "popularity": 1475,
+      "rank": 7791,
+      "popularity": 1474,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1430
     },
     "list_status": {
       "status": "watching",
@@ -638,8 +650,8 @@
       "id": 9919,
       "title": "Ao no Exorcist",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/10/75195.webp",
-        "large": "https://cdn.myanimelist.net/images/anime/10/75195l.webp"
+        "medium": "https://cdn.myanimelist.net/images/anime/10/75195.jpg",
+        "large": "https://cdn.myanimelist.net/images/anime/10/75195l.jpg"
       },
       "alternative_titles": {
         "synonyms": [
@@ -675,11 +687,12 @@
       "start_date": "2011-04-17",
       "end_date": "2011-10-02",
       "mean": 7.46,
-      "rank": 2389,
+      "rank": 2392,
       "popularity": 43,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1445
     },
     "list_status": {
       "status": "completed",
@@ -732,11 +745,12 @@
       "start_date": "2019-07-08",
       "end_date": "2019-10-07",
       "mean": 6.72,
-      "rank": 6644,
+      "rank": 6643,
       "popularity": 280,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1422
     },
     "list_status": {
       "status": "completed",
@@ -793,7 +807,8 @@
       "popularity": 567,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1427
     },
     "list_status": {
       "status": "completed",
@@ -846,11 +861,12 @@
       "start_date": "2024-10-14",
       "end_date": "2025-02-17",
       "mean": 7.02,
-      "rank": 4843,
+      "rank": 4842,
       "popularity": 1338,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1420
     },
     "list_status": {
       "status": "plan_to_watch",
@@ -912,7 +928,8 @@
       "popularity": 700,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1488
     },
     "list_status": {
       "status": "completed",
@@ -927,8 +944,8 @@
       "id": 21185,
       "title": "Baby Steps",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/5/63361.jpg",
-        "large": "https://cdn.myanimelist.net/images/anime/5/63361l.jpg"
+        "medium": "https://cdn.myanimelist.net/images/anime/5/63361.webp",
+        "large": "https://cdn.myanimelist.net/images/anime/5/63361l.webp"
       },
       "alternative_titles": {
         "synonyms": [
@@ -960,7 +977,8 @@
       "popularity": 1680,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1470
     },
     "list_status": {
       "status": "completed",
@@ -1004,11 +1022,12 @@
       "start_date": "2015-04-05",
       "end_date": "2015-09-20",
       "mean": 8,
-      "rank": 769,
-      "popularity": 2526,
+      "rank": 770,
+      "popularity": 2527,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1460
     },
     "list_status": {
       "status": "completed",
@@ -1023,8 +1042,8 @@
       "id": 52949,
       "title": "Bai Lian Cheng Shen",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1008/131511.jpg",
-        "large": "https://cdn.myanimelist.net/images/anime/1008/131511l.jpg"
+        "medium": "https://cdn.myanimelist.net/images/anime/1008/131511.webp",
+        "large": "https://cdn.myanimelist.net/images/anime/1008/131511l.webp"
       },
       "alternative_titles": {
         "synonyms": [
@@ -1063,11 +1082,12 @@
       "start_date": "2022-11-04",
       "end_date": "2023-10-20",
       "mean": 7.27,
-      "rank": 3358,
-      "popularity": 10337,
+      "rank": 3357,
+      "popularity": 10338,
       "nsfw": "white",
       "media_type": "ona",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1200
     },
     "list_status": {
       "status": "completed",
@@ -1126,7 +1146,8 @@
       "popularity": 12728,
       "nsfw": "white",
       "media_type": "ona",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1297
     },
     "list_status": {
       "status": "completed",
@@ -1172,11 +1193,12 @@
       "start_date": "2018-06-25",
       "end_date": "2018-12-17",
       "mean": 7.3,
-      "rank": 3176,
+      "rank": 3178,
       "popularity": 547,
       "nsfw": "white",
       "media_type": "ona",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1440
     },
     "list_status": {
       "status": "completed",
@@ -1225,10 +1247,11 @@
       "end_date": "2026-02-26",
       "mean": 7.44,
       "rank": 2488,
-      "popularity": 4096,
+      "popularity": 4094,
       "nsfw": "white",
       "media_type": "ona",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1458
     },
     "list_status": {
       "status": "completed",
@@ -1277,10 +1300,11 @@
       "end_date": "2026-06-18",
       "mean": 7.25,
       "rank": 3492,
-      "popularity": 5419,
+      "popularity": 5415,
       "nsfw": "white",
       "media_type": "ona",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1401
     },
     "list_status": {
       "status": "completed",
@@ -1295,8 +1319,8 @@
       "id": 39555,
       "title": "Baki: Dai Raitaisai-hen",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1924/109353.webp",
-        "large": "https://cdn.myanimelist.net/images/anime/1924/109353l.webp"
+        "medium": "https://cdn.myanimelist.net/images/anime/1924/109353.jpg",
+        "large": "https://cdn.myanimelist.net/images/anime/1924/109353l.jpg"
       },
       "alternative_titles": {
         "synonyms": [
@@ -1332,7 +1356,8 @@
       "popularity": 1191,
       "nsfw": "white",
       "media_type": "ona",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1440
     },
     "list_status": {
       "status": "completed",
@@ -1388,7 +1413,8 @@
       "popularity": 377,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1470
     },
     "list_status": {
       "status": "completed",
@@ -1403,8 +1429,8 @@
       "id": 10030,
       "title": "Bakuman. 2nd Season",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/3/34923.jpg",
-        "large": "https://cdn.myanimelist.net/images/anime/3/34923l.jpg"
+        "medium": "https://cdn.myanimelist.net/images/anime/3/34923.webp",
+        "large": "https://cdn.myanimelist.net/images/anime/3/34923l.webp"
       },
       "alternative_titles": {
         "synonyms": [],
@@ -1442,7 +1468,8 @@
       "popularity": 754,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1470
     },
     "list_status": {
       "status": "completed",
@@ -1494,11 +1521,12 @@
       "start_date": "2012-10-06",
       "end_date": "2013-03-30",
       "mean": 8.51,
-      "rank": 156,
+      "rank": 157,
       "popularity": 822,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1470
     },
     "list_status": {
       "status": "completed",
@@ -1544,7 +1572,8 @@
       "popularity": 769,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1450
     },
     "list_status": {
       "status": "completed",
@@ -1559,8 +1588,8 @@
       "id": 9513,
       "title": "Beelzebub",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/3/28013.jpg",
-        "large": "https://cdn.myanimelist.net/images/anime/3/28013l.jpg"
+        "medium": "https://cdn.myanimelist.net/images/anime/3/28013.webp",
+        "large": "https://cdn.myanimelist.net/images/anime/3/28013l.webp"
       },
       "alternative_titles": {
         "synonyms": [],
@@ -1602,11 +1631,12 @@
       "start_date": "2011-01-09",
       "end_date": "2012-03-25",
       "mean": 7.84,
-      "rank": 1077,
+      "rank": 1076,
       "popularity": 400,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1470
     },
     "list_status": {
       "status": "completed",
@@ -1657,7 +1687,8 @@
       "popularity": 1233,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1380
     },
     "list_status": {
       "status": "completed",
@@ -1672,8 +1703,8 @@
       "id": 10218,
       "title": "Berserk: Ougon Jidai-hen I - Haou no Tamago",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/12/62179.jpg",
-        "large": "https://cdn.myanimelist.net/images/anime/12/62179l.jpg"
+        "medium": "https://cdn.myanimelist.net/images/anime/12/62179.webp",
+        "large": "https://cdn.myanimelist.net/images/anime/12/62179l.webp"
       },
       "alternative_titles": {
         "synonyms": [
@@ -1728,11 +1759,12 @@
       "start_date": "2012-02-04",
       "end_date": "2012-02-04",
       "mean": 7.71,
-      "rank": 1447,
+      "rank": 1448,
       "popularity": 1163,
       "nsfw": "white",
       "media_type": "movie",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 4607
     },
     "list_status": {
       "status": "plan_to_watch",
@@ -1747,8 +1779,8 @@
       "id": 12113,
       "title": "Berserk: Ougon Jidai-hen II - Doldrey Kouryaku",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/12/37193.webp",
-        "large": "https://cdn.myanimelist.net/images/anime/12/37193l.webp"
+        "medium": "https://cdn.myanimelist.net/images/anime/12/37193.jpg",
+        "large": "https://cdn.myanimelist.net/images/anime/12/37193l.jpg"
       },
       "alternative_titles": {
         "synonyms": [
@@ -1805,7 +1837,8 @@
       "popularity": 1240,
       "nsfw": "white",
       "media_type": "movie",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 5520
     },
     "list_status": {
       "status": "plan_to_watch",
@@ -1820,8 +1853,8 @@
       "id": 12115,
       "title": "Berserk: Ougon Jidai-hen III - Kourin",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/12/41305.jpg",
-        "large": "https://cdn.myanimelist.net/images/anime/12/41305l.jpg"
+        "medium": "https://cdn.myanimelist.net/images/anime/12/41305.webp",
+        "large": "https://cdn.myanimelist.net/images/anime/12/41305l.webp"
       },
       "alternative_titles": {
         "synonyms": [
@@ -1875,11 +1908,12 @@
       "start_date": "2013-02-01",
       "end_date": "2013-02-01",
       "mean": 8.21,
-      "rank": 440,
+      "rank": 441,
       "popularity": 1162,
       "nsfw": "white",
       "media_type": "movie",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 6759
     },
     "list_status": {
       "status": "plan_to_watch",
@@ -1928,7 +1962,8 @@
       "popularity": 10586,
       "nsfw": "white",
       "media_type": "ona",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1111
     },
     "list_status": {
       "status": "completed",
@@ -1973,11 +2008,12 @@
       "start_date": "2022-12-03",
       "end_date": "2024-08-10",
       "mean": 7.1,
-      "rank": 4403,
-      "popularity": 13387,
+      "rank": 4405,
+      "popularity": 13388,
       "nsfw": "white",
       "media_type": "ona",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 900
     },
     "list_status": {
       "status": "completed",
@@ -2024,7 +2060,8 @@
       "popularity": 52,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1430
     },
     "list_status": {
       "status": "completed",
@@ -2066,10 +2103,11 @@
       "start_date": "2026-10-03",
       "mean": 8.9,
       "rank": 23,
-      "popularity": 1498,
+      "popularity": 1497,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "currently_airing"
+      "status": "currently_airing",
+      "average_episode_duration": 1430
     },
     "list_status": {
       "status": "watching",
@@ -2084,8 +2122,8 @@
       "id": 48585,
       "title": "Black Clover: Mahou Tei no Ken",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1337/136363.webp",
-        "large": "https://cdn.myanimelist.net/images/anime/1337/136363l.webp"
+        "medium": "https://cdn.myanimelist.net/images/anime/1337/136363.jpg",
+        "large": "https://cdn.myanimelist.net/images/anime/1337/136363l.jpg"
       },
       "alternative_titles": {
         "synonyms": [
@@ -2121,7 +2159,8 @@
       "popularity": 1031,
       "nsfw": "white",
       "media_type": "movie",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 6780
     },
     "list_status": {
       "status": "completed",
@@ -2136,8 +2175,8 @@
       "id": 269,
       "title": "Bleach",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1541/147774.webp",
-        "large": "https://cdn.myanimelist.net/images/anime/1541/147774l.webp"
+        "medium": "https://cdn.myanimelist.net/images/anime/1541/147774.jpg",
+        "large": "https://cdn.myanimelist.net/images/anime/1541/147774l.jpg"
       },
       "alternative_titles": {
         "synonyms": [],
@@ -2171,7 +2210,8 @@
       "popularity": 32,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1440
     },
     "list_status": {
       "status": "completed",
@@ -2186,8 +2226,8 @@
       "id": 1686,
       "title": "Bleach Movie 1: Memories of Nobody",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1834/134488.webp",
-        "large": "https://cdn.myanimelist.net/images/anime/1834/134488l.webp"
+        "medium": "https://cdn.myanimelist.net/images/anime/1834/134488.jpg",
+        "large": "https://cdn.myanimelist.net/images/anime/1834/134488l.jpg"
       },
       "alternative_titles": {
         "synonyms": [],
@@ -2221,7 +2261,8 @@
       "popularity": 942,
       "nsfw": "white",
       "media_type": "movie",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 5576
     },
     "list_status": {
       "status": "completed",
@@ -2267,7 +2308,8 @@
       "popularity": 222,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1490
     },
     "list_status": {
       "status": "completed",
@@ -2317,7 +2359,8 @@
       "popularity": 6,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1470
     },
     "list_status": {
       "status": "completed",
@@ -2367,7 +2410,8 @@
       "popularity": 16,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1430
     },
     "list_status": {
       "status": "completed",
@@ -2382,8 +2426,8 @@
       "id": 36456,
       "title": "Boku no Hero Academia 3rd Season",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1319/92084.jpg",
-        "large": "https://cdn.myanimelist.net/images/anime/1319/92084l.jpg"
+        "medium": "https://cdn.myanimelist.net/images/anime/1319/92084.webp",
+        "large": "https://cdn.myanimelist.net/images/anime/1319/92084l.webp"
       },
       "alternative_titles": {
         "synonyms": [],
@@ -2417,7 +2461,8 @@
       "popularity": 25,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1400
     },
     "list_status": {
       "status": "completed",
@@ -2432,8 +2477,8 @@
       "id": 58437,
       "title": "Botsuraku Yotei no Kizoku dakedo, Hima Datta kara Mahou wo Kiwametemita",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1245/147612.webp",
-        "large": "https://cdn.myanimelist.net/images/anime/1245/147612l.webp"
+        "medium": "https://cdn.myanimelist.net/images/anime/1245/147612.jpg",
+        "large": "https://cdn.myanimelist.net/images/anime/1245/147612l.jpg"
       },
       "alternative_titles": {
         "synonyms": [
@@ -2461,11 +2506,12 @@
       "start_date": "2025-01-07",
       "end_date": "2025-03-25",
       "mean": 6.08,
-      "rank": 10695,
+      "rank": 10693,
       "popularity": 2580,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1430
     },
     "list_status": {
       "status": "completed",
@@ -2507,11 +2553,12 @@
       "start_date": "2023-10-05",
       "end_date": "2023-12-21",
       "mean": 6.72,
-      "rank": 6649,
-      "popularity": 1059,
+      "rank": 6648,
+      "popularity": 1058,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1420
     },
     "list_status": {
       "status": "completed",
@@ -2573,7 +2620,8 @@
       "popularity": 232,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1440
     },
     "list_status": {
       "status": "completed",
@@ -2588,8 +2636,8 @@
       "id": 1536,
       "title": "Busou Renkin",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/6/75566.jpg",
-        "large": "https://cdn.myanimelist.net/images/anime/6/75566l.jpg"
+        "medium": "https://cdn.myanimelist.net/images/anime/6/75566.webp",
+        "large": "https://cdn.myanimelist.net/images/anime/6/75566l.webp"
       },
       "alternative_titles": {
         "synonyms": [
@@ -2623,11 +2671,12 @@
       "start_date": "2006-10-05",
       "end_date": "2007-03-29",
       "mean": 7.29,
-      "rank": 3249,
-      "popularity": 1575,
+      "rank": 3250,
+      "popularity": 1576,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1440
     },
     "list_status": {
       "status": "completed",
@@ -2683,11 +2732,12 @@
       "start_date": "2011-04-15",
       "end_date": "2011-06-24",
       "mean": 7.14,
-      "rank": 4172,
+      "rank": 4169,
       "popularity": 841,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1375
     },
     "list_status": {
       "status": "completed",
@@ -2741,11 +2791,12 @@
       "start_date": "2023-06-22",
       "end_date": "2023-12-07",
       "mean": 8.13,
-      "rank": 553,
-      "popularity": 9171,
+      "rank": 552,
+      "popularity": 9172,
       "nsfw": "white",
       "media_type": "ona",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1380
     },
     "list_status": {
       "status": "completed",
@@ -2804,7 +2855,8 @@
       "popularity": 11808,
       "nsfw": "white",
       "media_type": "ona",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1304
     },
     "list_status": {
       "status": "watching",
@@ -2855,10 +2907,11 @@
       "end_date": "2024-08-03",
       "mean": 7.67,
       "rank": 1558,
-      "popularity": 12475,
+      "popularity": 12479,
       "nsfw": "white",
       "media_type": "ona",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1412
     },
     "list_status": {
       "status": "completed",
@@ -2908,11 +2961,12 @@
       "start_date": "2008-10-02",
       "end_date": "2009-03-16",
       "mean": 7.51,
-      "rank": 2175,
+      "rank": 2176,
       "popularity": 1558,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1422
     },
     "list_status": {
       "status": "completed",
@@ -2927,8 +2981,8 @@
       "id": 44511,
       "title": "Chainsaw Man",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1806/126216.jpg",
-        "large": "https://cdn.myanimelist.net/images/anime/1806/126216l.jpg"
+        "medium": "https://cdn.myanimelist.net/images/anime/1806/126216.webp",
+        "large": "https://cdn.myanimelist.net/images/anime/1806/126216l.webp"
       },
       "alternative_titles": {
         "synonyms": [
@@ -2968,7 +3022,8 @@
       "popularity": 46,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1452
     },
     "list_status": {
       "status": "completed",
@@ -2983,8 +3038,8 @@
       "id": 57555,
       "title": "Chainsaw Man Movie: Reze-hen",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1763/150638.webp",
-        "large": "https://cdn.myanimelist.net/images/anime/1763/150638l.webp"
+        "medium": "https://cdn.myanimelist.net/images/anime/1763/150638.jpg",
+        "large": "https://cdn.myanimelist.net/images/anime/1763/150638l.jpg"
       },
       "alternative_titles": {
         "synonyms": [
@@ -3024,7 +3079,8 @@
       "popularity": 440,
       "nsfw": "white",
       "media_type": "movie",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 5998
     },
     "list_status": {
       "status": "plan_to_watch",
@@ -3074,7 +3130,8 @@
       "popularity": 823,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1420
     },
     "list_status": {
       "status": "completed",
@@ -3130,7 +3187,8 @@
       "popularity": 326,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1380
     },
     "list_status": {
       "status": "completed",
@@ -3189,11 +3247,12 @@
       "start_date": "2006-10-06",
       "end_date": "2007-07-29",
       "mean": 8.71,
-      "rank": 62,
+      "rank": 63,
       "popularity": 23,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1440
     },
     "list_status": {
       "status": "completed",
@@ -3208,8 +3267,8 @@
       "id": 2904,
       "title": "Code Geass: Hangyaku no Lelouch R2",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1088/135089.webp",
-        "large": "https://cdn.myanimelist.net/images/anime/1088/135089l.webp"
+        "medium": "https://cdn.myanimelist.net/images/anime/1088/135089.jpg",
+        "large": "https://cdn.myanimelist.net/images/anime/1088/135089l.jpg"
       },
       "alternative_titles": {
         "synonyms": [
@@ -3254,7 +3313,8 @@
       "popularity": 50,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1440
     },
     "list_status": {
       "status": "completed",
@@ -3308,7 +3368,8 @@
       "popularity": 41,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1440
     },
     "list_status": {
       "status": "completed",
@@ -3323,8 +3384,8 @@
       "id": 42310,
       "title": "Cyberpunk: Edgerunners",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1818/126435.jpg",
-        "large": "https://cdn.myanimelist.net/images/anime/1818/126435l.jpg"
+        "medium": "https://cdn.myanimelist.net/images/anime/1818/126435.webp",
+        "large": "https://cdn.myanimelist.net/images/anime/1818/126435l.webp"
       },
       "alternative_titles": {
         "synonyms": [],
@@ -3358,7 +3419,8 @@
       "popularity": 158,
       "nsfw": "white",
       "media_type": "ona",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1500
     },
     "list_status": {
       "status": "completed",
@@ -3411,11 +3473,12 @@
       "start_date": "2006-10-03",
       "end_date": "2008-09-30",
       "mean": 8,
-      "rank": 771,
+      "rank": 772,
       "popularity": 324,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1380
     },
     "list_status": {
       "status": "completed",
@@ -3463,11 +3526,12 @@
       "start_date": "2021-12-03",
       "end_date": "2022-02-11",
       "mean": 7.49,
-      "rank": 2263,
-      "popularity": 2167,
+      "rank": 2264,
+      "popularity": 2165,
       "nsfw": "white",
       "media_type": "ona",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1531
     },
     "list_status": {
       "status": "completed",
@@ -3483,8 +3547,8 @@
       "id": 51898,
       "title": "Da Wang Rao Ming 2",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1749/126734.jpg",
-        "large": "https://cdn.myanimelist.net/images/anime/1749/126734l.jpg"
+        "medium": "https://cdn.myanimelist.net/images/anime/1749/126734.webp",
+        "large": "https://cdn.myanimelist.net/images/anime/1749/126734l.webp"
       },
       "alternative_titles": {
         "synonyms": [
@@ -3515,12 +3579,13 @@
       "num_episodes": 12,
       "start_date": "2023-12-30",
       "end_date": "2024-01-27",
-      "mean": 7.58,
-      "rank": 1879,
-      "popularity": 4887,
+      "mean": 7.59,
+      "rank": 1837,
+      "popularity": 4885,
       "nsfw": "white",
       "media_type": "ona",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1525
     },
     "list_status": {
       "status": "completed",
@@ -3585,11 +3650,12 @@
       "start_date": "2023-06-30",
       "end_date": "2024-06-07",
       "mean": 7.75,
-      "rank": 1325,
-      "popularity": 10758,
+      "rank": 1324,
+      "popularity": 10760,
       "nsfw": "white",
       "media_type": "ona",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1187
     },
     "list_status": {
       "status": "completed",
@@ -3648,12 +3714,13 @@
       "num_episodes": 52,
       "start_date": "2026-01-09",
       "end_date": "2026-12-18",
-      "mean": 7.11,
-      "rank": 4344,
+      "mean": 7.12,
+      "rank": 4290,
       "popularity": 13795,
       "nsfw": "white",
       "media_type": "ona",
-      "status": "currently_airing"
+      "status": "currently_airing",
+      "average_episode_duration": 1320
     },
     "list_status": {
       "status": "plan_to_watch",
@@ -3668,8 +3735,8 @@
       "id": 2025,
       "title": "Darker than Black: Kuro no Keiyakusha",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/5/19570.jpg",
-        "large": "https://cdn.myanimelist.net/images/anime/5/19570l.jpg"
+        "medium": "https://cdn.myanimelist.net/images/anime/5/19570.webp",
+        "large": "https://cdn.myanimelist.net/images/anime/5/19570l.webp"
       },
       "alternative_titles": {
         "synonyms": [
@@ -3701,7 +3768,8 @@
       "popularity": 194,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1440
     },
     "list_status": {
       "status": "completed",
@@ -3766,10 +3834,11 @@
       "end_date": "2011-07-03",
       "mean": 7.13,
       "rank": 4225,
-      "popularity": 122,
+      "popularity": 123,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1467
     },
     "list_status": {
       "status": "completed",
@@ -3817,11 +3886,12 @@
       "start_date": "2006-10-04",
       "end_date": "2007-06-27",
       "mean": 8.62,
-      "rank": 103,
+      "rank": 102,
       "popularity": 2,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1380
     },
     "list_status": {
       "status": "completed",
@@ -3869,7 +3939,8 @@
       "popularity": 2475,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1430
     },
     "list_status": {
       "status": "completed",
@@ -3928,11 +3999,12 @@
       "start_date": "2018-01-05",
       "end_date": "2018-01-05",
       "mean": 7.74,
-      "rank": 1353,
+      "rank": 1354,
       "popularity": 128,
       "nsfw": "white",
       "media_type": "ona",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1489
     },
     "list_status": {
       "status": "completed",
@@ -3947,8 +4019,8 @@
       "id": 18689,
       "title": "Diamond no Ace",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/5/54235.webp",
-        "large": "https://cdn.myanimelist.net/images/anime/5/54235l.webp"
+        "medium": "https://cdn.myanimelist.net/images/anime/5/54235.jpg",
+        "large": "https://cdn.myanimelist.net/images/anime/5/54235l.jpg"
       },
       "alternative_titles": {
         "synonyms": [
@@ -3982,11 +4054,12 @@
       "start_date": "2013-10-06",
       "end_date": "2015-03-29",
       "mean": 8.12,
-      "rank": 571,
+      "rank": 570,
       "popularity": 1072,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1440
     },
     "list_status": {
       "status": "completed",
@@ -4039,7 +4112,8 @@
       "popularity": 1787,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1440
     },
     "list_status": {
       "status": "completed",
@@ -4099,11 +4173,12 @@
       "start_date": "2018-01-20",
       "end_date": "2018-07-14",
       "mean": 7.94,
-      "rank": 868,
+      "rank": 867,
       "popularity": 4485,
       "nsfw": "white",
       "media_type": "ona",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1200
     },
     "list_status": {
       "status": "completed",
@@ -4118,8 +4193,8 @@
       "id": 37822,
       "title": "Douluo Dalu 2nd Season",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1538/93566.jpg",
-        "large": "https://cdn.myanimelist.net/images/anime/1538/93566l.jpg"
+        "medium": "https://cdn.myanimelist.net/images/anime/1538/93566.webp",
+        "large": "https://cdn.myanimelist.net/images/anime/1538/93566l.webp"
       },
       "alternative_titles": {
         "synonyms": [],
@@ -4154,10 +4229,11 @@
       "end_date": "2023-06-10",
       "mean": 8.34,
       "rank": 293,
-      "popularity": 5216,
+      "popularity": 5217,
       "nsfw": "white",
       "media_type": "ona",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1230
     },
     "list_status": {
       "status": "completed",
@@ -4211,7 +4287,8 @@
       "popularity": 8260,
       "nsfw": "white",
       "media_type": "ona",
-      "status": "currently_airing"
+      "status": "currently_airing",
+      "average_episode_duration": 1200
     },
     "list_status": {
       "status": "watching",
@@ -4273,10 +4350,11 @@
       "end_date": "2017-04-01",
       "mean": 7.23,
       "rank": 3628,
-      "popularity": 6002,
+      "popularity": 6001,
       "nsfw": "white",
       "media_type": "ona",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1185
     },
     "list_status": {
       "status": "completed",
@@ -4291,8 +4369,8 @@
       "id": 37176,
       "title": "Doupo Cangqiong 2nd Season",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1283/90230.jpg",
-        "large": "https://cdn.myanimelist.net/images/anime/1283/90230l.jpg"
+        "medium": "https://cdn.myanimelist.net/images/anime/1283/90230.webp",
+        "large": "https://cdn.myanimelist.net/images/anime/1283/90230l.webp"
       },
       "alternative_titles": {
         "synonyms": [
@@ -4338,7 +4416,8 @@
       "popularity": 6830,
       "nsfw": "white",
       "media_type": "ona",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1181
     },
     "list_status": {
       "status": "completed",
@@ -4396,11 +4475,12 @@
       "start_date": "2019-07-21",
       "end_date": "2019-09-29",
       "mean": 7.88,
-      "rank": 990,
-      "popularity": 6939,
+      "rank": 989,
+      "popularity": 6937,
       "nsfw": "white",
       "media_type": "ona",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1380
     },
     "list_status": {
       "status": "completed",
@@ -4462,7 +4542,8 @@
       "popularity": 7246,
       "nsfw": "white",
       "media_type": "ona",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1440
     },
     "list_status": {
       "status": "completed",
@@ -4519,10 +4600,11 @@
       "end_date": "2026-11-15",
       "mean": 8.52,
       "rank": 150,
-      "popularity": 6678,
+      "popularity": 6677,
       "nsfw": "white",
       "media_type": "ona",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1440
     },
     "list_status": {
       "status": "watching",
@@ -4537,8 +4619,8 @@
       "id": 49701,
       "title": "Doupo Cangqiong: San Nian Zhi Yue",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1029/118861.webp",
-        "large": "https://cdn.myanimelist.net/images/anime/1029/118861l.webp"
+        "medium": "https://cdn.myanimelist.net/images/anime/1029/118861.jpg",
+        "large": "https://cdn.myanimelist.net/images/anime/1029/118861l.jpg"
       },
       "alternative_titles": {
         "synonyms": [
@@ -4578,11 +4660,12 @@
       "start_date": "2021-10-31",
       "end_date": "2022-01-16",
       "mean": 8.51,
-      "rank": 157,
+      "rank": 158,
       "popularity": 6936,
       "nsfw": "white",
       "media_type": "ona",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1440
     },
     "list_status": {
       "status": "completed",
@@ -4628,7 +4711,8 @@
       "popularity": 49,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1440
     },
     "list_status": {
       "status": "completed",
@@ -4678,7 +4762,8 @@
       "popularity": 401,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1440
     },
     "list_status": {
       "status": "plan_to_watch",
@@ -4693,8 +4778,8 @@
       "id": 50612,
       "title": "Dr. Stone: Ryuusui",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1071/124921.webp",
-        "large": "https://cdn.myanimelist.net/images/anime/1071/124921l.webp"
+        "medium": "https://cdn.myanimelist.net/images/anime/1071/124921.jpg",
+        "large": "https://cdn.myanimelist.net/images/anime/1071/124921l.jpg"
       },
       "alternative_titles": {
         "synonyms": [],
@@ -4724,7 +4809,8 @@
       "popularity": 681,
       "nsfw": "white",
       "media_type": "tv_special",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 3240
     },
     "list_status": {
       "status": "watching",
@@ -4740,8 +4826,8 @@
       "id": 40852,
       "title": "Dr. Stone: Stone Wars",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1711/110614.webp",
-        "large": "https://cdn.myanimelist.net/images/anime/1711/110614l.webp"
+        "medium": "https://cdn.myanimelist.net/images/anime/1711/110614.jpg",
+        "large": "https://cdn.myanimelist.net/images/anime/1711/110614l.jpg"
       },
       "alternative_titles": {
         "synonyms": [
@@ -4774,7 +4860,8 @@
       "popularity": 137,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1440
     },
     "list_status": {
       "status": "completed",
@@ -4836,7 +4923,8 @@
       "popularity": 155,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1480
     },
     "list_status": {
       "status": "completed",
@@ -4851,8 +4939,8 @@
       "id": 225,
       "title": "Dragon Ball GT",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1262/93119.webp",
-        "large": "https://cdn.myanimelist.net/images/anime/1262/93119l.webp"
+        "medium": "https://cdn.myanimelist.net/images/anime/1262/93119.jpg",
+        "large": "https://cdn.myanimelist.net/images/anime/1262/93119l.jpg"
       },
       "alternative_titles": {
         "synonyms": [
@@ -4897,7 +4985,8 @@
       "popularity": 359,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1440
     },
     "list_status": {
       "status": "completed",
@@ -4913,8 +5002,8 @@
       "id": 987,
       "title": "Dragon Ball GT: Gokuu Gaiden! Yuuki no Akashi wa Suushinchuu",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1128/121990.jpg",
-        "large": "https://cdn.myanimelist.net/images/anime/1128/121990l.jpg"
+        "medium": "https://cdn.myanimelist.net/images/anime/1128/121990.webp",
+        "large": "https://cdn.myanimelist.net/images/anime/1128/121990l.webp"
       },
       "alternative_titles": {
         "synonyms": [
@@ -4954,11 +5043,12 @@
       "start_date": "1997-03-26",
       "end_date": "1997-03-26",
       "mean": 6.57,
-      "rank": 7678,
+      "rank": 7677,
       "popularity": 2700,
       "nsfw": "white",
       "media_type": "tv_special",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 2640
     },
     "list_status": {
       "status": "completed",
@@ -5022,7 +5112,8 @@
       "popularity": 622,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1405
     },
     "list_status": {
       "status": "completed",
@@ -5037,8 +5128,8 @@
       "id": 30694,
       "title": "Dragon Ball Super",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/7/74606.webp",
-        "large": "https://cdn.myanimelist.net/images/anime/7/74606l.webp"
+        "medium": "https://cdn.myanimelist.net/images/anime/7/74606.jpg",
+        "large": "https://cdn.myanimelist.net/images/anime/7/74606l.jpg"
       },
       "alternative_titles": {
         "synonyms": [
@@ -5080,11 +5171,12 @@
       "start_date": "2015-07-05",
       "end_date": "2018-03-25",
       "mean": 7.48,
-      "rank": 2310,
+      "rank": 2309,
       "popularity": 227,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1405
     },
     "list_status": {
       "status": "completed",
@@ -5136,11 +5228,12 @@
       "start_date": "2018-12-14",
       "end_date": "2018-12-14",
       "mean": 8.21,
-      "rank": 442,
+      "rank": 443,
       "popularity": 557,
       "nsfw": "white",
       "media_type": "movie",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 6000
     },
     "list_status": {
       "status": "completed",
@@ -5155,8 +5248,8 @@
       "id": 48903,
       "title": "Dragon Ball Super: Super Hero",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1501/122797.webp",
-        "large": "https://cdn.myanimelist.net/images/anime/1501/122797l.webp"
+        "medium": "https://cdn.myanimelist.net/images/anime/1501/122797.jpg",
+        "large": "https://cdn.myanimelist.net/images/anime/1501/122797l.jpg"
       },
       "alternative_titles": {
         "synonyms": [
@@ -5192,11 +5285,12 @@
       "start_date": "2022-06-11",
       "end_date": "2022-06-11",
       "mean": 7.59,
-      "rank": 1838,
+      "rank": 1840,
       "popularity": 1772,
       "nsfw": "white",
       "media_type": "movie",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 5940
     },
     "list_status": {
       "status": "completed",
@@ -5211,8 +5305,8 @@
       "id": 813,
       "title": "Dragon Ball Z",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1277/142022.webp",
-        "large": "https://cdn.myanimelist.net/images/anime/1277/142022l.webp"
+        "medium": "https://cdn.myanimelist.net/images/anime/1277/142022.jpg",
+        "large": "https://cdn.myanimelist.net/images/anime/1277/142022l.jpg"
       },
       "alternative_titles": {
         "synonyms": [
@@ -5253,11 +5347,12 @@
       "start_date": "1989-04-26",
       "end_date": "1996-01-31",
       "mean": 8.22,
-      "rank": 430,
+      "rank": 431,
       "popularity": 118,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1450
     },
     "list_status": {
       "status": "completed",
@@ -5272,8 +5367,8 @@
       "id": 985,
       "title": "Dragon Ball Z Special 2: Zetsubou e no Hankou!! Nokosareta Chousenshi - Gohan to Trunks",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/7/10207.jpg",
-        "large": "https://cdn.myanimelist.net/images/anime/7/10207l.jpg"
+        "medium": "https://cdn.myanimelist.net/images/anime/7/10207.webp",
+        "large": "https://cdn.myanimelist.net/images/anime/7/10207l.webp"
       },
       "alternative_titles": {
         "synonyms": [
@@ -5305,11 +5400,12 @@
       "start_date": "1993-02-24",
       "end_date": "1993-02-24",
       "mean": 7.84,
-      "rank": 1080,
-      "popularity": 1961,
+      "rank": 1079,
+      "popularity": 1960,
       "nsfw": "white",
       "media_type": "tv_special",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 2880
     },
     "list_status": {
       "status": "completed",
@@ -5371,7 +5467,8 @@
       "popularity": 2068,
       "nsfw": "white",
       "media_type": "special",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1195
     },
     "list_status": {
       "status": "completed",
@@ -5443,11 +5540,12 @@
       "start_date": "2016-10-07",
       "end_date": "2016-12-23",
       "mean": 7.88,
-      "rank": 991,
+      "rank": 990,
       "popularity": 409,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1480
     },
     "list_status": {
       "status": "completed",
@@ -5497,7 +5595,8 @@
       "popularity": 78,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1422
     },
     "list_status": {
       "status": "completed",
@@ -5542,11 +5641,12 @@
       "start_date": "2019-07-13",
       "end_date": "2019-09-28",
       "mean": 7.24,
-      "rank": 3563,
+      "rank": 3564,
       "popularity": 231,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1422
     },
     "list_status": {
       "status": "completed",
@@ -5561,8 +5661,8 @@
       "id": 40454,
       "title": "Dungeon ni Deai wo Motomeru no wa Machigatteiru Darou ka III",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1523/108380.webp",
-        "large": "https://cdn.myanimelist.net/images/anime/1523/108380l.webp"
+        "medium": "https://cdn.myanimelist.net/images/anime/1523/108380.jpg",
+        "large": "https://cdn.myanimelist.net/images/anime/1523/108380l.jpg"
       },
       "alternative_titles": {
         "synonyms": [
@@ -5591,11 +5691,12 @@
       "start_date": "2020-10-03",
       "end_date": "2020-12-19",
       "mean": 7.47,
-      "rank": 2353,
+      "rank": 2355,
       "popularity": 356,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1422
     },
     "list_status": {
       "status": "completed",
@@ -5640,11 +5741,12 @@
       "start_date": "2022-07-23",
       "end_date": "2022-10-01",
       "mean": 7.75,
-      "rank": 1326,
+      "rank": 1325,
       "popularity": 657,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1425
     },
     "list_status": {
       "status": "completed",
@@ -5659,8 +5761,8 @@
       "id": 53111,
       "title": "Dungeon ni Deai wo Motomeru no wa Machigatteiru Darou ka IV: Shin Shou - Yakusai-hen",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1476/128693.jpg",
-        "large": "https://cdn.myanimelist.net/images/anime/1476/128693l.jpg"
+        "medium": "https://cdn.myanimelist.net/images/anime/1476/128693.webp",
+        "large": "https://cdn.myanimelist.net/images/anime/1476/128693l.webp"
       },
       "alternative_titles": {
         "synonyms": [
@@ -5692,7 +5794,8 @@
       "popularity": 939,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1422
     },
     "list_status": {
       "status": "completed",
@@ -5707,8 +5810,8 @@
       "id": 57066,
       "title": "Dungeon ni Deai wo Motomeru no wa Machigatteiru Darou ka V: Houjou no Megami-hen",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1299/144738.jpg",
-        "large": "https://cdn.myanimelist.net/images/anime/1299/144738l.jpg"
+        "medium": "https://cdn.myanimelist.net/images/anime/1299/144738.webp",
+        "large": "https://cdn.myanimelist.net/images/anime/1299/144738l.webp"
       },
       "alternative_titles": {
         "synonyms": [
@@ -5741,7 +5844,8 @@
       "popularity": 1251,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1422
     },
     "list_status": {
       "status": "completed",
@@ -5756,8 +5860,8 @@
       "id": 6746,
       "title": "Durarara!!",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/10/71772.webp",
-        "large": "https://cdn.myanimelist.net/images/anime/10/71772l.webp"
+        "medium": "https://cdn.myanimelist.net/images/anime/10/71772.jpg",
+        "large": "https://cdn.myanimelist.net/images/anime/10/71772l.jpg"
       },
       "alternative_titles": {
         "synonyms": [
@@ -5793,7 +5897,8 @@
       "popularity": 101,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1460
     },
     "list_status": {
       "status": "completed",
@@ -5809,8 +5914,8 @@
       "id": 38671,
       "title": "Enen no Shouboutai",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1664/103275.webp",
-        "large": "https://cdn.myanimelist.net/images/anime/1664/103275l.webp"
+        "medium": "https://cdn.myanimelist.net/images/anime/1664/103275.jpg",
+        "large": "https://cdn.myanimelist.net/images/anime/1664/103275l.jpg"
       },
       "alternative_titles": {
         "synonyms": [
@@ -5846,11 +5951,12 @@
       "start_date": "2019-07-06",
       "end_date": "2019-12-28",
       "mean": 7.71,
-      "rank": 1449,
+      "rank": 1450,
       "popularity": 91,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1438
     },
     "list_status": {
       "status": "completed",
@@ -5865,8 +5971,8 @@
       "id": 15,
       "title": "Eyeshield 21",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1079/133529.jpg",
-        "large": "https://cdn.myanimelist.net/images/anime/1079/133529l.jpg"
+        "medium": "https://cdn.myanimelist.net/images/anime/1079/133529.webp",
+        "large": "https://cdn.myanimelist.net/images/anime/1079/133529l.webp"
       },
       "alternative_titles": {
         "synonyms": [
@@ -5894,11 +6000,12 @@
       "start_date": "2005-04-06",
       "end_date": "2008-03-19",
       "mean": 7.91,
-      "rank": 925,
-      "popularity": 1446,
+      "rank": 926,
+      "popularity": 1447,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1380
     },
     "list_status": {
       "status": "completed",
@@ -5913,8 +6020,8 @@
       "id": 6702,
       "title": "Fairy Tail",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/5/18179.webp",
-        "large": "https://cdn.myanimelist.net/images/anime/5/18179l.webp"
+        "medium": "https://cdn.myanimelist.net/images/anime/5/18179.jpg",
+        "large": "https://cdn.myanimelist.net/images/anime/5/18179l.jpg"
       },
       "alternative_titles": {
         "synonyms": [],
@@ -5944,11 +6051,12 @@
       "start_date": "2009-10-12",
       "end_date": "2013-03-30",
       "mean": 7.57,
-      "rank": 1926,
+      "rank": 1924,
       "popularity": 61,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1484
     },
     "list_status": {
       "status": "completed",
@@ -5963,8 +6071,8 @@
       "id": 22043,
       "title": "Fairy Tail (2014)",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/3/60551.webp",
-        "large": "https://cdn.myanimelist.net/images/anime/3/60551l.webp"
+        "medium": "https://cdn.myanimelist.net/images/anime/3/60551.jpg",
+        "large": "https://cdn.myanimelist.net/images/anime/3/60551l.jpg"
       },
       "alternative_titles": {
         "synonyms": [
@@ -5996,11 +6104,12 @@
       "start_date": "2014-04-05",
       "end_date": "2016-03-26",
       "mean": 7.66,
-      "rank": 1589,
+      "rank": 1591,
       "popularity": 174,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1460
     },
     "list_status": {
       "status": "completed",
@@ -6015,8 +6124,8 @@
       "id": 62927,
       "title": "Fangkai Nage Nuwu",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1381/153536.jpg",
-        "large": "https://cdn.myanimelist.net/images/anime/1381/153536l.jpg"
+        "medium": "https://cdn.myanimelist.net/images/anime/1381/153536.webp",
+        "large": "https://cdn.myanimelist.net/images/anime/1381/153536l.webp"
       },
       "alternative_titles": {
         "synonyms": [
@@ -6041,10 +6150,11 @@
       "end_date": "2026-04-20",
       "mean": 8.18,
       "rank": 484,
-      "popularity": 4209,
+      "popularity": 4204,
       "nsfw": "white",
       "media_type": "ona",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1560
     },
     "list_status": {
       "status": "plan_to_watch",
@@ -6103,11 +6213,12 @@
       "start_date": "2020-07-25",
       "end_date": "2020-11-29",
       "mean": 7.75,
-      "rank": 1328,
-      "popularity": 7801,
+      "rank": 1327,
+      "popularity": 7802,
       "nsfw": "white",
       "media_type": "ona",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1080
     },
     "list_status": {
       "status": "completed",
@@ -6163,12 +6274,13 @@
       "num_episodes": 51,
       "start_date": "2021-11-14",
       "end_date": "2022-10-15",
-      "mean": 7.99,
-      "rank": 786,
+      "mean": 8,
+      "rank": 773,
       "popularity": 9305,
       "nsfw": "white",
       "media_type": "ona",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1140
     },
     "list_status": {
       "status": "completed",
@@ -6223,11 +6335,12 @@
       "start_date": "2025-01-18",
       "end_date": "2026-01-03",
       "mean": 8.51,
-      "rank": 158,
-      "popularity": 10795,
+      "rank": 159,
+      "popularity": 10796,
       "nsfw": "white",
       "media_type": "ona",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1200
     },
     "list_status": {
       "status": "plan_to_watch",
@@ -6289,10 +6402,11 @@
       "end_date": "2024-10-19",
       "mean": 8.36,
       "rank": 274,
-      "popularity": 10110,
+      "popularity": 10109,
       "nsfw": "white",
       "media_type": "ona",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1200
     },
     "list_status": {
       "status": "completed",
@@ -6307,8 +6421,8 @@
       "id": 55993,
       "title": "Fanren Xiu Xian Zhuan: Xinghai Feichi Prologue",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1255/155879.webp",
-        "large": "https://cdn.myanimelist.net/images/anime/1255/155879l.webp"
+        "medium": "https://cdn.myanimelist.net/images/anime/1255/155879.jpg",
+        "large": "https://cdn.myanimelist.net/images/anime/1255/155879l.jpg"
       },
       "alternative_titles": {
         "synonyms": [
@@ -6347,11 +6461,12 @@
       "start_date": "2023-07-30",
       "end_date": "2023-08-20",
       "mean": 7.95,
-      "rank": 852,
+      "rank": 851,
       "popularity": 6297,
       "nsfw": "white",
       "media_type": "ona",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1409
     },
     "list_status": {
       "status": "completed",
@@ -6408,10 +6523,11 @@
       "end_date": "2021-02-14",
       "mean": 7.62,
       "rank": 1727,
-      "popularity": 10207,
+      "popularity": 10211,
       "nsfw": "white",
       "media_type": "ona",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1080
     },
     "list_status": {
       "status": "completed",
@@ -6459,11 +6575,12 @@
       "start_date": "2006-01-07",
       "end_date": "2006-06-17",
       "mean": 7.27,
-      "rank": 3369,
+      "rank": 3368,
       "popularity": 195,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1470
     },
     "list_status": {
       "status": "completed",
@@ -6508,11 +6625,12 @@
       "start_date": "2015-04-05",
       "end_date": "2015-06-28",
       "mean": 8.32,
-      "rank": 307,
+      "rank": 306,
       "popularity": 224,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1480
     },
     "list_status": {
       "status": "completed",
@@ -6527,8 +6645,8 @@
       "id": 10087,
       "title": "Fate/Zero",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1887/117644.jpg",
-        "large": "https://cdn.myanimelist.net/images/anime/1887/117644l.jpg"
+        "medium": "https://cdn.myanimelist.net/images/anime/1887/117644.webp",
+        "large": "https://cdn.myanimelist.net/images/anime/1887/117644l.webp"
       },
       "alternative_titles": {
         "synonyms": [],
@@ -6558,7 +6676,8 @@
       "popularity": 84,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1629
     },
     "list_status": {
       "status": "completed",
@@ -6573,8 +6692,8 @@
       "id": 18507,
       "title": "Free!",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/6/51107.webp",
-        "large": "https://cdn.myanimelist.net/images/anime/6/51107l.webp"
+        "medium": "https://cdn.myanimelist.net/images/anime/6/51107.jpg",
+        "large": "https://cdn.myanimelist.net/images/anime/6/51107l.jpg"
       },
       "alternative_titles": {
         "synonyms": [
@@ -6598,11 +6717,12 @@
       "start_date": "2013-07-04",
       "end_date": "2013-09-26",
       "mean": 7.32,
-      "rank": 3088,
+      "rank": 3086,
       "popularity": 264,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1415
     },
     "list_status": {
       "status": "completed",
@@ -6664,11 +6784,12 @@
       "start_date": "2003-10-04",
       "end_date": "2004-10-02",
       "mean": 8.12,
-      "rank": 572,
+      "rank": 571,
       "popularity": 92,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1440
     },
     "list_status": {
       "status": "completed",
@@ -6731,7 +6852,8 @@
       "popularity": 3,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1460
     },
     "list_status": {
       "status": "completed",
@@ -6746,8 +6868,8 @@
       "id": 384,
       "title": "Gantz",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/13/5998.jpg",
-        "large": "https://cdn.myanimelist.net/images/anime/13/5998l.jpg"
+        "medium": "https://cdn.myanimelist.net/images/anime/13/5998.webp",
+        "large": "https://cdn.myanimelist.net/images/anime/13/5998l.webp"
       },
       "alternative_titles": {
         "synonyms": [
@@ -6807,7 +6929,8 @@
       "popularity": 719,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1370
     },
     "list_status": {
       "status": "completed",
@@ -6859,11 +6982,12 @@
       "start_date": "2002-10-05",
       "end_date": "2003-09-20",
       "mean": 7.57,
-      "rank": 1929,
+      "rank": 1927,
       "popularity": 2037,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1440
     },
     "list_status": {
       "status": "completed",
@@ -6878,8 +7002,8 @@
       "id": 37349,
       "title": "Goblin Slayer",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1719/95621.webp",
-        "large": "https://cdn.myanimelist.net/images/anime/1719/95621l.webp"
+        "medium": "https://cdn.myanimelist.net/images/anime/1719/95621.jpg",
+        "large": "https://cdn.myanimelist.net/images/anime/1719/95621l.jpg"
       },
       "alternative_titles": {
         "synonyms": [],
@@ -6909,11 +7033,12 @@
       "start_date": "2018-10-07",
       "end_date": "2018-12-30",
       "mean": 7.41,
-      "rank": 2630,
+      "rank": 2631,
       "popularity": 135,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1420
     },
     "list_status": {
       "status": "completed",
@@ -6965,7 +7090,8 @@
       "popularity": 650,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1420
     },
     "list_status": {
       "status": "watching",
@@ -7007,11 +7133,12 @@
       "start_date": "2017-11-17",
       "end_date": "2017-11-17",
       "mean": 6.43,
-      "rank": 8591,
-      "popularity": 3118,
+      "rank": 8594,
+      "popularity": 3119,
       "nsfw": "white",
       "media_type": "movie",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 5265
     },
     "list_status": {
       "status": "completed",
@@ -7062,7 +7189,8 @@
       "popularity": 1644,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1500
     },
     "list_status": {
       "status": "completed",
@@ -7113,11 +7241,12 @@
       "start_date": "2001-07-24",
       "end_date": "2001-12-25",
       "mean": 7.48,
-      "rank": 2315,
-      "popularity": 2329,
+      "rank": 2314,
+      "popularity": 2328,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1460
     },
     "list_status": {
       "status": "completed",
@@ -7174,7 +7303,8 @@
       "popularity": 223,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1550
     },
     "list_status": {
       "status": "completed",
@@ -7189,8 +7319,8 @@
       "id": 63632,
       "title": "Guimi Zhi Zhu: Wu Mian Ren Pian",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1756/158774.webp",
-        "large": "https://cdn.myanimelist.net/images/anime/1756/158774l.webp"
+        "medium": "https://cdn.myanimelist.net/images/anime/1756/158774.jpg",
+        "large": "https://cdn.myanimelist.net/images/anime/1756/158774l.jpg"
       },
       "alternative_titles": {
         "synonyms": [
@@ -7200,7 +7330,7 @@
           "诡秘之主 第二季",
           "LOTM"
         ],
-        "en": "",
+        "en": "Lord of Mysteries Season 2",
         "ja": "诡秘之主 无面人篇"
       },
       "genres": [
@@ -7232,10 +7362,11 @@
       "synopsis": "After his resurrection, Klein, now known as Sherlock, becomes a private detective. While taking on cases, he inadvertently provokes a spy organization. With the help of his bodyguard Sharron, as well as the assistance of Audrey and others, he faces many enemies, including the powerful Ambassador of Intis. In a later case, Klein unexpectedly discovers ruins from the Tudor dynasty. While continuing his detective work, Klein searches for clues to his advancement while also pursuing his enemies, Lanevus and Ince…\n\n(Source: Tencent, translated & edited)",
       "num_episodes": 0,
       "start_date": "2027-01",
-      "popularity": 5586,
+      "popularity": 5577,
       "nsfw": "white",
       "media_type": "ona",
-      "status": "not_yet_aired"
+      "status": "not_yet_aired",
+      "average_episode_duration": 0
     },
     "list_status": {
       "status": "plan_to_watch",
@@ -7250,8 +7381,8 @@
       "id": 49818,
       "title": "Guimi Zhi Zhu: Xiaochou Pian",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1952/149229.jpg",
-        "large": "https://cdn.myanimelist.net/images/anime/1952/149229l.jpg"
+        "medium": "https://cdn.myanimelist.net/images/anime/1952/149229.webp",
+        "large": "https://cdn.myanimelist.net/images/anime/1952/149229l.webp"
       },
       "alternative_titles": {
         "synonyms": [
@@ -7294,10 +7425,11 @@
       "end_date": "2025-08-16",
       "mean": 8.61,
       "rank": 108,
-      "popularity": 1229,
+      "popularity": 1228,
       "nsfw": "white",
       "media_type": "ona",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 2100
     },
     "list_status": {
       "status": "completed",
@@ -7312,8 +7444,8 @@
       "id": 31859,
       "title": "Hai to Gensou no Grimgar",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/13/77976.webp",
-        "large": "https://cdn.myanimelist.net/images/anime/13/77976l.webp"
+        "medium": "https://cdn.myanimelist.net/images/anime/13/77976.jpg",
+        "large": "https://cdn.myanimelist.net/images/anime/13/77976l.jpg"
       },
       "alternative_titles": {
         "synonyms": [
@@ -7350,11 +7482,12 @@
       "start_date": "2016-01-11",
       "end_date": "2016-03-28",
       "mean": 7.66,
-      "rank": 1591,
+      "rank": 1593,
       "popularity": 286,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1440
     },
     "list_status": {
       "status": "completed",
@@ -7369,8 +7502,8 @@
       "id": 20583,
       "title": "Haikyuu!!",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/7/76014.jpg",
-        "large": "https://cdn.myanimelist.net/images/anime/7/76014l.jpg"
+        "medium": "https://cdn.myanimelist.net/images/anime/7/76014.webp",
+        "large": "https://cdn.myanimelist.net/images/anime/7/76014l.webp"
       },
       "alternative_titles": {
         "synonyms": [
@@ -7407,7 +7540,8 @@
       "popularity": 36,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1440
     },
     "list_status": {
       "status": "completed",
@@ -7459,7 +7593,8 @@
       "popularity": 88,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1440
     },
     "list_status": {
       "status": "completed",
@@ -7474,8 +7609,8 @@
       "id": 263,
       "title": "Hajime no Ippo",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/4/86334.jpg",
-        "large": "https://cdn.myanimelist.net/images/anime/4/86334l.jpg"
+        "medium": "https://cdn.myanimelist.net/images/anime/4/86334.webp",
+        "large": "https://cdn.myanimelist.net/images/anime/4/86334l.webp"
       },
       "alternative_titles": {
         "synonyms": [
@@ -7508,7 +7643,8 @@
       "popularity": 338,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1435
     },
     "list_status": {
       "status": "completed",
@@ -7556,7 +7692,8 @@
       "popularity": 1721,
       "nsfw": "white",
       "media_type": "tv_special",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 5488
     },
     "list_status": {
       "status": "completed",
@@ -7602,7 +7739,8 @@
       "popularity": 2023,
       "nsfw": "white",
       "media_type": "ova",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 3660
     },
     "list_status": {
       "status": "completed",
@@ -7617,8 +7755,8 @@
       "id": 5258,
       "title": "Hajime no Ippo: New Challenger",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/8/56617.webp",
-        "large": "https://cdn.myanimelist.net/images/anime/8/56617l.webp"
+        "medium": "https://cdn.myanimelist.net/images/anime/8/56617.jpg",
+        "large": "https://cdn.myanimelist.net/images/anime/8/56617l.jpg"
       },
       "alternative_titles": {
         "synonyms": [
@@ -7652,7 +7790,8 @@
       "popularity": 868,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1380
     },
     "list_status": {
       "status": "completed",
@@ -7701,7 +7840,8 @@
       "popularity": 943,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1320
     },
     "list_status": {
       "status": "completed",
@@ -7716,8 +7856,8 @@
       "id": 54362,
       "title": "Hametsu no Oukoku",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1610/138189.jpg",
-        "large": "https://cdn.myanimelist.net/images/anime/1610/138189l.jpg"
+        "medium": "https://cdn.myanimelist.net/images/anime/1610/138189.webp",
+        "large": "https://cdn.myanimelist.net/images/anime/1610/138189l.webp"
       },
       "alternative_titles": {
         "synonyms": [],
@@ -7755,11 +7895,12 @@
       "start_date": "2023-10-07",
       "end_date": "2023-12-23",
       "mean": 6.22,
-      "rank": 9889,
-      "popularity": 1228,
+      "rank": 9887,
+      "popularity": 1229,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1467
     },
     "list_status": {
       "status": "watching",
@@ -7774,8 +7915,8 @@
       "id": 42940,
       "title": "Hanma Baki: Son of Ogre",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1628/119353.jpg",
-        "large": "https://cdn.myanimelist.net/images/anime/1628/119353l.jpg"
+        "medium": "https://cdn.myanimelist.net/images/anime/1628/119353.webp",
+        "large": "https://cdn.myanimelist.net/images/anime/1628/119353l.webp"
       },
       "alternative_titles": {
         "synonyms": [
@@ -7811,7 +7952,8 @@
       "popularity": 1393,
       "nsfw": "white",
       "media_type": "ona",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1481
     },
     "list_status": {
       "status": "completed",
@@ -7826,8 +7968,8 @@
       "id": 51318,
       "title": "Hanma Baki: Son of Ogre 2nd Season",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1800/135847.jpg",
-        "large": "https://cdn.myanimelist.net/images/anime/1800/135847l.jpg"
+        "medium": "https://cdn.myanimelist.net/images/anime/1800/135847.webp",
+        "large": "https://cdn.myanimelist.net/images/anime/1800/135847l.webp"
       },
       "alternative_titles": {
         "synonyms": [
@@ -7860,10 +8002,11 @@
       "end_date": "2023-08-24",
       "mean": 7.89,
       "rank": 969,
-      "popularity": 2115,
+      "popularity": 2114,
       "nsfw": "white",
       "media_type": "ona",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1500
     },
     "list_status": {
       "status": "completed",
@@ -7878,8 +8021,8 @@
       "id": 57892,
       "title": "Hazurewaku no \"Joutai Ijou Skill\" de Saikyou ni Natta Ore ga Subete wo Juurin suru made",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1914/143630.webp",
-        "large": "https://cdn.myanimelist.net/images/anime/1914/143630l.webp"
+        "medium": "https://cdn.myanimelist.net/images/anime/1914/143630.jpg",
+        "large": "https://cdn.myanimelist.net/images/anime/1914/143630l.jpg"
       },
       "alternative_titles": {
         "synonyms": [
@@ -7916,7 +8059,8 @@
       "popularity": 1188,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1450
     },
     "list_status": {
       "status": "completed",
@@ -7967,10 +8111,11 @@
       "end_date": "2026-03-28",
       "mean": 7.2,
       "rank": 3828,
-      "popularity": 2310,
+      "popularity": 2309,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1420
     },
     "list_status": {
       "status": "completed",
@@ -7987,8 +8132,8 @@
       "id": 777,
       "title": "Hellsing Ultimate",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1012/143965.jpg",
-        "large": "https://cdn.myanimelist.net/images/anime/1012/143965l.jpg"
+        "medium": "https://cdn.myanimelist.net/images/anime/1012/143965.webp",
+        "large": "https://cdn.myanimelist.net/images/anime/1012/143965l.webp"
       },
       "alternative_titles": {
         "synonyms": [],
@@ -8038,7 +8183,8 @@
       "popularity": 184,
       "nsfw": "white",
       "media_type": "ova",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 2962
     },
     "list_status": {
       "status": "completed",
@@ -8053,8 +8199,8 @@
       "id": 11077,
       "title": "Hellsing: The Dawn",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/5/30667.jpg",
-        "large": "https://cdn.myanimelist.net/images/anime/5/30667l.jpg"
+        "medium": "https://cdn.myanimelist.net/images/anime/5/30667.webp",
+        "large": "https://cdn.myanimelist.net/images/anime/5/30667l.webp"
       },
       "alternative_titles": {
         "synonyms": [
@@ -8097,11 +8243,12 @@
       "start_date": "2011-07-27",
       "end_date": "2012-12-26",
       "mean": 7.11,
-      "rank": 4356,
+      "rank": 4357,
       "popularity": 2301,
       "nsfw": "white",
       "media_type": "special",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 627
     },
     "list_status": {
       "status": "completed",
@@ -8116,8 +8263,8 @@
       "id": 5630,
       "title": "Higashi no Eden",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/9/15033.jpg",
-        "large": "https://cdn.myanimelist.net/images/anime/9/15033l.jpg"
+        "medium": "https://cdn.myanimelist.net/images/anime/9/15033.webp",
+        "large": "https://cdn.myanimelist.net/images/anime/9/15033l.webp"
       },
       "alternative_titles": {
         "synonyms": [
@@ -8165,7 +8312,8 @@
       "popularity": 427,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1350
     },
     "list_status": {
       "status": "completed",
@@ -8180,8 +8328,8 @@
       "id": 8074,
       "title": "Highschool of the Dead",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/11/78311.webp",
-        "large": "https://cdn.myanimelist.net/images/anime/11/78311l.webp"
+        "medium": "https://cdn.myanimelist.net/images/anime/11/78311.jpg",
+        "large": "https://cdn.myanimelist.net/images/anime/11/78311l.jpg"
       },
       "alternative_titles": {
         "synonyms": [
@@ -8227,11 +8375,12 @@
       "start_date": "2010-07-05",
       "end_date": "2010-09-20",
       "mean": 7.06,
-      "rank": 4644,
+      "rank": 4642,
       "popularity": 83,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1425
     },
     "list_status": {
       "status": "completed",
@@ -8287,11 +8436,12 @@
       "start_date": "2001-10-10",
       "end_date": "2003-03-26",
       "mean": 8.08,
-      "rank": 642,
+      "rank": 643,
       "popularity": 1804,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1411
     },
     "list_status": {
       "status": "completed",
@@ -8306,8 +8456,8 @@
       "id": 39468,
       "title": "Honzuki no Gekokujou: Shisho ni Naru Tame ni wa Shudan wo Erandeiraremasen",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1582/101697.webp",
-        "large": "https://cdn.myanimelist.net/images/anime/1582/101697l.webp"
+        "medium": "https://cdn.myanimelist.net/images/anime/1582/101697.jpg",
+        "large": "https://cdn.myanimelist.net/images/anime/1582/101697l.jpg"
       },
       "alternative_titles": {
         "synonyms": [],
@@ -8333,11 +8483,12 @@
       "start_date": "2019-10-03",
       "end_date": "2019-12-26",
       "mean": 7.95,
-      "rank": 856,
-      "popularity": 724,
+      "rank": 855,
+      "popularity": 723,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1420
     },
     "list_status": {
       "status": "completed",
@@ -8391,7 +8542,8 @@
       "popularity": 98,
       "nsfw": "white",
       "media_type": "movie",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 7149
     },
     "list_status": {
       "status": "completed",
@@ -8443,7 +8595,8 @@
       "popularity": 379,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1380
     },
     "list_status": {
       "status": "completed",
@@ -8495,7 +8648,8 @@
       "popularity": 8,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1417
     },
     "list_status": {
       "status": "completed",
@@ -8544,11 +8698,12 @@
       "start_date": "2013-01-12",
       "end_date": "2013-01-12",
       "mean": 7.29,
-      "rank": 3262,
+      "rank": 3263,
       "popularity": 1302,
       "nsfw": "white",
       "media_type": "movie",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 5815
     },
     "list_status": {
       "status": "completed",
@@ -8601,7 +8756,8 @@
       "popularity": 1945,
       "nsfw": "white",
       "media_type": "ova",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1384
     },
     "list_status": {
       "status": "completed",
@@ -8616,8 +8772,8 @@
       "id": 35203,
       "title": "Isekai wa Smartphone to Tomo ni.",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/7/86794.webp",
-        "large": "https://cdn.myanimelist.net/images/anime/7/86794l.webp"
+        "medium": "https://cdn.myanimelist.net/images/anime/7/86794.jpg",
+        "large": "https://cdn.myanimelist.net/images/anime/7/86794l.jpg"
       },
       "alternative_titles": {
         "synonyms": [
@@ -8657,11 +8813,12 @@
       "start_date": "2017-07-11",
       "end_date": "2017-09-26",
       "mean": 6.08,
-      "rank": 10707,
+      "rank": 10705,
       "popularity": 399,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1440
     },
     "list_status": {
       "status": "completed",
@@ -8709,11 +8866,12 @@
       "start_date": "2022-07-10",
       "end_date": "2022-09-25",
       "mean": 7.25,
-      "rank": 3512,
+      "rank": 3511,
       "popularity": 1010,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1419
     },
     "list_status": {
       "status": "completed",
@@ -8728,8 +8886,8 @@
       "id": 40748,
       "title": "Jujutsu Kaisen",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1171/109222.webp",
-        "large": "https://cdn.myanimelist.net/images/anime/1171/109222l.webp"
+        "medium": "https://cdn.myanimelist.net/images/anime/1171/109222.jpg",
+        "large": "https://cdn.myanimelist.net/images/anime/1171/109222l.jpg"
       },
       "alternative_titles": {
         "synonyms": [
@@ -8766,11 +8924,12 @@
       "start_date": "2020-10-03",
       "end_date": "2021-03-27",
       "mean": 8.48,
-      "rank": 176,
+      "rank": 177,
       "popularity": 10,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1435
     },
     "list_status": {
       "status": "completed",
@@ -8819,11 +8978,12 @@
       "start_date": "2021-12-24",
       "end_date": "2021-12-24",
       "mean": 8.35,
-      "rank": 288,
-      "popularity": 123,
+      "rank": 287,
+      "popularity": 122,
       "nsfw": "white",
       "media_type": "movie",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 6297
     },
     "list_status": {
       "status": "completed",
@@ -8884,7 +9044,8 @@
       "popularity": 104,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1435
     },
     "list_status": {
       "status": "completed",
@@ -8900,8 +9061,8 @@
       "id": 48316,
       "title": "Kage no Jitsuryokusha ni Naritakute!",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1091/128729.jpg",
-        "large": "https://cdn.myanimelist.net/images/anime/1091/128729l.jpg"
+        "medium": "https://cdn.myanimelist.net/images/anime/1091/128729.webp",
+        "large": "https://cdn.myanimelist.net/images/anime/1091/128729l.webp"
       },
       "alternative_titles": {
         "synonyms": [
@@ -8941,7 +9102,8 @@
       "popularity": 237,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1420
     },
     "list_status": {
       "status": "completed",
@@ -8997,7 +9159,8 @@
       "popularity": 461,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1435
     },
     "list_status": {
       "status": "completed",
@@ -9051,7 +9214,8 @@
       "popularity": 2067,
       "nsfw": "white",
       "media_type": "movie",
-      "status": "not_yet_aired"
+      "status": "not_yet_aired",
+      "average_episode_duration": 0
     },
     "list_status": {
       "status": "plan_to_watch",
@@ -9118,7 +9282,8 @@
       "popularity": 307,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1420
     },
     "list_status": {
       "status": "completed",
@@ -9133,8 +9298,8 @@
       "id": 59177,
       "title": "Kaijuu 8-gou 2nd Season",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1177/150344.webp",
-        "large": "https://cdn.myanimelist.net/images/anime/1177/150344l.webp"
+        "medium": "https://cdn.myanimelist.net/images/anime/1177/150344.jpg",
+        "large": "https://cdn.myanimelist.net/images/anime/1177/150344l.jpg"
       },
       "alternative_titles": {
         "synonyms": [
@@ -9185,7 +9350,8 @@
       "popularity": 693,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1420
     },
     "list_status": {
       "status": "completed",
@@ -9242,7 +9408,8 @@
       "popularity": 175,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1434
     },
     "list_status": {
       "status": "completed",
@@ -9297,11 +9464,12 @@
       "start_date": "2020-10-04",
       "end_date": "2020-12-20",
       "mean": 6.95,
-      "rank": 5202,
+      "rank": 5204,
       "popularity": 1112,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1427
     },
     "list_status": {
       "status": "watching",
@@ -9317,8 +9485,8 @@
       "id": 1604,
       "title": "Katekyou Hitman Reborn!",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1531/142751.webp",
-        "large": "https://cdn.myanimelist.net/images/anime/1531/142751l.webp"
+        "medium": "https://cdn.myanimelist.net/images/anime/1531/142751.jpg",
+        "large": "https://cdn.myanimelist.net/images/anime/1531/142751l.jpg"
       },
       "alternative_titles": {
         "synonyms": [
@@ -9355,11 +9523,12 @@
       "start_date": "2006-10-07",
       "end_date": "2010-09-25",
       "mean": 8.12,
-      "rank": 579,
+      "rank": 578,
       "popularity": 437,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1440
     },
     "list_status": {
       "status": "completed",
@@ -9374,8 +9543,8 @@
       "id": 36903,
       "title": "Kengan Ashura",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1421/100770.webp",
-        "large": "https://cdn.myanimelist.net/images/anime/1421/100770l.webp"
+        "medium": "https://cdn.myanimelist.net/images/anime/1421/100770.jpg",
+        "large": "https://cdn.myanimelist.net/images/anime/1421/100770l.jpg"
       },
       "alternative_titles": {
         "synonyms": [],
@@ -9401,7 +9570,8 @@
       "popularity": 1472,
       "nsfw": "white",
       "media_type": "ona",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1440
     },
     "list_status": {
       "status": "completed",
@@ -9462,7 +9632,8 @@
       "popularity": 369,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1420
     },
     "list_status": {
       "status": "completed",
@@ -9535,7 +9706,8 @@
       "popularity": 300,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1416
     },
     "list_status": {
       "status": "completed",
@@ -9551,8 +9723,8 @@
       "id": 93,
       "title": "Kidou Senshi Gundam SEED",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1792/91081.jpg",
-        "large": "https://cdn.myanimelist.net/images/anime/1792/91081l.jpg"
+        "medium": "https://cdn.myanimelist.net/images/anime/1792/91081.webp",
+        "large": "https://cdn.myanimelist.net/images/anime/1792/91081l.webp"
       },
       "alternative_titles": {
         "synonyms": [
@@ -9600,7 +9772,8 @@
       "popularity": 1519,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1440
     },
     "list_status": {
       "status": "completed",
@@ -9616,8 +9789,8 @@
       "id": 94,
       "title": "Kidou Senshi Gundam SEED Destiny",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1700/91080.webp",
-        "large": "https://cdn.myanimelist.net/images/anime/1700/91080l.webp"
+        "medium": "https://cdn.myanimelist.net/images/anime/1700/91080.jpg",
+        "large": "https://cdn.myanimelist.net/images/anime/1700/91080l.jpg"
       },
       "alternative_titles": {
         "synonyms": [
@@ -9657,11 +9830,12 @@
       "start_date": "2004-10-09",
       "end_date": "2005-10-01",
       "mean": 7.17,
-      "rank": 4007,
+      "rank": 4006,
       "popularity": 2197,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1440
     },
     "list_status": {
       "status": "completed",
@@ -9716,10 +9890,11 @@
       "end_date": "2005-12-26",
       "mean": 7.36,
       "rank": 2876,
-      "popularity": 5098,
+      "popularity": 5099,
       "nsfw": "white",
       "media_type": "tv_special",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 2764
     },
     "list_status": {
       "status": "completed",
@@ -9770,11 +9945,12 @@
       "start_date": "2024-01-26",
       "end_date": "2024-01-26",
       "mean": 7.49,
-      "rank": 2274,
-      "popularity": 5833,
+      "rank": 2275,
+      "popularity": 5831,
       "nsfw": "white",
       "media_type": "movie",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 7440
     },
     "list_status": {
       "status": "completed",
@@ -9831,7 +10007,8 @@
       "popularity": 5,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1420
     },
     "list_status": {
       "status": "completed",
@@ -9846,8 +10023,8 @@
       "id": 59192,
       "title": "Kimetsu no Yaiba Movie 1: Mugenjou-hen - Akaza Sairai",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1681/148216.webp",
-        "large": "https://cdn.myanimelist.net/images/anime/1681/148216l.webp"
+        "medium": "https://cdn.myanimelist.net/images/anime/1681/148216.jpg",
+        "large": "https://cdn.myanimelist.net/images/anime/1681/148216l.jpg"
       },
       "alternative_titles": {
         "synonyms": [
@@ -9884,10 +10061,11 @@
       "end_date": "2025-07-18",
       "mean": 8.64,
       "rank": 93,
-      "popularity": 606,
+      "popularity": 604,
       "nsfw": "white",
       "media_type": "movie",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 9300
     },
     "list_status": {
       "status": "completed",
@@ -9902,8 +10080,8 @@
       "id": 62546,
       "title": "Kimetsu no Yaiba Movie 2: Mugenjou-hen",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1000/152184.webp",
-        "large": "https://cdn.myanimelist.net/images/anime/1000/152184l.webp"
+        "medium": "https://cdn.myanimelist.net/images/anime/1000/152184.jpg",
+        "large": "https://cdn.myanimelist.net/images/anime/1000/152184l.jpg"
       },
       "alternative_titles": {
         "synonyms": [
@@ -9935,7 +10113,8 @@
       "popularity": 2224,
       "nsfw": "white",
       "media_type": "movie",
-      "status": "not_yet_aired"
+      "status": "not_yet_aired",
+      "average_episode_duration": 0
     },
     "list_status": {
       "status": "plan_to_watch",
@@ -9989,7 +10168,8 @@
       "popularity": 63,
       "nsfw": "white",
       "media_type": "movie",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 7008
     },
     "list_status": {
       "status": "completed",
@@ -10035,11 +10215,12 @@
       "start_date": "2024-05-12",
       "end_date": "2024-06-30",
       "mean": 7.99,
-      "rank": 787,
+      "rank": 788,
       "popularity": 283,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1799
     },
     "list_status": {
       "status": "completed",
@@ -10054,8 +10235,8 @@
       "id": 51019,
       "title": "Kimetsu no Yaiba: Katanakaji no Sato-hen",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1765/135099.jpg",
-        "large": "https://cdn.myanimelist.net/images/anime/1765/135099l.jpg"
+        "medium": "https://cdn.myanimelist.net/images/anime/1765/135099.webp",
+        "large": "https://cdn.myanimelist.net/images/anime/1765/135099l.webp"
       },
       "alternative_titles": {
         "synonyms": [],
@@ -10089,7 +10270,8 @@
       "popularity": 151,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1680
     },
     "list_status": {
       "status": "completed",
@@ -10104,8 +10286,8 @@
       "id": 49926,
       "title": "Kimetsu no Yaiba: Mugen Ressha-hen",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1065/118763.jpg",
-        "large": "https://cdn.myanimelist.net/images/anime/1065/118763l.jpg"
+        "medium": "https://cdn.myanimelist.net/images/anime/1065/118763.webp",
+        "large": "https://cdn.myanimelist.net/images/anime/1065/118763l.webp"
       },
       "alternative_titles": {
         "synonyms": [
@@ -10137,11 +10319,12 @@
       "start_date": "2021-10-10",
       "end_date": "2021-11-28",
       "mean": 8.33,
-      "rank": 299,
+      "rank": 298,
       "popularity": 192,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1455
     },
     "list_status": {
       "status": "completed",
@@ -10156,8 +10339,8 @@
       "id": 47778,
       "title": "Kimetsu no Yaiba: Yuukaku-hen",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1908/120036.jpg",
-        "large": "https://cdn.myanimelist.net/images/anime/1908/120036l.jpg"
+        "medium": "https://cdn.myanimelist.net/images/anime/1908/120036.webp",
+        "large": "https://cdn.myanimelist.net/images/anime/1908/120036l.webp"
       },
       "alternative_titles": {
         "synonyms": [],
@@ -10191,7 +10374,8 @@
       "popularity": 68,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1595
     },
     "list_status": {
       "status": "completed",
@@ -10233,7 +10417,8 @@
       "popularity": 13,
       "nsfw": "white",
       "media_type": "movie",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 6391
     },
     "list_status": {
       "status": "completed",
@@ -10248,8 +10433,8 @@
       "id": 12031,
       "title": "Kingdom",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/13/39511.webp",
-        "large": "https://cdn.myanimelist.net/images/anime/13/39511l.webp"
+        "medium": "https://cdn.myanimelist.net/images/anime/13/39511.jpg",
+        "large": "https://cdn.myanimelist.net/images/anime/13/39511l.jpg"
       },
       "alternative_titles": {
         "synonyms": [],
@@ -10279,11 +10464,12 @@
       "start_date": "2012-06-04",
       "end_date": "2013-02-25",
       "mean": 7.86,
-      "rank": 1046,
+      "rank": 1045,
       "popularity": 1082,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1542
     },
     "list_status": {
       "status": "completed",
@@ -10299,8 +10485,8 @@
       "id": 28851,
       "title": "Koe no Katachi",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1122/96435.jpg",
-        "large": "https://cdn.myanimelist.net/images/anime/1122/96435l.jpg"
+        "medium": "https://cdn.myanimelist.net/images/anime/1122/96435.webp",
+        "large": "https://cdn.myanimelist.net/images/anime/1122/96435l.webp"
       },
       "alternative_titles": {
         "synonyms": [
@@ -10332,7 +10518,8 @@
       "popularity": 19,
       "nsfw": "white",
       "media_type": "movie",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 7803
     },
     "list_status": {
       "status": "completed",
@@ -10385,11 +10572,12 @@
       "start_date": "2017-01-12",
       "end_date": "2017-03-16",
       "mean": 8.23,
-      "rank": 422,
+      "rank": 423,
       "popularity": 77,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1380
     },
     "list_status": {
       "status": "completed",
@@ -10447,7 +10635,8 @@
       "popularity": 510,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1422
     },
     "list_status": {
       "status": "completed",
@@ -10495,11 +10684,12 @@
       "start_date": "2022-07-09",
       "end_date": "2022-09-24",
       "mean": 6.99,
-      "rank": 5015,
+      "rank": 5016,
       "popularity": 935,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1380
     },
     "list_status": {
       "status": "completed",
@@ -10554,7 +10744,8 @@
       "popularity": 120,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1450
     },
     "list_status": {
       "status": "completed",
@@ -10607,7 +10798,8 @@
       "popularity": 221,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1440
     },
     "list_status": {
       "status": "completed",
@@ -10668,7 +10860,8 @@
       "popularity": 129,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1469
     },
     "list_status": {
       "status": "completed",
@@ -10721,7 +10914,8 @@
       "popularity": 226,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1370
     },
     "list_status": {
       "status": "completed",
@@ -10775,7 +10969,8 @@
       "popularity": 444,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1440
     },
     "list_status": {
       "status": "watching",
@@ -10829,11 +11024,12 @@
       "start_date": "2019-07-13",
       "end_date": "2019-09-21",
       "mean": 7.6,
-      "rank": 1813,
-      "popularity": 7710,
+      "rank": 1814,
+      "popularity": 7708,
       "nsfw": "white",
       "media_type": "ona",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 2114
     },
     "list_status": {
       "status": "plan_to_watch",
@@ -10883,11 +11079,12 @@
       "start_date": "2013-10-05",
       "end_date": "2014-03-22",
       "mean": 7.89,
-      "rank": 974,
+      "rank": 973,
       "popularity": 143,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1472
     },
     "list_status": {
       "status": "completed",
@@ -10940,7 +11137,8 @@
       "popularity": 1056,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1440
     },
     "list_status": {
       "status": "completed",
@@ -10957,8 +11155,8 @@
       "id": 22097,
       "title": "Magi: Sinbad no Bouken",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/13/60471.jpg",
-        "large": "https://cdn.myanimelist.net/images/anime/13/60471l.jpg"
+        "medium": "https://cdn.myanimelist.net/images/anime/13/60471.webp",
+        "large": "https://cdn.myanimelist.net/images/anime/13/60471l.webp"
       },
       "alternative_titles": {
         "synonyms": [
@@ -10994,7 +11192,8 @@
       "popularity": 1834,
       "nsfw": "white",
       "media_type": "ova",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1440
     },
     "list_status": {
       "status": "completed",
@@ -11044,7 +11243,8 @@
       "popularity": 507,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1440
     },
     "list_status": {
       "status": "completed",
@@ -11097,7 +11297,8 @@
       "popularity": 239,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1500
     },
     "list_status": {
       "status": "completed",
@@ -11145,11 +11346,12 @@
       "start_date": "2012-10-07",
       "end_date": "2013-03-31",
       "mean": 8,
-      "rank": 775,
+      "rank": 777,
       "popularity": 164,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1440
     },
     "list_status": {
       "status": "completed",
@@ -11193,11 +11395,12 @@
       "start_date": "2025-01-09",
       "end_date": "2025-03-27",
       "mean": 6.78,
-      "rank": 6269,
+      "rank": 6273,
       "popularity": 2644,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1420
     },
     "list_status": {
       "status": "completed",
@@ -11251,11 +11454,12 @@
       "start_date": "2014-04-06",
       "end_date": "2014-09-28",
       "mean": 7.35,
-      "rank": 2941,
+      "rank": 2942,
       "popularity": 152,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1420
     },
     "list_status": {
       "status": "completed",
@@ -11271,8 +11475,8 @@
       "id": 37576,
       "title": "Majutsushi Orphen Hagure Tabi",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1093/113944.webp",
-        "large": "https://cdn.myanimelist.net/images/anime/1093/113944l.webp"
+        "medium": "https://cdn.myanimelist.net/images/anime/1093/113944.jpg",
+        "large": "https://cdn.myanimelist.net/images/anime/1093/113944l.jpg"
       },
       "alternative_titles": {
         "synonyms": [],
@@ -11306,11 +11510,12 @@
       "start_date": "2020-01-07",
       "end_date": "2020-03-31",
       "mean": 5.85,
-      "rank": 11965,
+      "rank": 11963,
       "popularity": 2874,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1427
     },
     "list_status": {
       "status": "plan_to_watch",
@@ -11368,11 +11573,12 @@
       "start_date": "2023-04-08",
       "end_date": "2023-07-01",
       "mean": 7.6,
-      "rank": 1816,
+      "rank": 1817,
       "popularity": 279,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1420
     },
     "list_status": {
       "status": "completed",
@@ -11437,7 +11643,8 @@
       "popularity": 488,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1420
     },
     "list_status": {
       "status": "completed",
@@ -11453,8 +11660,8 @@
       "id": 50392,
       "title": "Mato Seihei no Slave",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1114/140805.webp",
-        "large": "https://cdn.myanimelist.net/images/anime/1114/140805l.webp"
+        "medium": "https://cdn.myanimelist.net/images/anime/1114/140805.jpg",
+        "large": "https://cdn.myanimelist.net/images/anime/1114/140805l.jpg"
       },
       "alternative_titles": {
         "synonyms": [
@@ -11492,10 +11699,11 @@
       "end_date": "2024-03-21",
       "mean": 6.89,
       "rank": 5566,
-      "popularity": 987,
+      "popularity": 986,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1430
     },
     "list_status": {
       "status": "plan_to_watch",
@@ -11555,7 +11763,8 @@
       "popularity": 81,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1420
     },
     "list_status": {
       "status": "completed",
@@ -11615,7 +11824,8 @@
       "popularity": 148,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1427
     },
     "list_status": {
       "status": "completed",
@@ -11671,7 +11881,8 @@
       "popularity": 9,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1404
     },
     "list_status": {
       "status": "completed",
@@ -11727,7 +11938,8 @@
       "popularity": 15,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1389
     },
     "list_status": {
       "status": "completed",
@@ -11772,11 +11984,12 @@
       "start_date": "2024-07-13",
       "end_date": "2024-09-28",
       "mean": 6.22,
-      "rank": 9910,
+      "rank": 9909,
       "popularity": 1842,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1420
     },
     "list_status": {
       "status": "watching",
@@ -11819,11 +12032,12 @@
       "num_episodes": 580,
       "start_date": "2021-07-16",
       "mean": 7.26,
-      "rank": 3466,
-      "popularity": 10397,
+      "rank": 3468,
+      "popularity": 10399,
       "nsfw": "white",
       "media_type": "ona",
-      "status": "currently_airing"
+      "status": "currently_airing",
+      "average_episode_duration": 600
     },
     "list_status": {
       "status": "watching",
@@ -11874,10 +12088,11 @@
       "end_date": "2024-03-30",
       "mean": 7.79,
       "rank": 1226,
-      "popularity": 11625,
+      "popularity": 11627,
       "nsfw": "white",
       "media_type": "ona",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1317
     },
     "list_status": {
       "status": "completed",
@@ -11929,11 +12144,12 @@
       "num_episodes": 52,
       "start_date": "2026-04-16",
       "mean": 7.41,
-      "rank": 2650,
+      "rank": 2651,
       "popularity": 14756,
       "nsfw": "white",
       "media_type": "ona",
-      "status": "currently_airing"
+      "status": "currently_airing",
+      "average_episode_duration": 1320
     },
     "list_status": {
       "status": "plan_to_watch",
@@ -11989,7 +12205,8 @@
       "popularity": 21,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1380
     },
     "list_status": {
       "status": "completed",
@@ -12042,7 +12259,8 @@
       "popularity": 213,
       "nsfw": "white",
       "media_type": "movie",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 6360
     },
     "list_status": {
       "status": "plan_to_watch",
@@ -12092,7 +12310,8 @@
       "popularity": 29,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1440
     },
     "list_status": {
       "status": "completed",
@@ -12107,8 +12326,8 @@
       "id": 61549,
       "title": "Okiraku Ryoushu no Tanoshii Ryouchi Bouei: Seisankei Majutsu de Na mo Naki Mura wo Saikyou no Jousai Toshi ni",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1264/153908.jpg",
-        "large": "https://cdn.myanimelist.net/images/anime/1264/153908l.jpg"
+        "medium": "https://cdn.myanimelist.net/images/anime/1264/153908.webp",
+        "large": "https://cdn.myanimelist.net/images/anime/1264/153908l.webp"
       },
       "alternative_titles": {
         "synonyms": [
@@ -12137,11 +12356,12 @@
       "start_date": "2026-01-10",
       "end_date": "2026-03-28",
       "mean": 6.78,
-      "rank": 6280,
-      "popularity": 2542,
+      "rank": 6283,
+      "popularity": 2543,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1420
     },
     "list_status": {
       "status": "watching",
@@ -12157,8 +12377,8 @@
       "id": 5040,
       "title": "One Outs",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/7/21065.jpg",
-        "large": "https://cdn.myanimelist.net/images/anime/7/21065l.jpg"
+        "medium": "https://cdn.myanimelist.net/images/anime/7/21065.webp",
+        "large": "https://cdn.myanimelist.net/images/anime/7/21065l.webp"
       },
       "alternative_titles": {
         "synonyms": [
@@ -12202,7 +12422,8 @@
       "popularity": 1119,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1380
     },
     "list_status": {
       "status": "completed",
@@ -12249,11 +12470,12 @@
       "num_episodes": 0,
       "start_date": "1999-10-20",
       "mean": 8.72,
-      "rank": 61,
+      "rank": 62,
       "popularity": 17,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "currently_airing"
+      "status": "currently_airing",
+      "average_episode_duration": 1440
     },
     "list_status": {
       "status": "on_hold",
@@ -12314,7 +12536,8 @@
       "popularity": 4,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1460
     },
     "list_status": {
       "status": "completed",
@@ -12368,11 +12591,12 @@
       "start_date": "2024-01-07",
       "end_date": "2024-03-31",
       "mean": 8.12,
-      "rank": 582,
+      "rank": 581,
       "popularity": 140,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1427
     },
     "list_status": {
       "status": "completed",
@@ -12389,8 +12613,8 @@
       "id": 58567,
       "title": "Ore dake Level Up na Ken Season 2: Arise from the Shadow",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1448/147351.webp",
-        "large": "https://cdn.myanimelist.net/images/anime/1448/147351l.webp"
+        "medium": "https://cdn.myanimelist.net/images/anime/1448/147351.jpg",
+        "large": "https://cdn.myanimelist.net/images/anime/1448/147351l.jpg"
       },
       "alternative_titles": {
         "synonyms": [
@@ -12426,11 +12650,12 @@
       "start_date": "2025-01-05",
       "end_date": "2025-03-30",
       "mean": 8.48,
-      "rank": 177,
+      "rank": 178,
       "popularity": 269,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1420
     },
     "list_status": {
       "status": "completed",
@@ -12477,10 +12702,11 @@
       "end_date": "2024-09-20",
       "mean": 6.86,
       "rank": 5757,
-      "popularity": 1255,
+      "popularity": 1254,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1465
     },
     "list_status": {
       "status": "completed",
@@ -12496,8 +12722,8 @@
       "id": 50461,
       "title": "Otome Game Sekai wa Mob ni Kibishii Sekai desu",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1161/121462.webp",
-        "large": "https://cdn.myanimelist.net/images/anime/1161/121462l.webp"
+        "medium": "https://cdn.myanimelist.net/images/anime/1161/121462.jpg",
+        "large": "https://cdn.myanimelist.net/images/anime/1161/121462l.jpg"
       },
       "alternative_titles": {
         "synonyms": [
@@ -12543,11 +12769,12 @@
       "start_date": "2022-04-03",
       "end_date": "2022-06-19",
       "mean": 7.3,
-      "rank": 3214,
+      "rank": 3215,
       "popularity": 673,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1419
     },
     "list_status": {
       "status": "completed",
@@ -12607,11 +12834,12 @@
       "start_date": "2026-07-08",
       "end_date": "2026-09-23",
       "mean": 6.91,
-      "rank": 5437,
-      "popularity": 2034,
+      "rank": 5436,
+      "popularity": 2033,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1420
     },
     "list_status": {
       "status": "plan_to_watch",
@@ -12656,10 +12884,11 @@
       "end_date": "2007-09-26",
       "mean": 7.52,
       "rank": 2153,
-      "popularity": 3880,
+      "popularity": 3881,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1430
     },
     "list_status": {
       "status": "completed",
@@ -12674,8 +12903,8 @@
       "id": 29803,
       "title": "Overlord",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1945/136600.webp",
-        "large": "https://cdn.myanimelist.net/images/anime/1945/136600l.webp"
+        "medium": "https://cdn.myanimelist.net/images/anime/1945/136600.jpg",
+        "large": "https://cdn.myanimelist.net/images/anime/1945/136600l.jpg"
       },
       "alternative_titles": {
         "synonyms": [],
@@ -12705,11 +12934,12 @@
       "start_date": "2015-07-07",
       "end_date": "2015-09-29",
       "mean": 7.89,
-      "rank": 979,
+      "rank": 978,
       "popularity": 70,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1457
     },
     "list_status": {
       "status": "completed",
@@ -12760,7 +12990,8 @@
       "popularity": 161,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1420
     },
     "list_status": {
       "status": "completed",
@@ -12811,7 +13042,8 @@
       "popularity": 186,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1420
     },
     "list_status": {
       "status": "completed",
@@ -12863,7 +13095,8 @@
       "popularity": 384,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1420
     },
     "list_status": {
       "status": "watching",
@@ -12879,8 +13112,8 @@
       "id": 26243,
       "title": "Owari no Seraph",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1879/148979.jpg",
-        "large": "https://cdn.myanimelist.net/images/anime/1879/148979l.jpg"
+        "medium": "https://cdn.myanimelist.net/images/anime/1879/148979.webp",
+        "large": "https://cdn.myanimelist.net/images/anime/1879/148979l.webp"
       },
       "alternative_titles": {
         "synonyms": [
@@ -12921,11 +13154,12 @@
       "start_date": "2015-04-04",
       "end_date": "2015-06-20",
       "mean": 7.49,
-      "rank": 2285,
+      "rank": 2286,
       "popularity": 105,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1437
     },
     "list_status": {
       "status": "completed",
@@ -12976,7 +13210,8 @@
       "popularity": 595,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1440
     },
     "list_status": {
       "status": "completed",
@@ -13028,11 +13263,12 @@
       "start_date": "2022-04-05",
       "end_date": "2022-06-21",
       "mean": 8.08,
-      "rank": 650,
+      "rank": 651,
       "popularity": 866,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1420
     },
     "list_status": {
       "status": "watching",
@@ -13047,8 +13283,8 @@
       "id": 31240,
       "title": "Re:Zero kara Hajimeru Isekai Seikatsu",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1522/128039.webp",
-        "large": "https://cdn.myanimelist.net/images/anime/1522/128039l.webp"
+        "medium": "https://cdn.myanimelist.net/images/anime/1522/128039.jpg",
+        "large": "https://cdn.myanimelist.net/images/anime/1522/128039l.jpg"
       },
       "alternative_titles": {
         "synonyms": [
@@ -13093,7 +13329,8 @@
       "popularity": 22,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1584
     },
     "list_status": {
       "status": "completed",
@@ -13108,8 +13345,8 @@
       "id": 39587,
       "title": "Re:Zero kara Hajimeru Isekai Seikatsu 2nd Season",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1444/108005.webp",
-        "large": "https://cdn.myanimelist.net/images/anime/1444/108005l.webp"
+        "medium": "https://cdn.myanimelist.net/images/anime/1444/108005.jpg",
+        "large": "https://cdn.myanimelist.net/images/anime/1444/108005l.jpg"
       },
       "alternative_titles": {
         "synonyms": [
@@ -13155,7 +13392,8 @@
       "popularity": 121,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1588
     },
     "list_status": {
       "status": "plan_to_watch",
@@ -13216,7 +13454,8 @@
       "popularity": 499,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1500
     },
     "list_status": {
       "status": "completed",
@@ -13269,11 +13508,12 @@
       "start_date": "2021-10-09",
       "end_date": "2022-01-03",
       "mean": 6.89,
-      "rank": 5576,
+      "rank": 5577,
       "popularity": 775,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1420
     },
     "list_status": {
       "status": "completed",
@@ -13325,11 +13565,12 @@
       "start_date": "2023-01-07",
       "end_date": "2023-04-01",
       "mean": 7.08,
-      "rank": 4578,
+      "rank": 4577,
       "popularity": 992,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1380
     },
     "list_status": {
       "status": "completed",
@@ -13373,11 +13614,12 @@
       "start_date": "2024-01-07",
       "end_date": "2024-03-24",
       "mean": 6.14,
-      "rank": 10369,
+      "rank": 10368,
       "popularity": 2355,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1404
     },
     "list_status": {
       "status": "plan_to_watch",
@@ -13431,11 +13673,12 @@
       "start_date": "2009-06-24",
       "end_date": "2010-04-21",
       "mean": 8.01,
-      "rank": 764,
+      "rank": 765,
       "popularity": 2204,
       "nsfw": "white",
       "media_type": "ova",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1480
     },
     "list_status": {
       "status": "completed",
@@ -13491,7 +13734,8 @@
       "popularity": 1526,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1430
     },
     "list_status": {
       "status": "completed",
@@ -13553,11 +13797,12 @@
       "start_date": "2021-10-06",
       "end_date": "2021-12-22",
       "mean": 7.3,
-      "rank": 3225,
+      "rank": 3226,
       "popularity": 380,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1419
     },
     "list_status": {
       "status": "completed",
@@ -13572,8 +13817,8 @@
       "id": 199,
       "title": "Sen to Chihiro no Kamikakushi",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/6/79597.jpg",
-        "large": "https://cdn.myanimelist.net/images/anime/6/79597l.jpg"
+        "medium": "https://cdn.myanimelist.net/images/anime/6/79597.webp",
+        "large": "https://cdn.myanimelist.net/images/anime/6/79597l.webp"
       },
       "alternative_titles": {
         "synonyms": [
@@ -13609,7 +13854,8 @@
       "popularity": 45,
       "nsfw": "white",
       "media_type": "movie",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 7475
     },
     "list_status": {
       "status": "completed",
@@ -13654,10 +13900,11 @@
       "end_date": "2022-09-29",
       "mean": 8.09,
       "rank": 630,
-      "popularity": 7010,
+      "popularity": 7011,
       "nsfw": "white",
       "media_type": "ona",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1200
     },
     "list_status": {
       "status": "completed",
@@ -13702,10 +13949,11 @@
       "end_date": "2026-04-23",
       "mean": 8.25,
       "rank": 402,
-      "popularity": 8044,
+      "popularity": 8046,
       "nsfw": "white",
       "media_type": "ona",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1200
     },
     "list_status": {
       "status": "watching",
@@ -13720,8 +13968,8 @@
       "id": 1559,
       "title": "Shijou Saikyou no Deshi Kenichi",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/9/75515.jpg",
-        "large": "https://cdn.myanimelist.net/images/anime/9/75515l.jpg"
+        "medium": "https://cdn.myanimelist.net/images/anime/9/75515.webp",
+        "large": "https://cdn.myanimelist.net/images/anime/9/75515l.webp"
       },
       "alternative_titles": {
         "synonyms": [
@@ -13758,10 +14006,11 @@
       "end_date": "2007-09-30",
       "mean": 8.03,
       "rank": 735,
-      "popularity": 884,
+      "popularity": 885,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1475
     },
     "list_status": {
       "status": "completed",
@@ -13802,11 +14051,12 @@
       "start_date": "2021-10-06",
       "end_date": "2021-12-29",
       "mean": 6.91,
-      "rank": 5447,
-      "popularity": 697,
+      "rank": 5448,
+      "popularity": 696,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1421
     },
     "list_status": {
       "status": "completed",
@@ -13847,11 +14097,12 @@
       "start_date": "2024-01-07",
       "end_date": "2024-03-24",
       "mean": 6.76,
-      "rank": 6415,
+      "rank": 6416,
       "popularity": 1689,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1420
     },
     "list_status": {
       "status": "completed",
@@ -13868,8 +14119,8 @@
       "id": 16498,
       "title": "Shingeki no Kyojin",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/10/47347.jpg",
-        "large": "https://cdn.myanimelist.net/images/anime/10/47347l.jpg"
+        "medium": "https://cdn.myanimelist.net/images/anime/10/47347.webp",
+        "large": "https://cdn.myanimelist.net/images/anime/10/47347l.webp"
       },
       "alternative_titles": {
         "synonyms": [
@@ -13922,7 +14173,8 @@
       "popularity": 1,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1440
     },
     "list_status": {
       "status": "completed",
@@ -13937,8 +14189,8 @@
       "id": 25777,
       "title": "Shingeki no Kyojin Season 2",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/4/84177.jpg",
-        "large": "https://cdn.myanimelist.net/images/anime/4/84177l.jpg"
+        "medium": "https://cdn.myanimelist.net/images/anime/4/84177.webp",
+        "large": "https://cdn.myanimelist.net/images/anime/4/84177l.webp"
       },
       "alternative_titles": {
         "synonyms": [],
@@ -13984,7 +14236,8 @@
       "popularity": 12,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1450
     },
     "list_status": {
       "status": "completed",
@@ -14000,8 +14253,8 @@
       "id": 35760,
       "title": "Shingeki no Kyojin Season 3",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1173/92110.jpg",
-        "large": "https://cdn.myanimelist.net/images/anime/1173/92110l.jpg"
+        "medium": "https://cdn.myanimelist.net/images/anime/1173/92110.webp",
+        "large": "https://cdn.myanimelist.net/images/anime/1173/92110l.webp"
       },
       "alternative_titles": {
         "synonyms": [],
@@ -14047,7 +14300,8 @@
       "popularity": 18,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1434
     },
     "list_status": {
       "status": "completed",
@@ -14063,8 +14317,8 @@
       "id": 38524,
       "title": "Shingeki no Kyojin Season 3 Part 2",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1517/100633.webp",
-        "large": "https://cdn.myanimelist.net/images/anime/1517/100633l.webp"
+        "medium": "https://cdn.myanimelist.net/images/anime/1517/100633.jpg",
+        "large": "https://cdn.myanimelist.net/images/anime/1517/100633l.jpg"
       },
       "alternative_titles": {
         "synonyms": [],
@@ -14110,7 +14364,8 @@
       "popularity": 20,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1435
     },
     "list_status": {
       "status": "completed",
@@ -14126,8 +14381,8 @@
       "id": 40028,
       "title": "Shingeki no Kyojin: The Final Season",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1000/110531.webp",
-        "large": "https://cdn.myanimelist.net/images/anime/1000/110531l.webp"
+        "medium": "https://cdn.myanimelist.net/images/anime/1000/110531.jpg",
+        "large": "https://cdn.myanimelist.net/images/anime/1000/110531l.jpg"
       },
       "alternative_titles": {
         "synonyms": [
@@ -14176,7 +14431,8 @@
       "popularity": 28,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1435
     },
     "list_status": {
       "status": "completed",
@@ -14192,8 +14448,8 @@
       "id": 51535,
       "title": "Shingeki no Kyojin: The Final Season - Kanketsu-hen",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1279/131078.jpg",
-        "large": "https://cdn.myanimelist.net/images/anime/1279/131078l.jpg"
+        "medium": "https://cdn.myanimelist.net/images/anime/1279/131078.webp",
+        "large": "https://cdn.myanimelist.net/images/anime/1279/131078l.webp"
       },
       "alternative_titles": {
         "synonyms": [
@@ -14243,7 +14499,8 @@
       "popularity": 236,
       "nsfw": "white",
       "media_type": "tv_special",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 4375
     },
     "list_status": {
       "status": "completed",
@@ -14259,8 +14516,8 @@
       "id": 48583,
       "title": "Shingeki no Kyojin: The Final Season Part 2",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1948/120625.webp",
-        "large": "https://cdn.myanimelist.net/images/anime/1948/120625l.webp"
+        "medium": "https://cdn.myanimelist.net/images/anime/1948/120625.jpg",
+        "large": "https://cdn.myanimelist.net/images/anime/1948/120625l.jpg"
       },
       "alternative_titles": {
         "synonyms": [
@@ -14309,7 +14566,8 @@
       "popularity": 85,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1435
     },
     "list_status": {
       "status": "completed",
@@ -14325,8 +14583,8 @@
       "id": 60303,
       "title": "Shinjiteita Nakama-tachi ni Dungeon Okuchi de Korosarekaketa ga Gift \"Mugen Gacha\" de Level 9999 no Nakama-tachi wo Te ni Irete Moto Party Member to Sekai ni Fukushuu & \"Zamaa!\" Shimasu!",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1163/151246.jpg",
-        "large": "https://cdn.myanimelist.net/images/anime/1163/151246l.jpg"
+        "medium": "https://cdn.myanimelist.net/images/anime/1163/151246.webp",
+        "large": "https://cdn.myanimelist.net/images/anime/1163/151246l.webp"
       },
       "alternative_titles": {
         "synonyms": [
@@ -14350,11 +14608,12 @@
       "start_date": "2025-10-03",
       "end_date": "2025-12-19",
       "mean": 7.06,
-      "rank": 4679,
+      "rank": 4676,
       "popularity": 1848,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1433
     },
     "list_status": {
       "status": "completed",
@@ -14400,10 +14659,11 @@
       "end_date": "2024-09-24",
       "mean": 7.34,
       "rank": 3018,
-      "popularity": 1300,
+      "popularity": 1299,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1425
     },
     "list_status": {
       "status": "completed",
@@ -14457,11 +14717,12 @@
       "start_date": "2023-01-19",
       "end_date": "2023-04-06",
       "mean": 7.61,
-      "rank": 1783,
-      "popularity": 11184,
+      "rank": 1784,
+      "popularity": 11182,
       "nsfw": "white",
       "media_type": "ona",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1200
     },
     "list_status": {
       "status": "completed",
@@ -14513,11 +14774,12 @@
       "start_date": "2023-12-14",
       "end_date": "2024-05-30",
       "mean": 7.62,
-      "rank": 1746,
+      "rank": 1747,
       "popularity": 12345,
       "nsfw": "white",
       "media_type": "ona",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1260
     },
     "list_status": {
       "status": "watching",
@@ -14532,8 +14794,8 @@
       "id": 28171,
       "title": "Shokugeki no Souma",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1444/148976.webp",
-        "large": "https://cdn.myanimelist.net/images/anime/1444/148976l.webp"
+        "medium": "https://cdn.myanimelist.net/images/anime/1444/148976.jpg",
+        "large": "https://cdn.myanimelist.net/images/anime/1444/148976l.jpg"
       },
       "alternative_titles": {
         "synonyms": [
@@ -14570,7 +14832,8 @@
       "popularity": 73,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1500
     },
     "list_status": {
       "status": "completed",
@@ -14585,8 +14848,8 @@
       "id": 32282,
       "title": "Shokugeki no Souma: Ni no Sara",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/8/79353.jpg",
-        "large": "https://cdn.myanimelist.net/images/anime/8/79353l.jpg"
+        "medium": "https://cdn.myanimelist.net/images/anime/8/79353.webp",
+        "large": "https://cdn.myanimelist.net/images/anime/8/79353l.webp"
       },
       "alternative_titles": {
         "synonyms": [
@@ -14625,7 +14888,8 @@
       "popularity": 139,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1460
     },
     "list_status": {
       "status": "completed",
@@ -14678,7 +14942,8 @@
       "popularity": 180,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1440
     },
     "list_status": {
       "status": "completed",
@@ -14693,8 +14958,8 @@
       "id": 44942,
       "title": "Shuumatsu no Walküre",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1456/115123.webp",
-        "large": "https://cdn.myanimelist.net/images/anime/1456/115123l.webp"
+        "medium": "https://cdn.myanimelist.net/images/anime/1456/115123.jpg",
+        "large": "https://cdn.myanimelist.net/images/anime/1456/115123l.jpg"
       },
       "alternative_titles": {
         "synonyms": [
@@ -14740,7 +15005,8 @@
       "popularity": 683,
       "nsfw": "white",
       "media_type": "ona",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1480
     },
     "list_status": {
       "status": "completed",
@@ -14799,11 +15065,12 @@
       "start_date": "2023-01-26",
       "end_date": "2023-01-26",
       "mean": 7.49,
-      "rank": 2291,
-      "popularity": 1589,
+      "rank": 2292,
+      "popularity": 1590,
       "nsfw": "white",
       "media_type": "ona",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1440
     },
     "list_status": {
       "status": "completed",
@@ -14818,8 +15085,8 @@
       "id": 48736,
       "title": "Sono Bisque Doll wa Koi wo Suru",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1179/119897.jpg",
-        "large": "https://cdn.myanimelist.net/images/anime/1179/119897l.jpg"
+        "medium": "https://cdn.myanimelist.net/images/anime/1179/119897.webp",
+        "large": "https://cdn.myanimelist.net/images/anime/1179/119897l.webp"
       },
       "alternative_titles": {
         "synonyms": [
@@ -14856,7 +15123,8 @@
       "popularity": 112,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1420
     },
     "list_status": {
       "status": "watching",
@@ -14872,8 +15140,8 @@
       "id": 3588,
       "title": "Soul Eater",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1071/149486.webp",
-        "large": "https://cdn.myanimelist.net/images/anime/1071/149486l.webp"
+        "medium": "https://cdn.myanimelist.net/images/anime/1071/149486.jpg",
+        "large": "https://cdn.myanimelist.net/images/anime/1071/149486l.jpg"
       },
       "alternative_titles": {
         "synonyms": [],
@@ -14907,11 +15175,12 @@
       "start_date": "2008-04-07",
       "end_date": "2009-03-30",
       "mean": 7.86,
-      "rank": 1055,
+      "rank": 1054,
       "popularity": 66,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1415
     },
     "list_status": {
       "status": "completed",
@@ -14968,7 +15237,8 @@
       "popularity": 95,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1470
     },
     "list_status": {
       "status": "completed",
@@ -15021,7 +15291,8 @@
       "popularity": 398,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1440
     },
     "list_status": {
       "status": "plan_to_watch",
@@ -15036,8 +15307,8 @@
       "id": 61174,
       "title": "Sozai Saishuka no Isekai Ryokouki",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1289/151136.webp",
-        "large": "https://cdn.myanimelist.net/images/anime/1289/151136l.webp"
+        "medium": "https://cdn.myanimelist.net/images/anime/1289/151136.jpg",
+        "large": "https://cdn.myanimelist.net/images/anime/1289/151136l.jpg"
       },
       "alternative_titles": {
         "synonyms": [
@@ -15065,11 +15336,12 @@
       "start_date": "2025-10-07",
       "end_date": "2025-12-23",
       "mean": 6.13,
-      "rank": 10441,
-      "popularity": 2659,
+      "rank": 10442,
+      "popularity": 2658,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1420
     },
     "list_status": {
       "status": "completed",
@@ -15086,8 +15358,8 @@
       "id": 50265,
       "title": "Spy x Family",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1441/122795.jpg",
-        "large": "https://cdn.myanimelist.net/images/anime/1441/122795l.jpg"
+        "medium": "https://cdn.myanimelist.net/images/anime/1441/122795.webp",
+        "large": "https://cdn.myanimelist.net/images/anime/1441/122795l.webp"
       },
       "alternative_titles": {
         "synonyms": [],
@@ -15129,7 +15401,8 @@
       "popularity": 53,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1449
     },
     "list_status": {
       "status": "completed",
@@ -15183,7 +15456,8 @@
       "popularity": 150,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1450
     },
     "list_status": {
       "status": "watching",
@@ -15233,7 +15507,8 @@
       "popularity": 790,
       "nsfw": "white",
       "media_type": "movie",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 6154
     },
     "list_status": {
       "status": "completed",
@@ -15286,11 +15561,12 @@
       "start_date": "2012-07-08",
       "end_date": "2012-12-23",
       "mean": 7.23,
-      "rank": 3668,
+      "rank": 3667,
       "popularity": 7,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1420
     },
     "list_status": {
       "status": "completed",
@@ -15345,7 +15621,8 @@
       "popularity": 153,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1440
     },
     "list_status": {
       "status": "plan_to_watch",
@@ -15403,7 +15680,8 @@
       "popularity": 352,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1440
     },
     "list_status": {
       "status": "plan_to_watch",
@@ -15453,11 +15731,12 @@
       "start_date": "2019-01-09",
       "end_date": "2019-06-26",
       "mean": 7.89,
-      "rank": 985,
+      "rank": 984,
       "popularity": 67,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1440
     },
     "list_status": {
       "status": "completed",
@@ -15509,11 +15788,12 @@
       "start_date": "2022-04-06",
       "end_date": "2022-06-29",
       "mean": 6.53,
-      "rank": 7972,
+      "rank": 7973,
       "popularity": 249,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1420
     },
     "list_status": {
       "status": "completed",
@@ -15528,8 +15808,8 @@
       "id": 40357,
       "title": "Tate no Yuusha no Nariagari Season 3",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1317/139802.jpg",
-        "large": "https://cdn.myanimelist.net/images/anime/1317/139802l.jpg"
+        "medium": "https://cdn.myanimelist.net/images/anime/1317/139802.webp",
+        "large": "https://cdn.myanimelist.net/images/anime/1317/139802l.webp"
       },
       "alternative_titles": {
         "synonyms": [
@@ -15566,11 +15846,12 @@
       "start_date": "2023-10-06",
       "end_date": "2023-12-22",
       "mean": 7.07,
-      "rank": 4614,
+      "rank": 4613,
       "popularity": 490,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1380
     },
     "list_status": {
       "status": "plan_to_watch",
@@ -15626,7 +15907,8 @@
       "popularity": 65,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1460
     },
     "list_status": {
       "status": "completed",
@@ -15678,7 +15960,8 @@
       "popularity": 1202,
       "nsfw": "white",
       "media_type": "movie",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 7553
     },
     "list_status": {
       "status": "completed",
@@ -15724,10 +16007,11 @@
       "end_date": "2005-03-23",
       "mean": 7.85,
       "rank": 1070,
-      "popularity": 1435,
+      "popularity": 1436,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1350
     },
     "list_status": {
       "status": "completed",
@@ -15771,11 +16055,12 @@
       "start_date": "2009-05-26",
       "end_date": "2009-09-25",
       "mean": 7.6,
-      "rank": 1825,
+      "rank": 1826,
       "popularity": 6075,
       "nsfw": "white",
       "media_type": "ova",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1338
     },
     "list_status": {
       "status": "completed",
@@ -15824,10 +16109,11 @@
       "end_date": "2011-10-26",
       "mean": 7.45,
       "rank": 2474,
-      "popularity": 6903,
+      "popularity": 6905,
       "nsfw": "white",
       "media_type": "ova",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1320
     },
     "list_status": {
       "status": "completed",
@@ -15870,10 +16156,11 @@
       "end_date": "2007-03-23",
       "mean": 7.88,
       "rank": 1008,
-      "popularity": 3725,
+      "popularity": 3726,
       "nsfw": "white",
       "media_type": "ova",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1380
     },
     "list_status": {
       "status": "completed",
@@ -15888,8 +16175,8 @@
       "id": 4053,
       "title": "Tennis no Oujisama: Zenkoku Taikai-hen - Final",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1142/133867.jpg",
-        "large": "https://cdn.myanimelist.net/images/anime/1142/133867l.jpg"
+        "medium": "https://cdn.myanimelist.net/images/anime/1142/133867.webp",
+        "large": "https://cdn.myanimelist.net/images/anime/1142/133867l.webp"
       },
       "alternative_titles": {
         "synonyms": [],
@@ -15911,11 +16198,12 @@
       "start_date": "2008-04-25",
       "end_date": "2009-01-23",
       "mean": 7.95,
-      "rank": 865,
-      "popularity": 4244,
+      "rank": 863,
+      "popularity": 4246,
       "nsfw": "white",
       "media_type": "ova",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1380
     },
     "list_status": {
       "status": "completed",
@@ -15957,10 +16245,11 @@
       "end_date": "2008-01-25",
       "mean": 7.87,
       "rank": 1030,
-      "popularity": 4158,
+      "popularity": 4159,
       "nsfw": "white",
       "media_type": "ova",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1380
     },
     "list_status": {
       "status": "completed",
@@ -15975,8 +16264,8 @@
       "id": 47163,
       "title": "Tensei Kenja no Isekai Life: Dai-2 no Shokugyou wo Ete, Sekai Saikyou ni Narimashita",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1563/148868.webp",
-        "large": "https://cdn.myanimelist.net/images/anime/1563/148868l.webp"
+        "medium": "https://cdn.myanimelist.net/images/anime/1563/148868.jpg",
+        "large": "https://cdn.myanimelist.net/images/anime/1563/148868l.jpg"
       },
       "alternative_titles": {
         "synonyms": [
@@ -16008,11 +16297,12 @@
       "start_date": "2022-07-04",
       "end_date": "2022-09-12",
       "mean": 6.32,
-      "rank": 9318,
+      "rank": 9319,
       "popularity": 1113,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1466
     },
     "list_status": {
       "status": "completed",
@@ -16057,11 +16347,12 @@
       "start_date": "2024-04-02",
       "end_date": "2024-06-18",
       "mean": 7.4,
-      "rank": 2712,
+      "rank": 2711,
       "popularity": 1016,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1430
     },
     "list_status": {
       "status": "completed",
@@ -16113,11 +16404,12 @@
       "start_date": "2026-01-10",
       "end_date": "2026-03-28",
       "mean": 6.43,
-      "rank": 8626,
-      "popularity": 3548,
+      "rank": 8628,
+      "popularity": 3547,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1420
     },
     "list_status": {
       "status": "watching",
@@ -16174,11 +16466,12 @@
       "start_date": "2018-10-02",
       "end_date": "2019-03-19",
       "mean": 8.12,
-      "rank": 586,
+      "rank": 585,
       "popularity": 76,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1420
     },
     "list_status": {
       "status": "completed",
@@ -16234,11 +16527,12 @@
       "start_date": "2021-01-12",
       "end_date": "2021-03-30",
       "mean": 8.33,
-      "rank": 301,
+      "rank": 300,
       "popularity": 160,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1422
     },
     "list_status": {
       "status": "completed",
@@ -16294,11 +16588,12 @@
       "start_date": "2021-07-06",
       "end_date": "2021-09-21",
       "mean": 8.28,
-      "rank": 362,
+      "rank": 363,
       "popularity": 217,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1422
     },
     "list_status": {
       "status": "completed",
@@ -16313,8 +16608,8 @@
       "id": 53580,
       "title": "Tensei shitara Slime Datta Ken 3rd Season",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1211/143476.webp",
-        "large": "https://cdn.myanimelist.net/images/anime/1211/143476l.webp"
+        "medium": "https://cdn.myanimelist.net/images/anime/1211/143476.jpg",
+        "large": "https://cdn.myanimelist.net/images/anime/1211/143476l.jpg"
       },
       "alternative_titles": {
         "synonyms": [
@@ -16358,7 +16653,8 @@
       "popularity": 520,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1469
     },
     "list_status": {
       "status": "completed",
@@ -16420,7 +16716,8 @@
       "popularity": 1009,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1440
     },
     "list_status": {
       "status": "completed",
@@ -16470,11 +16767,12 @@
       "start_date": "2020-07-06",
       "end_date": "2020-09-28",
       "mean": 7.07,
-      "rank": 4615,
+      "rank": 4614,
       "popularity": 193,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1420
     },
     "list_status": {
       "status": "completed",
@@ -16489,8 +16787,8 @@
       "id": 57100,
       "title": "The New Gate",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1898/141857.webp",
-        "large": "https://cdn.myanimelist.net/images/anime/1898/141857l.webp"
+        "medium": "https://cdn.myanimelist.net/images/anime/1898/141857.jpg",
+        "large": "https://cdn.myanimelist.net/images/anime/1898/141857l.jpg"
       },
       "alternative_titles": {
         "synonyms": [],
@@ -16520,11 +16818,12 @@
       "start_date": "2024-04-14",
       "end_date": "2024-06-30",
       "mean": 6.47,
-      "rank": 8367,
-      "popularity": 1717,
+      "rank": 8368,
+      "popularity": 1718,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1425
     },
     "list_status": {
       "status": "completed",
@@ -16595,7 +16894,8 @@
       "popularity": 11,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1440
     },
     "list_status": {
       "status": "completed",
@@ -16610,8 +16910,8 @@
       "id": 14227,
       "title": "Tonari no Kaibutsu-kun",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/4/39779.jpg",
-        "large": "https://cdn.myanimelist.net/images/anime/4/39779l.jpg"
+        "medium": "https://cdn.myanimelist.net/images/anime/4/39779.webp",
+        "large": "https://cdn.myanimelist.net/images/anime/4/39779l.webp"
       },
       "alternative_titles": {
         "synonyms": [
@@ -16649,7 +16949,8 @@
       "popularity": 145,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1462
     },
     "list_status": {
       "status": "completed",
@@ -16665,8 +16966,8 @@
       "id": 523,
       "title": "Tonari no Totoro",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1110/147278.jpg",
-        "large": "https://cdn.myanimelist.net/images/anime/1110/147278l.jpg"
+        "medium": "https://cdn.myanimelist.net/images/anime/1110/147278.webp",
+        "large": "https://cdn.myanimelist.net/images/anime/1110/147278l.webp"
       },
       "alternative_titles": {
         "synonyms": [
@@ -16698,7 +16999,8 @@
       "popularity": 146,
       "nsfw": "white",
       "media_type": "movie",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 5185
     },
     "list_status": {
       "status": "completed",
@@ -16739,10 +17041,11 @@
       "end_date": "2026-06-29",
       "mean": 8.46,
       "rank": 190,
-      "popularity": 562,
+      "popularity": 561,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1420
     },
     "list_status": {
       "status": "watching",
@@ -16804,7 +17107,8 @@
       "popularity": 1895,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1410
     },
     "list_status": {
       "status": "completed",
@@ -16854,11 +17158,12 @@
       "start_date": "1998-04-01",
       "end_date": "1998-09-30",
       "mean": 8.22,
-      "rank": 438,
+      "rank": 439,
       "popularity": 267,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1480
     },
     "list_status": {
       "status": "completed",
@@ -16920,11 +17225,12 @@
       "start_date": "2014-10-08",
       "end_date": "2014-12-24",
       "mean": 7.02,
-      "rank": 4885,
+      "rank": 4886,
       "popularity": 234,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1440
     },
     "list_status": {
       "status": "completed",
@@ -16984,7 +17290,8 @@
       "popularity": 1204,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1500
     },
     "list_status": {
       "status": "completed",
@@ -16999,8 +17306,8 @@
       "id": 969,
       "title": "Tsubasa Chronicle 2nd Season",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/4/6554.jpg",
-        "large": "https://cdn.myanimelist.net/images/anime/4/6554l.jpg"
+        "medium": "https://cdn.myanimelist.net/images/anime/4/6554.webp",
+        "large": "https://cdn.myanimelist.net/images/anime/4/6554l.webp"
       },
       "alternative_titles": {
         "synonyms": [
@@ -17042,10 +17349,11 @@
       "end_date": "2006-11-04",
       "mean": 7.58,
       "rank": 1912,
-      "popularity": 2123,
+      "popularity": 2124,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1500
     },
     "list_status": {
       "status": "completed",
@@ -17060,8 +17368,8 @@
       "id": 2685,
       "title": "Tsubasa: Tokyo Revelations",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/4/49129.webp",
-        "large": "https://cdn.myanimelist.net/images/anime/4/49129l.webp"
+        "medium": "https://cdn.myanimelist.net/images/anime/4/49129.jpg",
+        "large": "https://cdn.myanimelist.net/images/anime/4/49129l.jpg"
       },
       "alternative_titles": {
         "synonyms": [
@@ -17103,10 +17411,11 @@
       "end_date": "2008-03-17",
       "mean": 8.26,
       "rank": 386,
-      "popularity": 2435,
+      "popularity": 2436,
       "nsfw": "white",
       "media_type": "ova",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1490
     },
     "list_status": {
       "status": "completed",
@@ -17121,8 +17430,8 @@
       "id": 58059,
       "title": "Tsue to Tsurugi no Wistoria",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1281/144104.webp",
-        "large": "https://cdn.myanimelist.net/images/anime/1281/144104l.webp"
+        "medium": "https://cdn.myanimelist.net/images/anime/1281/144104.jpg",
+        "large": "https://cdn.myanimelist.net/images/anime/1281/144104l.jpg"
       },
       "alternative_titles": {
         "synonyms": [
@@ -17158,7 +17467,8 @@
       "popularity": 636,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1425
     },
     "list_status": {
       "status": "plan_to_watch",
@@ -17173,8 +17483,8 @@
       "id": 59741,
       "title": "Tsuihou sareta Tensei Juukishi wa Game Chishiki de Musou suru",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1322/158711.webp",
-        "large": "https://cdn.myanimelist.net/images/anime/1322/158711l.webp"
+        "medium": "https://cdn.myanimelist.net/images/anime/1322/158711.jpg",
+        "large": "https://cdn.myanimelist.net/images/anime/1322/158711l.jpg"
       },
       "alternative_titles": {
         "synonyms": [
@@ -17208,12 +17518,13 @@
       "synopsis": "\"You useless son of mine! You were supposed to pull master swordsman, but I never thought it would be this tragic!\"\n\nThe day a child turns fifteen, they undergo the Ritual of Divine Blessing. Already descended from a line of master swordsman, Elymas was supposed to succeed his father. However, he pulls the defective class, the Heavy Knight, and not only loses his status as future head of the household, but he's also exiled. With their unbalanced stats and seemingly useless skills, Heavy Knights are spoked of as a class for cowards and the lazy. However, Elymas knows the truth. The world he lives in is the same as the one of the game he used to play... It is the Heavy Knight that is the most powerful class of them all. Using memories from his past life, Elymas has set out to effectively conquer this entire world.\n\n(Source: Kodansha USA)",
       "num_episodes": 26,
       "start_date": "2026-07-03",
-      "mean": 6.8,
-      "rank": 6170,
-      "popularity": 2242,
+      "mean": 6.79,
+      "rank": 6229,
+      "popularity": 2239,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "currently_airing"
+      "status": "currently_airing",
+      "average_episode_duration": 1420
     },
     "list_status": {
       "status": "watching",
@@ -17266,11 +17577,12 @@
       "start_date": "2021-07-07",
       "end_date": "2021-09-22",
       "mean": 7.71,
-      "rank": 1468,
+      "rank": 1469,
       "popularity": 442,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1420
     },
     "list_status": {
       "status": "completed",
@@ -17321,11 +17633,12 @@
       "start_date": "2024-01-08",
       "end_date": "2024-06-24",
       "mean": 7.84,
-      "rank": 1098,
+      "rank": 1097,
       "popularity": 817,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1420
     },
     "list_status": {
       "status": "completed",
@@ -17381,7 +17694,8 @@
       "popularity": 6570,
       "nsfw": "white",
       "media_type": "ona",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1301
     },
     "list_status": {
       "status": "completed",
@@ -17434,11 +17748,12 @@
       "start_date": "2021-12-29",
       "end_date": "2022-09-07",
       "mean": 8.28,
-      "rank": 363,
+      "rank": 364,
       "popularity": 7580,
       "nsfw": "white",
       "media_type": "ona",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1260
     },
     "list_status": {
       "status": "completed",
@@ -17493,7 +17808,8 @@
       "popularity": 9296,
       "nsfw": "white",
       "media_type": "ona",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1260
     },
     "list_status": {
       "status": "completed",
@@ -17548,10 +17864,11 @@
       "start_date": "2023-10-03",
       "mean": 8.32,
       "rank": 322,
-      "popularity": 8711,
+      "popularity": 8708,
       "nsfw": "white",
       "media_type": "ona",
-      "status": "currently_airing"
+      "status": "currently_airing",
+      "average_episode_duration": 1260
     },
     "list_status": {
       "status": "watching",
@@ -17605,10 +17922,11 @@
       "end_date": "2024-12-07",
       "mean": 8.02,
       "rank": 751,
-      "popularity": 12287,
+      "popularity": 12288,
       "nsfw": "white",
       "media_type": "ona",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 5616
     },
     "list_status": {
       "status": "completed",
@@ -17662,7 +17980,8 @@
       "popularity": 2078,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1380
     },
     "list_status": {
       "status": "completed",
@@ -17720,7 +18039,8 @@
       "popularity": 59,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1492
     },
     "list_status": {
       "status": "completed",
@@ -17736,8 +18056,8 @@
       "id": 49387,
       "title": "Vinland Saga Season 2",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1170/124312.webp",
-        "large": "https://cdn.myanimelist.net/images/anime/1170/124312l.webp"
+        "medium": "https://cdn.myanimelist.net/images/anime/1170/124312.jpg",
+        "large": "https://cdn.myanimelist.net/images/anime/1170/124312l.jpg"
       },
       "alternative_titles": {
         "synonyms": [],
@@ -17779,7 +18099,8 @@
       "popularity": 240,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1555
     },
     "list_status": {
       "status": "completed",
@@ -17819,7 +18140,8 @@
       "popularity": 47,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1478
     },
     "list_status": {
       "status": "plan_to_watch",
@@ -17865,11 +18187,12 @@
       "start_date": "2021-04-06",
       "end_date": "2021-09-18",
       "mean": 7.2,
-      "rank": 3864,
-      "popularity": 10261,
+      "rank": 3865,
+      "popularity": 10260,
       "nsfw": "white",
       "media_type": "ona",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 600
     },
     "list_status": {
       "status": "completed",
@@ -17921,10 +18244,11 @@
       "end_date": "2024-10-01",
       "mean": 7.29,
       "rank": 3301,
-      "popularity": 11745,
+      "popularity": 11744,
       "nsfw": "white",
       "media_type": "ona",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 540
     },
     "list_status": {
       "status": "watching",
@@ -17977,11 +18301,12 @@
       "start_date": "2020-12-21",
       "end_date": "2021-06-18",
       "mean": 7.35,
-      "rank": 2966,
-      "popularity": 10924,
+      "rank": 2967,
+      "popularity": 10923,
       "nsfw": "white",
       "media_type": "ona",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 588
     },
     "list_status": {
       "status": "dropped",
@@ -18036,7 +18361,8 @@
       "popularity": 6341,
       "nsfw": "white",
       "media_type": "ona",
-      "status": "currently_airing"
+      "status": "currently_airing",
+      "average_episode_duration": 1170
     },
     "list_status": {
       "status": "watching",
@@ -18082,7 +18408,8 @@
       "popularity": 564,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1395
     },
     "list_status": {
       "status": "completed",
@@ -18137,11 +18464,12 @@
       "start_date": "2019-01-27",
       "end_date": "2019-04-07",
       "mean": 7.41,
-      "rank": 2674,
-      "popularity": 7470,
+      "rank": 2675,
+      "popularity": 7471,
       "nsfw": "white",
       "media_type": "ona",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1491
     },
     "list_status": {
       "status": "completed",
@@ -18197,11 +18525,12 @@
       "start_date": "2020-07-12",
       "end_date": "2020-09-20",
       "mean": 7.66,
-      "rank": 1618,
-      "popularity": 8930,
+      "rank": 1620,
+      "popularity": 8931,
       "nsfw": "white",
       "media_type": "ona",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1532
     },
     "list_status": {
       "status": "completed",
@@ -18254,10 +18583,11 @@
       "end_date": "2022-07-10",
       "mean": 7.85,
       "rank": 1074,
-      "popularity": 9301,
+      "popularity": 9303,
       "nsfw": "white",
       "media_type": "ona",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1558
     },
     "list_status": {
       "status": "completed",
@@ -18309,11 +18639,12 @@
       "start_date": "2023-11-25",
       "end_date": "2023-12-09",
       "mean": 7.86,
-      "rank": 1057,
+      "rank": 1056,
       "popularity": 11212,
       "nsfw": "white",
       "media_type": "ona",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1440
     },
     "list_status": {
       "status": "completed",
@@ -18366,11 +18697,12 @@
       "start_date": "2025-01-01",
       "end_date": "2025-01-16",
       "mean": 7.91,
-      "rank": 941,
-      "popularity": 11939,
+      "rank": 942,
+      "popularity": 11941,
       "nsfw": "white",
       "media_type": "ona",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1320
     },
     "list_status": {
       "status": "completed",
@@ -18421,11 +18753,12 @@
       "start_date": "2016-06-24",
       "end_date": "2017-08-24",
       "mean": 7.3,
-      "rank": 3236,
+      "rank": 3237,
       "popularity": 8943,
       "nsfw": "white",
       "media_type": "ona",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 900
     },
     "list_status": {
       "status": "completed",
@@ -18440,8 +18773,8 @@
       "id": 49398,
       "title": "Wu Geng Ji 4th Season",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1875/116414.webp",
-        "large": "https://cdn.myanimelist.net/images/anime/1875/116414l.webp"
+        "medium": "https://cdn.myanimelist.net/images/anime/1875/116414.jpg",
+        "large": "https://cdn.myanimelist.net/images/anime/1875/116414l.jpg"
       },
       "alternative_titles": {
         "synonyms": [
@@ -18475,11 +18808,12 @@
       "start_date": "2021-07-22",
       "end_date": "2021-12-23",
       "mean": 7,
-      "rank": 4982,
+      "rank": 4983,
       "popularity": 13029,
       "nsfw": "white",
       "media_type": "ona",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1020
     },
     "list_status": {
       "status": "completed",
@@ -18529,11 +18863,12 @@
       "start_date": "2023-01-03",
       "end_date": "2023-04-25",
       "mean": 6.83,
-      "rank": 5959,
-      "popularity": 15043,
+      "rank": 5961,
+      "popularity": 15051,
       "nsfw": "white",
       "media_type": "ona",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1005
     },
     "list_status": {
       "status": "completed",
@@ -18585,10 +18920,11 @@
       "end_date": "2020-10-09",
       "mean": 7.29,
       "rank": 3302,
-      "popularity": 11382,
+      "popularity": 11386,
       "nsfw": "white",
       "media_type": "ona",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 960
     },
     "list_status": {
       "status": "completed",
@@ -18641,11 +18977,12 @@
       "start_date": "2017-12-29",
       "end_date": "2018-10-05",
       "mean": 7.42,
-      "rank": 2619,
-      "popularity": 10574,
+      "rank": 2620,
+      "popularity": 10575,
       "nsfw": "white",
       "media_type": "ona",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 960
     },
     "list_status": {
       "status": "completed",
@@ -18699,10 +19036,11 @@
       "start_date": "2020-03-08",
       "mean": 7.59,
       "rank": 1870,
-      "popularity": 8575,
+      "popularity": 8578,
       "nsfw": "white",
       "media_type": "ona",
-      "status": "currently_airing"
+      "status": "currently_airing",
+      "average_episode_duration": 480
     },
     "list_status": {
       "status": "watching",
@@ -18757,7 +19095,8 @@
       "popularity": 6586,
       "nsfw": "white",
       "media_type": "ona",
-      "status": "currently_airing"
+      "status": "currently_airing",
+      "average_episode_duration": 1500
     },
     "list_status": {
       "status": "watching",
@@ -18813,11 +19152,12 @@
       "start_date": "2023-03-19",
       "end_date": "2023-09-03",
       "mean": 7.23,
-      "rank": 3675,
-      "popularity": 11765,
+      "rank": 3673,
+      "popularity": 11766,
       "nsfw": "white",
       "media_type": "ona",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 958
     },
     "list_status": {
       "status": "completed",
@@ -18870,10 +19210,11 @@
       "end_date": "2026-05-24",
       "mean": 7.29,
       "rank": 3303,
-      "popularity": 12216,
+      "popularity": 12220,
       "nsfw": "white",
       "media_type": "ona",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1200
     },
     "list_status": {
       "status": "watching",
@@ -18916,12 +19257,13 @@
       "num_episodes": 7,
       "start_date": "2020-12-30",
       "end_date": "2021-02-03",
-      "mean": 6.85,
-      "rank": 5838,
-      "popularity": 13050,
+      "mean": 6.84,
+      "rank": 5896,
+      "popularity": 13052,
       "nsfw": "white",
       "media_type": "ona",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1476
     },
     "list_status": {
       "status": "completed",
@@ -18969,10 +19311,11 @@
       "end_date": "2023-01-10",
       "mean": 7.65,
       "rank": 1657,
-      "popularity": 11375,
+      "popularity": 11377,
       "nsfw": "white",
       "media_type": "ona",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1260
     },
     "list_status": {
       "status": "completed",
@@ -19030,10 +19373,11 @@
       "end_date": "2018-12-14",
       "mean": 7.5,
       "rank": 2249,
-      "popularity": 7441,
+      "popularity": 7442,
       "nsfw": "white",
       "media_type": "ona",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1561
     },
     "list_status": {
       "status": "completed",
@@ -19094,10 +19438,11 @@
       "end_date": "2020-05-31",
       "mean": 7.36,
       "rank": 2907,
-      "popularity": 9321,
+      "popularity": 9322,
       "nsfw": "white",
       "media_type": "ona",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1581
     },
     "list_status": {
       "status": "completed",
@@ -19157,10 +19502,11 @@
       "end_date": "2021-10-03",
       "mean": 7.48,
       "rank": 2340,
-      "popularity": 10280,
+      "popularity": 10282,
       "nsfw": "white",
       "media_type": "ona",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1582
     },
     "list_status": {
       "status": "completed",
@@ -19219,11 +19565,12 @@
       "start_date": "2022-12-26",
       "end_date": "2023-07-31",
       "mean": 7.71,
-      "rank": 1470,
-      "popularity": 11557,
+      "rank": 1471,
+      "popularity": 11560,
       "nsfw": "white",
       "media_type": "ona",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1500
     },
     "list_status": {
       "status": "completed",
@@ -19282,11 +19629,12 @@
       "start_date": "2025-01-30",
       "end_date": "2025-07-17",
       "mean": 7.89,
-      "rank": 987,
-      "popularity": 13330,
+      "rank": 986,
+      "popularity": 13335,
       "nsfw": "white",
       "media_type": "ona",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1481
     },
     "list_status": {
       "status": "plan_to_watch",
@@ -19344,11 +19692,12 @@
       "start_date": "2018-12-20",
       "end_date": "2019-06-06",
       "mean": 7.35,
-      "rank": 2968,
+      "rank": 2969,
       "popularity": 9302,
       "nsfw": "white",
       "media_type": "ona",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1140
     },
     "list_status": {
       "status": "completed",
@@ -19406,10 +19755,11 @@
       "end_date": "2021-03-04",
       "mean": 7.48,
       "rank": 2341,
-      "popularity": 11555,
+      "popularity": 11558,
       "nsfw": "white",
       "media_type": "ona",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1127
     },
     "list_status": {
       "status": "completed",
@@ -19467,10 +19817,11 @@
       "end_date": "2022-06-13",
       "mean": 7.25,
       "rank": 3548,
-      "popularity": 12002,
+      "popularity": 12005,
       "nsfw": "white",
       "media_type": "ona",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1136
     },
     "list_status": {
       "status": "completed",
@@ -19528,11 +19879,12 @@
       "start_date": "2020-01-02",
       "end_date": "2020-01-23",
       "mean": 7.41,
-      "rank": 2675,
-      "popularity": 11632,
+      "rank": 2676,
+      "popularity": 11636,
       "nsfw": "white",
       "media_type": "ona",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1121
     },
     "list_status": {
       "status": "completed",
@@ -19572,11 +19924,12 @@
       "start_date": "2023-04-02",
       "end_date": "2023-06-25",
       "mean": 7.73,
-      "rank": 1404,
+      "rank": 1405,
       "popularity": 439,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1420
     },
     "list_status": {
       "status": "completed",
@@ -19636,7 +19989,8 @@
       "popularity": 5209,
       "nsfw": "white",
       "media_type": "ona",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1140
     },
     "list_status": {
       "status": "completed",
@@ -19694,7 +20048,8 @@
       "popularity": 7449,
       "nsfw": "white",
       "media_type": "ona",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1166
     },
     "list_status": {
       "status": "completed",
@@ -19709,8 +20064,8 @@
       "id": 56215,
       "title": "Yi Nian Yong Heng 3rd Season",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1105/150044.webp",
-        "large": "https://cdn.myanimelist.net/images/anime/1105/150044l.webp"
+        "medium": "https://cdn.myanimelist.net/images/anime/1105/150044.jpg",
+        "large": "https://cdn.myanimelist.net/images/anime/1105/150044l.jpg"
       },
       "alternative_titles": {
         "synonyms": [
@@ -19752,11 +20107,12 @@
       "start_date": "2024-07-03",
       "end_date": "2025-07-22",
       "mean": 8.28,
-      "rank": 365,
-      "popularity": 9810,
+      "rank": 366,
+      "popularity": 9811,
       "nsfw": "white",
       "media_type": "ona",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1156
     },
     "list_status": {
       "status": "watching",
@@ -19809,11 +20165,12 @@
       "start_date": "2022-01-29",
       "end_date": "2022-04-09",
       "mean": 7.46,
-      "rank": 2435,
-      "popularity": 10635,
+      "rank": 2437,
+      "popularity": 10636,
       "nsfw": "white",
       "media_type": "ona",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1456
     },
     "list_status": {
       "status": "completed",
@@ -19867,11 +20224,12 @@
       "start_date": "2024-04-19",
       "end_date": "2024-07-19",
       "mean": 7.56,
-      "rank": 1990,
-      "popularity": 12966,
+      "rank": 1991,
+      "popularity": 12971,
       "nsfw": "white",
       "media_type": "ona",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1174
     },
     "list_status": {
       "status": "plan_to_watch",
@@ -19925,11 +20283,12 @@
       "start_date": "2023-07-08",
       "end_date": "2023-09-16",
       "mean": 7.52,
-      "rank": 2169,
-      "popularity": 12324,
+      "rank": 2170,
+      "popularity": 12326,
       "nsfw": "white",
       "media_type": "ona",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1446
     },
     "list_status": {
       "status": "completed",
@@ -19977,7 +20336,8 @@
       "popularity": 1165,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1440
     },
     "list_status": {
       "status": "completed",
@@ -19992,8 +20352,8 @@
       "id": 24277,
       "title": "Yowamushi Pedal: Grande Road",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/12/67799.webp",
-        "large": "https://cdn.myanimelist.net/images/anime/12/67799l.webp"
+        "medium": "https://cdn.myanimelist.net/images/anime/12/67799.jpg",
+        "large": "https://cdn.myanimelist.net/images/anime/12/67799l.jpg"
       },
       "alternative_titles": {
         "synonyms": [
@@ -20026,7 +20386,8 @@
       "popularity": 1803,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1432
     },
     "list_status": {
       "status": "completed",
@@ -20082,11 +20443,12 @@
       "start_date": "2000-04-18",
       "end_date": "2004-09-29",
       "mean": 7.52,
-      "rank": 2170,
+      "rank": 2171,
       "popularity": 634,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1412
     },
     "list_status": {
       "status": "completed",
@@ -20145,7 +20507,8 @@
       "popularity": 309,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1421
     },
     "list_status": {
       "status": "completed",
@@ -20189,11 +20552,12 @@
       "start_date": "2026-01-04",
       "end_date": "2026-03-22",
       "mean": 6.66,
-      "rank": 7112,
-      "popularity": 1726,
+      "rank": 7113,
+      "popularity": 1725,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1420
     },
     "list_status": {
       "status": "watching",
@@ -20246,7 +20610,8 @@
       "popularity": 773,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1420
     },
     "list_status": {
       "status": "completed",
@@ -20297,11 +20662,12 @@
       "start_date": "2022-08-02",
       "end_date": "2023-01-17",
       "mean": 7.54,
-      "rank": 2087,
+      "rank": 2088,
       "popularity": 9138,
       "nsfw": "white",
       "media_type": "ona",
-      "status": "finished_airing"
+      "status": "finished_airing",
+      "average_episode_duration": 1320
     },
     "list_status": {
       "status": "plan_to_watch",

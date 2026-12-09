@@ -38,6 +38,7 @@ class MALDataLoader {
       japaneseTitle: node.alternative_titles?.ja || '',
       episodes: node.num_episodes || null,
       chapters: node.num_chapters || null,
+      ...(type === 'anime' ? { duration: node.average_episode_duration || null } : {}),
       volumes: node.num_volumes || null,
       logoUrl: node.main_picture?.large || node.main_picture?.medium || '',
       synopsis: node.synopsis || '',

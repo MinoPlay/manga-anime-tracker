@@ -104,7 +104,7 @@ async function fetchWithFallback(endpoint) {
 /**
  * Fetch paginated data from API
  */
-async function fetchPaginatedData(endpoint, description) {
+async function fetchPaginatedData(endpoint, description, type) {
   console.log(`\n📥 Fetching ${description}...`);
   
   let allData = [];
@@ -113,7 +113,7 @@ async function fetchPaginatedData(endpoint, description) {
   let requestCount = 0;
   
   // Fields to request from MyAnimeList API (includes status and progress)
-  const fields = 'list_status,alternative_titles,genres,pictures,synopsis,num_episodes,num_chapters,start_date,end_date,mean,rank,popularity,nsfw,media_type,status,my_list_status';
+  const fields = 'list_status,alternative_titles,genres,pictures,synopsis,num_episodes,num_chapters,start_date,end_date,mean,rank,popularity,nsfw,media_type,status,my_list_status' + (type === 'anime' ? ',average_episode_duration' : '');
 
   while (hasMore) {
     try {
@@ -122,7 +122,8 @@ async function fetchPaginatedData(endpoint, description) {
       
       const response = await fetchWithFallback(paginatedEndpoint);
       
-      if (!response.data || response.data.length === 0) {
+      if (!Array.isArray(response.data)) throw new Error('Invalid list response');
+      if (response.data.length === 0) {
         hasMore = false;
         if (requestCount === 0) {
           console.log(`  ℹ️  No data found`);
@@ -149,10 +150,7 @@ async function fetchPaginatedData(endpoint, description) {
       }
     } catch (error) {
       console.error(`  ❌ Error fetching ${description}: ${error.message}`);
-      if (allData.length === 0) {
-        throw error; // No data fetched at all
-      }
-      break; // Stop pagination but keep what we have
+      throw error;
     }
   }
 
@@ -290,15 +288,16 @@ async function main() {
     // Fetch anime list
     const animeList = await fetchPaginatedData(
       `/users/${CONFIG.username}/animelist`,
-      `anime list for user "${CONFIG.username}"`
+      `anime list for user "${CONFIG.username}"`,
+      'anime'
     );
-    await saveToFile(`${CONFIG.username}-animelist.json`, animeList);
-
     // Fetch manga list
     const mangaList = await fetchPaginatedData(
       `/users/${CONFIG.username}/mangalist`,
-      `manga list for user "${CONFIG.username}"`
+      `manga list for user "${CONFIG.username}"`,
+      'manga'
     );
+    await saveToFile(`${CONFIG.username}-animelist.json`, animeList);
     await saveToFile(`${CONFIG.username}-mangalist.json`, mangaList);
 
     // Create combined summary

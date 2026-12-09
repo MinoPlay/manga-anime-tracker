@@ -5,11 +5,6 @@ const path = require('path');
 const dataDir = path.join(__dirname, 'data');
 const outputDir = path.join(__dirname, 'sanitized_data');
 
-// Create output directory if it doesn't exist
-if (!fs.existsSync(outputDir)) {
-  fs.mkdirSync(outputDir, { recursive: true });
-}
-
 // User-specified username (based on existing data)
 const username = 'TrulyYoursMino';
 const animeListFile = `${username}-animelist.json`;
@@ -41,6 +36,9 @@ function sanitizeEntries(entries, type) {
       progress: listStatus.num_episodes_watched ?? listStatus.num_chapters_read ?? 0,
       episodes: node.num_episodes || null,
       chapters: node.num_chapters || null,
+      ...(type === 'anime' ? { duration: node.average_episode_duration || null } : {}),
+      genres: (node.genres || []).map(genre => typeof genre === 'string' ? genre : genre?.name).filter(Boolean),
+      userScore: listStatus.score || 0,
       status: appStatus,
       thumbnail: node.main_picture?.large || node.main_picture?.medium || '',
       logoUrl: node.main_picture?.large || node.main_picture?.medium || '',
@@ -50,7 +48,10 @@ function sanitizeEntries(entries, type) {
   });
 }
 
-function process() {
+function writeSanitizedData() {
+  if (!fs.existsSync(outputDir)) {
+    fs.mkdirSync(outputDir, { recursive: true });
+  }
   const animeData = JSON.parse(fs.readFileSync(path.join(dataDir, animeListFile), 'utf8'));
   const mangaData = JSON.parse(fs.readFileSync(path.join(dataDir, mangaListFile), 'utf8'));
 
@@ -82,9 +83,13 @@ function process() {
   console.log('✅ Created user_summary.json');
 }
 
-try {
-  process();
-} catch (error) {
-  console.error('❌ Error during sanitization:', error.message);
-  process.exit(1);
+if (require.main === module) {
+  try {
+    writeSanitizedData();
+  } catch (error) {
+    console.error('❌ Error during sanitization:', error.message);
+    process.exit(1);
+  }
 }
+
+module.exports = { sanitizeEntries };

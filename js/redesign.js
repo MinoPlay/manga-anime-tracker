@@ -70,12 +70,30 @@
     $('#nav-total').textContent=state.entries.length;
   }
   function renderInsights(){
-    const completed=count('completed'),total=state.entries.length,episodes=state.entries.filter(e=>e.type==='anime').reduce((s,e)=>s+progressOf(e),0),chapters=state.entries.filter(e=>e.type==='manga').reduce((s,e)=>s+progressOf(e),0),rewatches=state.entries.reduce((s,e)=>s+(Number(e.rewatch_count)||0),0);
-    $('#insight-summary').innerHTML='<div class="insight-stat"><div class="eyebrow">EPISODES WATCHED</div><strong>'+episodes.toLocaleString()+'</strong><span>Across your anime collection</span></div><div class="insight-stat"><div class="eyebrow">CHAPTERS READ</div><strong>'+chapters.toLocaleString()+'</strong><span>Across your manga collection</span></div><div class="insight-stat"><div class="eyebrow">REWATCHES</div><strong>'+rewatches+'</strong><span>Stories worth revisiting</span></div>';
-    const genres={};state.entries.forEach(e=>(e.genres||[]).forEach(g=>{const name=typeof g==='string'?g:g.name;if(name)genres[name]=(genres[name]||0)+1;}));
-    const top=Object.entries(genres).sort((a,b)=>b[1]-a[1]).slice(0,7),max=top[0]?.[1]||1;
-    $('#genre-chart').innerHTML=top.length?top.map(([g,n])=>'<div class="genre-row"><span>'+esc(g)+'</span><div class="genre-track"><span style="width:'+(n/max*100)+'%"></span></div><b>'+n+'</b></div>').join(''):'<p class="muted">Genre data will appear when available.</p>';
+    const completed=count('completed'),total=state.entries.length,episodes=state.entries.filter(e=>e.type==='anime').reduce((s,e)=>s+progressOf(e),0),chapters=state.entries.filter(e=>e.type==='manga').reduce((s,e)=>s+progressOf(e),0);
+    $('#insight-summary').innerHTML='<div class="insight-stat"><div class="eyebrow">EPISODES WATCHED</div><strong>'+episodes.toLocaleString()+'</strong><span>Across your anime collection</span></div><div class="insight-stat"><div class="eyebrow">CHAPTERS READ</div><strong>'+chapters.toLocaleString()+'</strong><span>Across your manga collection</span></div>';
+    const rows = entries => {
+      const max=Math.max(1,...entries.map(([,n])=>n));
+      return entries.map(([name,n])=>'<div class="genre-row"><span>'+esc(name)+'</span><div class="genre-track"><span style="width:'+(n/max*100)+'%"></span></div><b>'+n.toLocaleString()+'</b></div>').join('');
+    };
+    const genres=new Map();state.entries.forEach(e=>{if(Array.isArray(e.genres))new Set(e.genres.map(g=>typeof g==='string'?g:g?.name).filter(name=>typeof name==='string'&&name.trim()).map(name=>name.trim())).forEach(name=>genres.set(name,(genres.get(name)||0)+1));});
+    const top=[...genres].sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0])).slice(0,7);
+    $('#genre-panel').classList.toggle('hidden',!top.length);$('#insight-layout').classList.toggle('no-genres',!top.length);
+    $('#genre-chart').innerHTML=rows(top);
     const pct=total?Math.round(completed/total*100):0;$('#completion-ring').style.setProperty('--pct',pct+'%');$('#completion-ring').innerHTML='<strong>'+pct+'%</strong>';$('#completion-caption').textContent=completed+' of '+total+' titles completed';
+    const statuses=[['In progress','watching'],['Planned','plan-to-watch'],['Completed','completed'],['On hold','on_hold'],['Dropped','dropped']];
+    const known=new Set(statuses.map(([,status])=>status)),other=state.entries.filter(e=>!known.has(e.status)).length;
+    $('#status-chart').innerHTML=rows([...statuses.map(([label,status])=>[label,count(status)]),...(other?[['Other',other]]:[])]);
+    $('#type-chart').innerHTML=rows([['Anime',count('all','anime')],['Manga',count('all','manga')],...(state.entries.some(e=>e.type!=='anime'&&e.type!=='manga')?[['Other',state.entries.filter(e=>e.type!=='anime'&&e.type!=='manga').length]]:[])]);
+    const scores=state.entries.map(e=>Number(e.userScore)).filter(n=>Number.isInteger(n)&&n>=1&&n<=10);
+    $('#rating-chart').innerHTML=scores.length?'<p class="muted">'+(scores.reduce((sum,n)=>sum+n,0)/scores.length).toFixed(1)+' / 10 average · '+scores.length+' rated title'+(scores.length===1?'':'s')+'</p>'+rows(Array.from({length:10},(_,i)=>{const score=10-i;return [score+' / 10',scores.filter(n=>n===score).length];})):'<p class="muted">No personal ratings yet.</p>';
+    const watched=state.entries.filter(e=>e.type==='anime'&&Number.isFinite(Number(e.progress))&&Number(e.progress)>0);
+    const withDuration=watched.filter(e=>Number.isFinite(Number(e.duration))&&Number(e.duration)>0);
+    const seconds=withDuration.reduce((sum,e)=>sum+Number(e.progress)*Number(e.duration),0);
+    const missing=watched.length-withDuration.length;
+    const formatTime=(n,unit)=>{const rounded=Math.round(n*10)/10;return rounded.toLocaleString()+' '+unit+(rounded===1?'':'s');};
+    $('#watch-time').textContent=withDuration.length?formatTime(seconds/3600,'hour')+' · '+formatTime(seconds/86400,'day'):'Unavailable';
+    $('#watch-time-detail').textContent=withDuration.length?'Estimated from logged episodes and MAL average episode durations; rewatches are not included.'+(missing?' Missing duration for '+missing+' watched title'+(missing===1?'':'s')+'.':''):watched.length?'Watch time unavailable: episode durations are missing for watched titles.':'Watch time unavailable: no watched episodes.';
   }
   function renderAll(){renderDashboard();renderLibrary();renderInsights();}
   function openDetail(id){
