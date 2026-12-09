@@ -41,7 +41,7 @@
       "start_date": "2025-06-19",
       "mean": 8.07,
       "rank": 744,
-      "popularity": 4232,
+      "popularity": 4231,
       "nsfw": "white",
       "media_type": "manhwa",
       "status": "currently_publishing"
@@ -61,8 +61,8 @@
       "id": 172750,
       "title": "Absolute Regression",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/manga/2/308267.jpg",
-        "large": "https://cdn.myanimelist.net/images/manga/2/308267l.jpg"
+        "medium": "https://cdn.myanimelist.net/images/manga/2/308267.webp",
+        "large": "https://cdn.myanimelist.net/images/manga/2/308267l.webp"
       },
       "alternative_titles": {
         "synonyms": [
@@ -113,8 +113,8 @@
       "id": 170974,
       "title": "Blink Master of the Magic Academy",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/manga/2/303869.webp",
-        "large": "https://cdn.myanimelist.net/images/manga/2/303869l.webp"
+        "medium": "https://cdn.myanimelist.net/images/manga/2/303869.jpg",
+        "large": "https://cdn.myanimelist.net/images/manga/2/303869l.jpg"
       },
       "alternative_titles": {
         "synonyms": [
@@ -173,8 +173,8 @@
       "id": 147847,
       "title": "Descended from Divinity",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/manga/1/262444.jpg",
-        "large": "https://cdn.myanimelist.net/images/manga/1/262444l.jpg"
+        "medium": "https://cdn.myanimelist.net/images/manga/1/262444.webp",
+        "large": "https://cdn.myanimelist.net/images/manga/1/262444l.webp"
       },
       "alternative_titles": {
         "synonyms": [
@@ -317,8 +317,8 @@
       "id": 164754,
       "title": "Necromancer Academy and the Genius Summoner",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/manga/1/292639.jpg",
-        "large": "https://cdn.myanimelist.net/images/manga/1/292639l.jpg"
+        "medium": "https://cdn.myanimelist.net/images/manga/1/292639.webp",
+        "large": "https://cdn.myanimelist.net/images/manga/1/292639l.webp"
       },
       "alternative_titles": {
         "synonyms": [
@@ -346,7 +346,7 @@
       "start_date": "2023-10-07",
       "mean": 7.09,
       "rank": 8414,
-      "popularity": 3272,
+      "popularity": 3271,
       "nsfw": "white",
       "media_type": "manhwa",
       "status": "currently_publishing"
@@ -421,8 +421,8 @@
       "id": 121496,
       "title": "Solo Leveling",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/manga/3/222295.jpg",
-        "large": "https://cdn.myanimelist.net/images/manga/3/222295l.jpg"
+        "medium": "https://cdn.myanimelist.net/images/manga/3/222295.webp",
+        "large": "https://cdn.myanimelist.net/images/manga/3/222295l.webp"
       },
       "alternative_titles": {
         "synonyms": [
@@ -515,7 +515,7 @@
       "num_chapters": 0,
       "start_date": "2023-08-29",
       "mean": 6.56,
-      "rank": 17512,
+      "rank": 17511,
       "popularity": 4620,
       "nsfw": "white",
       "media_type": "manhwa",
@@ -866,7 +866,7 @@
       "start_date": "2024-12-28",
       "mean": 7.18,
       "rank": 6924,
-      "popularity": 2630,
+      "popularity": 2628,
       "nsfw": "white",
       "media_type": "manhwa",
       "status": "currently_publishing"
@@ -919,7 +919,7 @@
       "start_date": "2015-02-16",
       "end_date": "2020-11-30",
       "mean": 7.48,
-      "rank": 3421,
+      "rank": 3420,
       "popularity": 2298,
       "nsfw": "white",
       "media_type": "manhwa",
