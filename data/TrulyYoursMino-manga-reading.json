@@ -41,7 +41,7 @@
       "start_date": "2025-06-19",
       "mean": 8.08,
       "rank": 725,
-      "popularity": 4199,
+      "popularity": 4170,
       "nsfw": "white",
       "media_type": "manhwa",
       "status": "currently_publishing"
@@ -61,8 +61,8 @@
       "id": 172750,
       "title": "Absolute Regression",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/manga/2/308267.webp",
-        "large": "https://cdn.myanimelist.net/images/manga/2/308267l.webp"
+        "medium": "https://cdn.myanimelist.net/images/manga/2/308267.jpg",
+        "large": "https://cdn.myanimelist.net/images/manga/2/308267l.jpg"
       },
       "alternative_titles": {
         "synonyms": [
@@ -94,7 +94,7 @@
       "start_date": "2024-07-29",
       "mean": 8.2,
       "rank": 518,
-      "popularity": 1332,
+      "popularity": 1331,
       "nsfw": "white",
       "media_type": "manhwa",
       "status": "currently_publishing"
@@ -152,8 +152,8 @@
       "num_chapters": 0,
       "start_date": "2024-06-08",
       "mean": 7.59,
-      "rank": 2633,
-      "popularity": 1129,
+      "rank": 2632,
+      "popularity": 1127,
       "nsfw": "white",
       "media_type": "manhwa",
       "status": "currently_publishing"
@@ -202,7 +202,7 @@
       "num_chapters": 0,
       "start_date": "2021-06-14",
       "mean": 7.69,
-      "rank": 2009,
+      "rank": 2010,
       "popularity": 1247,
       "nsfw": "white",
       "media_type": "manhwa",
@@ -216,6 +216,60 @@
       "score": 0,
       "updated_at": "2026-03-25T14:35:11+00:00",
       "start_date": "2026-03-25"
+    }
+  },
+  {
+    "node": {
+      "id": 147389,
+      "title": "Log-in Murim",
+      "main_picture": {
+        "medium": "https://cdn.myanimelist.net/images/manga/1/264454.jpg",
+        "large": "https://cdn.myanimelist.net/images/manga/1/264454l.jpg"
+      },
+      "alternative_titles": {
+        "synonyms": [
+          "Murim Login",
+          "Login Murim"
+        ],
+        "en": "Log-in Murim",
+        "ja": "로그인 무림"
+      },
+      "genres": [
+        {
+          "id": 1,
+          "name": "Action"
+        },
+        {
+          "id": 2,
+          "name": "Adventure"
+        },
+        {
+          "id": 10,
+          "name": "Fantasy"
+        },
+        {
+          "id": 17,
+          "name": "Martial Arts"
+        }
+      ],
+      "synopsis": "When an interdimensional portal appeared and released countless monsters across the world, humanity didn't take the threat lying down. Mankind fought back, defeating the monsters' Demon King and creating a new way of life as \"hunters.\" But when Taekyung Jin, a struggling, low-ranked hunter, accidentally logs into a game on a beat-up VR console, he finds himself trapped in an all-new world, unable to log out.\n\n(Source: Tapas Media)",
+      "num_chapters": 0,
+      "start_date": "2020-05-01",
+      "mean": 8.01,
+      "rank": 839,
+      "popularity": 977,
+      "nsfw": "white",
+      "media_type": "manhwa",
+      "status": "currently_publishing"
+    },
+    "list_status": {
+      "status": "reading",
+      "is_rereading": false,
+      "num_volumes_read": 0,
+      "num_chapters_read": 100,
+      "score": 0,
+      "updated_at": "2026-12-12T19:25:16+00:00",
+      "start_date": "2026-12-12"
     }
   },
   {
@@ -252,7 +306,7 @@
       "num_chapters": 0,
       "start_date": "2020-08-31",
       "mean": 7.76,
-      "rank": 1690,
+      "rank": 1691,
       "popularity": 577,
       "nsfw": "white",
       "media_type": "manhwa",
@@ -297,7 +351,7 @@
       "num_chapters": 0,
       "start_date": "2023-11-29",
       "mean": 7.74,
-      "rank": 1784,
+      "rank": 1785,
       "popularity": 2248,
       "nsfw": "white",
       "media_type": "manhwa",
@@ -345,7 +399,7 @@
       "num_chapters": 0,
       "start_date": "2023-10-07",
       "mean": 7.09,
-      "rank": 8306,
+      "rank": 8310,
       "popularity": 3262,
       "nsfw": "white",
       "media_type": "manhwa",
@@ -365,8 +419,8 @@
       "id": 152612,
       "title": "Returning With Absolutely Nothing",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/manga/2/270200.jpg",
-        "large": "https://cdn.myanimelist.net/images/manga/2/270200l.jpg"
+        "medium": "https://cdn.myanimelist.net/images/manga/2/270200.webp",
+        "large": "https://cdn.myanimelist.net/images/manga/2/270200l.webp"
       },
       "alternative_titles": {
         "synonyms": [
@@ -400,8 +454,8 @@
       "start_date": "2022-03-27",
       "end_date": "2025-12-04",
       "mean": 7.43,
-      "rank": 3873,
-      "popularity": 2112,
+      "rank": 3874,
+      "popularity": 2113,
       "nsfw": "white",
       "media_type": "manhwa",
       "status": "discontinued"
@@ -457,8 +511,8 @@
       "num_chapters": 0,
       "start_date": "2023-08-29",
       "mean": 6.56,
-      "rank": 17612,
-      "popularity": 4612,
+      "rank": 17618,
+      "popularity": 4607,
       "nsfw": "white",
       "media_type": "manhwa",
       "status": "currently_publishing"
@@ -561,9 +615,9 @@
       "status": "reading",
       "is_rereading": false,
       "num_volumes_read": 0,
-      "num_chapters_read": 82,
+      "num_chapters_read": 86,
       "score": 0,
-      "updated_at": "2026-05-05T10:01:30+00:00"
+      "updated_at": "2026-12-12T19:23:05+00:00"
     }
   },
   {
@@ -601,7 +655,7 @@
       "start_date": "2021-03-05",
       "mean": 7.19,
       "rank": 6764,
-      "popularity": 1088,
+      "popularity": 1087,
       "nsfw": "white",
       "media_type": "manhwa",
       "status": "currently_publishing"
@@ -650,8 +704,8 @@
       "num_chapters": 0,
       "start_date": "2022-12-30",
       "mean": 7.83,
-      "rank": 1391,
-      "popularity": 487,
+      "rank": 1393,
+      "popularity": 486,
       "nsfw": "white",
       "media_type": "manhwa",
       "status": "currently_publishing"
@@ -660,9 +714,9 @@
       "status": "reading",
       "is_rereading": false,
       "num_volumes_read": 0,
-      "num_chapters_read": 147,
+      "num_chapters_read": 192,
       "score": 0,
-      "updated_at": "2026-05-05T10:00:27+00:00"
+      "updated_at": "2026-12-12T19:22:42+00:00"
     }
   },
   {
@@ -720,8 +774,8 @@
       "id": 177451,
       "title": "The Legendary Hero Is an Academy Honors Student",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/manga/2/317060.webp",
-        "large": "https://cdn.myanimelist.net/images/manga/2/317060l.webp"
+        "medium": "https://cdn.myanimelist.net/images/manga/2/317060.jpg",
+        "large": "https://cdn.myanimelist.net/images/manga/2/317060l.jpg"
       },
       "alternative_titles": {
         "synonyms": [
@@ -752,9 +806,9 @@
       "synopsis": "In the Age of Catastrophe, five heroes saved the world from a primordial evil. One of the heroes, now reborn as Leo Plove, is excited to revisit his glorious past—only to find his name erased from history. Determined to uncover the truth, he joins Lumerne, a hero military academy, unaware he's about to discover dark secrets surrounding his reincarnation. Why are his past records hidden, and who wants to keep them that way? Will Leo be able to set things right and reclaim the credit he deserves?\n\n(Source: Tapas Media)",
       "num_chapters": 0,
       "start_date": "2024-12-28",
-      "mean": 7.18,
-      "rank": 7031,
-      "popularity": 2605,
+      "mean": 7.19,
+      "rank": 6785,
+      "popularity": 2598,
       "nsfw": "white",
       "media_type": "manhwa",
       "status": "currently_publishing"
@@ -807,8 +861,8 @@
       "start_date": "2015-02-16",
       "end_date": "2020-11-30",
       "mean": 7.48,
-      "rank": 3479,
-      "popularity": 2293,
+      "rank": 3483,
+      "popularity": 2291,
       "nsfw": "white",
       "media_type": "manhwa",
       "status": "on_hiatus"
@@ -820,6 +874,52 @@
       "num_chapters_read": 0,
       "score": 0,
       "updated_at": "2026-05-05T09:58:37+00:00"
+    }
+  },
+  {
+    "node": {
+      "id": 149013,
+      "title": "The Return of the Disaster-Class Hero",
+      "main_picture": {
+        "medium": "https://cdn.myanimelist.net/images/manga/1/265183.jpg",
+        "large": "https://cdn.myanimelist.net/images/manga/1/265183l.jpg"
+      },
+      "alternative_titles": {
+        "synonyms": [
+          "Resurrection of the Catastrophic Hero",
+          "Jaeang-geup Yeongung-nim-i Gwihwan Hasyeotda"
+        ],
+        "en": "The Return of the Disaster-Class Hero",
+        "ja": "재앙급 영웅님이 귀환하셨다"
+      },
+      "genres": [
+        {
+          "id": 1,
+          "name": "Action"
+        },
+        {
+          "id": 10,
+          "name": "Fantasy"
+        }
+      ],
+      "synopsis": "Humans call them \"calamities\"—the unknown, destructive creatures that suddenly appeared on earth. To challenge these calamities, the zodiac gods awakened 12 humans known as saints. But there was one more that awoke—unchosen but the greatest hero of all: Geon Lee. His allies betrayed him and left him for dead, but now, 20 years later, he's more powerful than ever and ready to teach his fellow \"saints\" a lesson they'll never forget.\n\n(Source: Tapas Media)",
+      "num_chapters": 0,
+      "start_date": "2021-12-23",
+      "mean": 7.34,
+      "rank": 4880,
+      "popularity": 621,
+      "nsfw": "white",
+      "media_type": "manhwa",
+      "status": "currently_publishing"
+    },
+    "list_status": {
+      "status": "reading",
+      "is_rereading": false,
+      "num_volumes_read": 0,
+      "num_chapters_read": 127,
+      "score": 0,
+      "updated_at": "2026-12-12T19:30:18+00:00",
+      "start_date": "2026-12-12"
     }
   },
   {
