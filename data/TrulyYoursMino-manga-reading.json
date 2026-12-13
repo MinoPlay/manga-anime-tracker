@@ -41,7 +41,7 @@
       "start_date": "2025-06-19",
       "mean": 8.08,
       "rank": 725,
-      "popularity": 4170,
+      "popularity": 4156,
       "nsfw": "white",
       "media_type": "manhwa",
       "status": "currently_publishing"
@@ -93,8 +93,8 @@
       "num_chapters": 0,
       "start_date": "2024-07-29",
       "mean": 8.2,
-      "rank": 518,
-      "popularity": 1331,
+      "rank": 519,
+      "popularity": 1326,
       "nsfw": "white",
       "media_type": "manhwa",
       "status": "currently_publishing"
@@ -152,8 +152,8 @@
       "num_chapters": 0,
       "start_date": "2024-06-08",
       "mean": 7.59,
-      "rank": 2632,
-      "popularity": 1127,
+      "rank": 2635,
+      "popularity": 1123,
       "nsfw": "white",
       "media_type": "manhwa",
       "status": "currently_publishing"
@@ -203,7 +203,7 @@
       "start_date": "2021-06-14",
       "mean": 7.69,
       "rank": 2010,
-      "popularity": 1247,
+      "popularity": 1244,
       "nsfw": "white",
       "media_type": "manhwa",
       "status": "currently_publishing"
@@ -306,7 +306,7 @@
       "num_chapters": 0,
       "start_date": "2020-08-31",
       "mean": 7.76,
-      "rank": 1691,
+      "rank": 1692,
       "popularity": 577,
       "nsfw": "white",
       "media_type": "manhwa",
@@ -351,8 +351,8 @@
       "num_chapters": 0,
       "start_date": "2023-11-29",
       "mean": 7.74,
-      "rank": 1785,
-      "popularity": 2248,
+      "rank": 1784,
+      "popularity": 2247,
       "nsfw": "white",
       "media_type": "manhwa",
       "status": "currently_publishing"
@@ -400,7 +400,7 @@
       "start_date": "2023-10-07",
       "mean": 7.09,
       "rank": 8310,
-      "popularity": 3262,
+      "popularity": 3258,
       "nsfw": "white",
       "media_type": "manhwa",
       "status": "currently_publishing"
@@ -419,8 +419,8 @@
       "id": 152612,
       "title": "Returning With Absolutely Nothing",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/manga/2/270200.webp",
-        "large": "https://cdn.myanimelist.net/images/manga/2/270200l.webp"
+        "medium": "https://cdn.myanimelist.net/images/manga/2/270200.jpg",
+        "large": "https://cdn.myanimelist.net/images/manga/2/270200l.jpg"
       },
       "alternative_titles": {
         "synonyms": [
@@ -454,8 +454,8 @@
       "start_date": "2022-03-27",
       "end_date": "2025-12-04",
       "mean": 7.43,
-      "rank": 3874,
-      "popularity": 2113,
+      "rank": 3873,
+      "popularity": 2112,
       "nsfw": "white",
       "media_type": "manhwa",
       "status": "discontinued"
@@ -511,8 +511,8 @@
       "num_chapters": 0,
       "start_date": "2023-08-29",
       "mean": 6.56,
-      "rank": 17618,
-      "popularity": 4607,
+      "rank": 17617,
+      "popularity": 4604,
       "nsfw": "white",
       "media_type": "manhwa",
       "status": "currently_publishing"
@@ -553,7 +553,7 @@
       "num_chapters": 0,
       "start_date": "2013-08-22",
       "mean": 7.91,
-      "rank": 1131,
+      "rank": 1132,
       "popularity": 415,
       "nsfw": "white",
       "media_type": "light_novel",
@@ -605,8 +605,8 @@
       "num_chapters": 0,
       "start_date": "2023-12-28",
       "mean": 8.26,
-      "rank": 424,
-      "popularity": 629,
+      "rank": 414,
+      "popularity": 628,
       "nsfw": "white",
       "media_type": "manhwa",
       "status": "currently_publishing"
@@ -654,8 +654,8 @@
       "num_chapters": 0,
       "start_date": "2021-03-05",
       "mean": 7.19,
-      "rank": 6764,
-      "popularity": 1087,
+      "rank": 6765,
+      "popularity": 1084,
       "nsfw": "white",
       "media_type": "manhwa",
       "status": "currently_publishing"
@@ -704,7 +704,7 @@
       "num_chapters": 0,
       "start_date": "2022-12-30",
       "mean": 7.83,
-      "rank": 1393,
+      "rank": 1392,
       "popularity": 486,
       "nsfw": "white",
       "media_type": "manhwa",
@@ -714,9 +714,9 @@
       "status": "reading",
       "is_rereading": false,
       "num_volumes_read": 0,
-      "num_chapters_read": 192,
+      "num_chapters_read": 196,
       "score": 0,
-      "updated_at": "2026-12-12T19:22:42+00:00"
+      "updated_at": "2026-12-13T07:21:56+00:00"
     }
   },
   {
@@ -807,8 +807,8 @@
       "num_chapters": 0,
       "start_date": "2024-12-28",
       "mean": 7.19,
-      "rank": 6785,
-      "popularity": 2598,
+      "rank": 6787,
+      "popularity": 2591,
       "nsfw": "white",
       "media_type": "manhwa",
       "status": "currently_publishing"
@@ -861,7 +861,7 @@
       "start_date": "2015-02-16",
       "end_date": "2020-11-30",
       "mean": 7.48,
-      "rank": 3483,
+      "rank": 3485,
       "popularity": 2291,
       "nsfw": "white",
       "media_type": "manhwa",
@@ -906,8 +906,8 @@
       "num_chapters": 0,
       "start_date": "2021-12-23",
       "mean": 7.34,
-      "rank": 4880,
-      "popularity": 621,
+      "rank": 4881,
+      "popularity": 620,
       "nsfw": "white",
       "media_type": "manhwa",
       "status": "currently_publishing"
@@ -963,7 +963,7 @@
       "num_chapters": 0,
       "start_date": "2010-07-05",
       "mean": 8.33,
-      "rank": 325,
+      "rank": 334,
       "popularity": 43,
       "nsfw": "white",
       "media_type": "manhwa",

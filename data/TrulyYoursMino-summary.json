@@ -1,7 +1,7 @@
 [
   {
     "username": "TrulyYoursMino",
-    "fetchedAt": "2026-12-12T20:28:08.493Z",
+    "fetchedAt": "2026-12-13T19:45:28.373Z",
     "statistics": {
       "totalAnime": 366,
       "totalManga": 21,
@@ -37,11 +37,11 @@
         }
       },
       "mangaProgress": {
-        "totalChaptersRead": 1755,
+        "totalChaptersRead": 1759,
         "byStatus": {
           "reading": {
             "count": 19,
-            "chaptersRead": 1433,
+            "chaptersRead": 1437,
             "averageScore": 0
           },
           "completed": {
