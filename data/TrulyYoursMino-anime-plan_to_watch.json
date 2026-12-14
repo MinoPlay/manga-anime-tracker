@@ -38,7 +38,7 @@
       "end_date": "2026-03-25",
       "mean": 8.66,
       "rank": 86,
-      "popularity": 927,
+      "popularity": 926,
       "nsfw": "white",
       "media_type": "tv",
       "status": "finished_airing",
@@ -272,7 +272,7 @@
       "start_date": "2012-02-04",
       "end_date": "2012-02-04",
       "mean": 7.71,
-      "rank": 1449,
+      "rank": 1448,
       "popularity": 1163,
       "nsfw": "white",
       "media_type": "movie",
@@ -292,8 +292,8 @@
       "id": 12113,
       "title": "Berserk: Ougon Jidai-hen II - Doldrey Kouryaku",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/12/37193.webp",
-        "large": "https://cdn.myanimelist.net/images/anime/12/37193l.webp"
+        "medium": "https://cdn.myanimelist.net/images/anime/12/37193.jpg",
+        "large": "https://cdn.myanimelist.net/images/anime/12/37193l.jpg"
       },
       "alternative_titles": {
         "synonyms": [
@@ -441,8 +441,8 @@
       "id": 57555,
       "title": "Chainsaw Man Movie: Reze-hen",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1763/150638.webp",
-        "large": "https://cdn.myanimelist.net/images/anime/1763/150638l.webp"
+        "medium": "https://cdn.myanimelist.net/images/anime/1763/150638.jpg",
+        "large": "https://cdn.myanimelist.net/images/anime/1763/150638l.jpg"
       },
       "alternative_titles": {
         "synonyms": [
@@ -543,8 +543,8 @@
       "start_date": "2026-01-09",
       "end_date": "2026-12-18",
       "mean": 7.14,
-      "rank": 4175,
-      "popularity": 13786,
+      "rank": 4177,
+      "popularity": 13787,
       "nsfw": "white",
       "media_type": "ona",
       "status": "currently_airing",
@@ -563,8 +563,8 @@
       "id": 48549,
       "title": "Dr. Stone: New World",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1316/136268.webp",
-        "large": "https://cdn.myanimelist.net/images/anime/1316/136268l.webp"
+        "medium": "https://cdn.myanimelist.net/images/anime/1316/136268.jpg",
+        "large": "https://cdn.myanimelist.net/images/anime/1316/136268l.jpg"
       },
       "alternative_titles": {
         "synonyms": [
@@ -638,7 +638,7 @@
       "end_date": "2026-04-20",
       "mean": 8.18,
       "rank": 485,
-      "popularity": 4200,
+      "popularity": 4198,
       "nsfw": "white",
       "media_type": "ona",
       "status": "finished_airing",
@@ -698,7 +698,7 @@
       "end_date": "2026-01-03",
       "mean": 8.51,
       "rank": 159,
-      "popularity": 10786,
+      "popularity": 10787,
       "nsfw": "white",
       "media_type": "ona",
       "status": "finished_airing",
@@ -760,7 +760,7 @@
       "synopsis": "After his resurrection, Klein, now known as Sherlock, becomes a private detective. While taking on cases, he inadvertently provokes a spy organization. With the help of his bodyguard Sharron, as well as the assistance of Audrey and others, he faces many enemies, including the powerful Ambassador of Intis. In a later case, Klein unexpectedly discovers ruins from the Tudor dynasty. While continuing his detective work, Klein searches for clues to his advancement while also pursuing his enemies, Lanevus and Ince…\n\n(Source: Tencent, translated & edited)",
       "num_episodes": 0,
       "start_date": "2027-01",
-      "popularity": 5554,
+      "popularity": 5539,
       "nsfw": "white",
       "media_type": "ona",
       "status": "not_yet_aired",
@@ -864,7 +864,7 @@
       ],
       "synopsis": "Second anime movie of the trilogy adaptation of the Infinity Castle Arc.",
       "num_episodes": 1,
-      "popularity": 2221,
+      "popularity": 2219,
       "nsfw": "white",
       "media_type": "movie",
       "status": "not_yet_aired",
@@ -922,7 +922,7 @@
       "end_date": "2019-09-21",
       "mean": 7.59,
       "rank": 1854,
-      "popularity": 7705,
+      "popularity": 7707,
       "nsfw": "white",
       "media_type": "ona",
       "status": "finished_airing",
@@ -941,8 +941,8 @@
       "id": 37576,
       "title": "Majutsushi Orphen Hagure Tabi",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1093/113944.jpg",
-        "large": "https://cdn.myanimelist.net/images/anime/1093/113944l.jpg"
+        "medium": "https://cdn.myanimelist.net/images/anime/1093/113944.webp",
+        "large": "https://cdn.myanimelist.net/images/anime/1093/113944l.webp"
       },
       "alternative_titles": {
         "synonyms": [],
@@ -976,7 +976,7 @@
       "start_date": "2020-01-07",
       "end_date": "2020-03-31",
       "mean": 5.85,
-      "rank": 11963,
+      "rank": 11966,
       "popularity": 2876,
       "nsfw": "white",
       "media_type": "tv",
@@ -1034,7 +1034,7 @@
       "start_date": "2024-01-04",
       "end_date": "2024-03-21",
       "mean": 6.89,
-      "rank": 5569,
+      "rank": 5570,
       "popularity": 986,
       "nsfw": "white",
       "media_type": "tv",
@@ -1091,7 +1091,7 @@
       "num_episodes": 52,
       "start_date": "2026-04-16",
       "mean": 7.39,
-      "rank": 2752,
+      "rank": 2753,
       "popularity": 14727,
       "nsfw": "white",
       "media_type": "ona",
@@ -1145,7 +1145,7 @@
       "start_date": "2017-07-15",
       "end_date": "2017-07-15",
       "mean": 8.16,
-      "rank": 521,
+      "rank": 522,
       "popularity": 213,
       "nsfw": "white",
       "media_type": "movie",
@@ -1210,7 +1210,7 @@
       "start_date": "2026-07-08",
       "end_date": "2026-09-23",
       "mean": 6.91,
-      "rank": 5440,
+      "rank": 5442,
       "popularity": 2028,
       "nsfw": "white",
       "media_type": "tv",
@@ -1230,8 +1230,8 @@
       "id": 39587,
       "title": "Re:Zero kara Hajimeru Isekai Seikatsu 2nd Season",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1444/108005.jpg",
-        "large": "https://cdn.myanimelist.net/images/anime/1444/108005l.jpg"
+        "medium": "https://cdn.myanimelist.net/images/anime/1444/108005.webp",
+        "large": "https://cdn.myanimelist.net/images/anime/1444/108005l.webp"
       },
       "alternative_titles": {
         "synonyms": [
@@ -1273,7 +1273,7 @@
       "start_date": "2020-07-08",
       "end_date": "2020-09-30",
       "mean": 8.32,
-      "rank": 320,
+      "rank": 319,
       "popularity": 120,
       "nsfw": "white",
       "media_type": "tv",
@@ -1323,7 +1323,7 @@
       "end_date": "2024-03-24",
       "mean": 6.14,
       "rank": 10373,
-      "popularity": 2355,
+      "popularity": 2356,
       "nsfw": "white",
       "media_type": "tv",
       "status": "finished_airing",
@@ -1376,7 +1376,7 @@
       "end_date": "2026-03-27",
       "mean": 8.83,
       "rank": 35,
-      "popularity": 397,
+      "popularity": 396,
       "nsfw": "white",
       "media_type": "tv",
       "status": "finished_airing",
@@ -1431,8 +1431,8 @@
       "start_date": "2018-10-07",
       "end_date": "2019-03-31",
       "mean": 7.58,
-      "rank": 1907,
-      "popularity": 153,
+      "rank": 1908,
+      "popularity": 152,
       "nsfw": "white",
       "media_type": "tv",
       "status": "finished_airing",
@@ -1451,8 +1451,8 @@
       "id": 40540,
       "title": "Sword Art Online: Alicization - War of Underworld 2nd Season",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1438/105106.webp",
-        "large": "https://cdn.myanimelist.net/images/anime/1438/105106l.webp"
+        "medium": "https://cdn.myanimelist.net/images/anime/1438/105106.jpg",
+        "large": "https://cdn.myanimelist.net/images/anime/1438/105106l.jpg"
       },
       "alternative_titles": {
         "synonyms": [
@@ -1490,7 +1490,7 @@
       "start_date": "2020-07-12",
       "end_date": "2020-09-20",
       "mean": 7.52,
-      "rank": 2160,
+      "rank": 2159,
       "popularity": 352,
       "nsfw": "white",
       "media_type": "tv",
@@ -1548,7 +1548,7 @@
       "start_date": "2023-10-06",
       "end_date": "2023-12-22",
       "mean": 7.07,
-      "rank": 4615,
+      "rank": 4617,
       "popularity": 490,
       "nsfw": "white",
       "media_type": "tv",
@@ -1601,7 +1601,7 @@
       "start_date": "2024-07-07",
       "end_date": "2024-09-29",
       "mean": 7.85,
-      "rank": 1072,
+      "rank": 1073,
       "popularity": 635,
       "nsfw": "white",
       "media_type": "tv",
@@ -1660,8 +1660,8 @@
       "id": 60787,
       "title": "Xingchen Bian 6th Season",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1662/150035.jpg",
-        "large": "https://cdn.myanimelist.net/images/anime/1662/150035l.jpg"
+        "medium": "https://cdn.myanimelist.net/images/anime/1662/150035.webp",
+        "large": "https://cdn.myanimelist.net/images/anime/1662/150035l.webp"
       },
       "alternative_titles": {
         "synonyms": [
@@ -1705,7 +1705,7 @@
       "end_date": "2025-07-17",
       "mean": 7.89,
       "rank": 986,
-      "popularity": 13328,
+      "popularity": 13333,
       "nsfw": "white",
       "media_type": "ona",
       "status": "finished_airing",
@@ -1764,7 +1764,7 @@
       "end_date": "2024-07-19",
       "mean": 7.57,
       "rank": 1950,
-      "popularity": 12969,
+      "popularity": 12971,
       "nsfw": "white",
       "media_type": "ona",
       "status": "finished_airing",
@@ -1818,8 +1818,8 @@
       "start_date": "2022-08-02",
       "end_date": "2023-01-17",
       "mean": 7.54,
-      "rank": 2089,
-      "popularity": 9134,
+      "rank": 2090,
+      "popularity": 9135,
       "nsfw": "white",
       "media_type": "ona",
       "status": "finished_airing",
