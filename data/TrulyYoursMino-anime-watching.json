@@ -37,7 +37,7 @@
       "start_date": "2025-10-07",
       "end_date": "2025-12-23",
       "mean": 6.55,
-      "rank": 7794,
+      "rank": 7792,
       "popularity": 1473,
       "nsfw": "white",
       "media_type": "tv",
@@ -58,8 +58,8 @@
       "id": 61967,
       "title": "Black Clover 2nd Season",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1857/160133.jpg",
-        "large": "https://cdn.myanimelist.net/images/anime/1857/160133l.jpg"
+        "medium": "https://cdn.myanimelist.net/images/anime/1857/160133.webp",
+        "large": "https://cdn.myanimelist.net/images/anime/1857/160133l.webp"
       },
       "alternative_titles": {
         "synonyms": [],
@@ -85,7 +85,7 @@
       "start_date": "2026-10-03",
       "mean": 8.89,
       "rank": 26,
-      "popularity": 1475,
+      "popularity": 1472,
       "nsfw": "white",
       "media_type": "tv",
       "status": "currently_airing",
@@ -104,8 +104,8 @@
       "id": 60420,
       "title": "Cang Yuan Tu 2",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1403/155838.jpg",
-        "large": "https://cdn.myanimelist.net/images/anime/1403/155838l.jpg"
+        "medium": "https://cdn.myanimelist.net/images/anime/1403/155838.webp",
+        "large": "https://cdn.myanimelist.net/images/anime/1403/155838l.webp"
       },
       "alternative_titles": {
         "synonyms": [
@@ -145,7 +145,7 @@
       "end_date": "2025-08-01",
       "mean": 8.2,
       "rank": 450,
-      "popularity": 11807,
+      "popularity": 11808,
       "nsfw": "white",
       "media_type": "ona",
       "status": "finished_airing",
@@ -261,7 +261,7 @@
       "end_date": "2026-11-15",
       "mean": 8.52,
       "rank": 151,
-      "popularity": 6675,
+      "popularity": 6676,
       "nsfw": "white",
       "media_type": "ona",
       "status": "finished_airing",
@@ -361,7 +361,7 @@
       "start_date": "2023-10-06",
       "end_date": "2023-12-22",
       "mean": 7.21,
-      "rank": 3767,
+      "rank": 3768,
       "popularity": 650,
       "nsfw": "white",
       "media_type": "tv",
@@ -420,7 +420,7 @@
       "start_date": "2023-10-07",
       "end_date": "2023-12-23",
       "mean": 6.22,
-      "rank": 9890,
+      "rank": 9894,
       "popularity": 1230,
       "nsfw": "white",
       "media_type": "tv",
@@ -479,7 +479,7 @@
       "start_date": "2020-10-04",
       "end_date": "2020-12-20",
       "mean": 6.95,
-      "rank": 5208,
+      "rank": 5210,
       "popularity": 1112,
       "nsfw": "white",
       "media_type": "tv",
@@ -585,7 +585,7 @@
       "start_date": "2024-07-13",
       "end_date": "2024-09-28",
       "mean": 6.22,
-      "rank": 9909,
+      "rank": 9913,
       "popularity": 1840,
       "nsfw": "white",
       "media_type": "tv",
@@ -633,8 +633,8 @@
       "num_episodes": 580,
       "start_date": "2021-07-16",
       "mean": 7.25,
-      "rank": 3524,
-      "popularity": 10398,
+      "rank": 3525,
+      "popularity": 10402,
       "nsfw": "white",
       "media_type": "ona",
       "status": "currently_airing",
@@ -653,8 +653,8 @@
       "id": 61549,
       "title": "Okiraku Ryoushu no Tanoshii Ryouchi Bouei: Seisankei Majutsu de Na mo Naki Mura wo Saikyou no Jousai Toshi ni",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1264/153908.jpg",
-        "large": "https://cdn.myanimelist.net/images/anime/1264/153908l.jpg"
+        "medium": "https://cdn.myanimelist.net/images/anime/1264/153908.webp",
+        "large": "https://cdn.myanimelist.net/images/anime/1264/153908l.webp"
       },
       "alternative_titles": {
         "synonyms": [
@@ -684,7 +684,7 @@
       "end_date": "2026-03-28",
       "mean": 6.78,
       "rank": 6283,
-      "popularity": 2540,
+      "popularity": 2539,
       "nsfw": "white",
       "media_type": "tv",
       "status": "finished_airing",
@@ -756,8 +756,8 @@
       "id": 50380,
       "title": "Paripi Koumei",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1970/122297.jpg",
-        "large": "https://cdn.myanimelist.net/images/anime/1970/122297l.jpg"
+        "medium": "https://cdn.myanimelist.net/images/anime/1970/122297.webp",
+        "large": "https://cdn.myanimelist.net/images/anime/1970/122297l.webp"
       },
       "alternative_titles": {
         "synonyms": [
@@ -843,7 +843,7 @@
       "end_date": "2026-04-23",
       "mean": 8.26,
       "rank": 383,
-      "popularity": 8049,
+      "popularity": 8053,
       "nsfw": "white",
       "media_type": "ona",
       "status": "finished_airing",
@@ -899,8 +899,8 @@
       "start_date": "2023-12-14",
       "end_date": "2024-05-30",
       "mean": 7.62,
-      "rank": 1750,
-      "popularity": 12347,
+      "rank": 1749,
+      "popularity": 12344,
       "nsfw": "white",
       "media_type": "ona",
       "status": "finished_airing",
@@ -919,8 +919,8 @@
       "id": 48736,
       "title": "Sono Bisque Doll wa Koi wo Suru",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1179/119897.webp",
-        "large": "https://cdn.myanimelist.net/images/anime/1179/119897l.webp"
+        "medium": "https://cdn.myanimelist.net/images/anime/1179/119897.jpg",
+        "large": "https://cdn.myanimelist.net/images/anime/1179/119897l.jpg"
       },
       "alternative_titles": {
         "synonyms": [
@@ -953,7 +953,7 @@
       "start_date": "2022-01-09",
       "end_date": "2022-03-27",
       "mean": 8.11,
-      "rank": 601,
+      "rank": 600,
       "popularity": 112,
       "nsfw": "white",
       "media_type": "tv",
@@ -974,8 +974,8 @@
       "id": 50602,
       "title": "Spy x Family Part 2",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1111/127508.webp",
-        "large": "https://cdn.myanimelist.net/images/anime/1111/127508l.webp"
+        "medium": "https://cdn.myanimelist.net/images/anime/1111/127508.jpg",
+        "large": "https://cdn.myanimelist.net/images/anime/1111/127508l.jpg"
       },
       "alternative_titles": {
         "synonyms": [],
@@ -1064,8 +1064,8 @@
       "start_date": "2026-01-10",
       "end_date": "2026-03-28",
       "mean": 6.42,
-      "rank": 8703,
-      "popularity": 3547,
+      "rank": 8704,
+      "popularity": 3546,
       "nsfw": "white",
       "media_type": "tv",
       "status": "finished_airing",
@@ -1110,7 +1110,7 @@
       "start_date": "2026-04-06",
       "end_date": "2026-06-29",
       "mean": 8.46,
-      "rank": 191,
+      "rank": 192,
       "popularity": 561,
       "nsfw": "white",
       "media_type": "tv",
@@ -1167,7 +1167,7 @@
       "start_date": "2026-07-03",
       "end_date": "2026-12-25",
       "mean": 6.8,
-      "rank": 6171,
+      "rank": 6173,
       "popularity": 2222,
       "nsfw": "white",
       "media_type": "tv",
@@ -1282,8 +1282,8 @@
       "start_date": "2022-08-16",
       "end_date": "2024-10-01",
       "mean": 7.29,
-      "rank": 3302,
-      "popularity": 11748,
+      "rank": 3303,
+      "popularity": 11752,
       "nsfw": "white",
       "media_type": "ona",
       "status": "finished_airing",
@@ -1339,8 +1339,8 @@
       "num_episodes": 338,
       "start_date": "2021-04-23",
       "mean": 7.85,
-      "rank": 1073,
-      "popularity": 6345,
+      "rank": 1074,
+      "popularity": 6347,
       "nsfw": "white",
       "media_type": "ona",
       "status": "currently_airing",
@@ -1398,7 +1398,7 @@
       "start_date": "2020-03-08",
       "mean": 7.59,
       "rank": 1873,
-      "popularity": 8580,
+      "popularity": 8581,
       "nsfw": "white",
       "media_type": "ona",
       "status": "currently_airing",
@@ -1454,7 +1454,7 @@
       "start_date": "2023-09-25",
       "mean": 8.47,
       "rank": 183,
-      "popularity": 6582,
+      "popularity": 6581,
       "nsfw": "white",
       "media_type": "ona",
       "status": "currently_airing",
@@ -1510,8 +1510,8 @@
       "start_date": "2023-09-24",
       "end_date": "2026-05-24",
       "mean": 7.3,
-      "rank": 3242,
-      "popularity": 12221,
+      "rank": 3243,
+      "popularity": 12223,
       "nsfw": "white",
       "media_type": "ona",
       "status": "finished_airing",
@@ -1574,7 +1574,7 @@
       "end_date": "2025-07-22",
       "mean": 8.28,
       "rank": 366,
-      "popularity": 9809,
+      "popularity": 9804,
       "nsfw": "white",
       "media_type": "ona",
       "status": "finished_airing",
@@ -1622,7 +1622,7 @@
       "start_date": "2026-01-04",
       "end_date": "2026-03-22",
       "mean": 6.66,
-      "rank": 7116,
+      "rank": 7115,
       "popularity": 1724,
       "nsfw": "white",
       "media_type": "tv",
