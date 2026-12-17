@@ -1,60 +1,6 @@
 [
   {
     "node": {
-      "id": 61026,
-      "title": "Ansatsusha de Aru Ore no Status ga Yuusha yori mo Akiraka ni Tsuyoi no da ga",
-      "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1276/151118.jpg",
-        "large": "https://cdn.myanimelist.net/images/anime/1276/151118l.jpg"
-      },
-      "alternative_titles": {
-        "synonyms": [
-          "Sutetsuyo"
-        ],
-        "en": "My Status as an Assassin Obviously Exceeds the Hero's",
-        "ja": "暗殺者である俺のステータスが勇者よりも明らかに強いのだが"
-      },
-      "genres": [
-        {
-          "id": 1,
-          "name": "Action"
-        },
-        {
-          "id": 2,
-          "name": "Adventure"
-        },
-        {
-          "id": 10,
-          "name": "Fantasy"
-        },
-        {
-          "id": 62,
-          "name": "Isekai"
-        }
-      ],
-      "synopsis": "After being transported with his classmates to another world, composed and hard-working Akira Oda quickly makes a series of unsettling discoveries. When the Japanese students are blessed with magical powers, Akira notices that although he has received the assassin class, Tsukasa Satou—who was given the strongest hero class—is no match for him.\n\nDoubting the words of King Edmond Rose Retice, who urges the new heroes to slay the demon king, Akira decides to conceal his powers and discover the truth of this world. While his classmates fall one after another under the hypnosis of Queen Maria Rose Retice, Akira allies with the Retice Knight Commander Saran Mithray to hone his skills.\n\nAlas, in a shocking turn of events, Akira is framed for the murder of a high-profile individual of the castle and forced into exile. After hiding in a dungeon where he can level up unnoticed, Akira sets out on a journey to become strong enough to thwart the evil plans of King Retice and ultimately return to his world—where the survival of his loving family rests upon his shoulders.\n\n[Written by MAL Rewrite]",
-      "num_episodes": 12,
-      "start_date": "2025-10-07",
-      "end_date": "2025-12-23",
-      "mean": 6.55,
-      "rank": 7793,
-      "popularity": 1473,
-      "nsfw": "white",
-      "media_type": "tv",
-      "status": "finished_airing",
-      "average_episode_duration": 1430
-    },
-    "list_status": {
-      "status": "watching",
-      "score": 0,
-      "num_episodes_watched": 8,
-      "is_rewatching": false,
-      "updated_at": "2026-12-16T12:00:40+00:00",
-      "start_date": "2025-11-10"
-    }
-  },
-  {
-    "node": {
       "id": 61967,
       "title": "Black Clover 2nd Season",
       "main_picture": {
@@ -85,7 +31,7 @@
       "start_date": "2026-10-03",
       "mean": 8.89,
       "rank": 26,
-      "popularity": 1470,
+      "popularity": 1465,
       "nsfw": "white",
       "media_type": "tv",
       "status": "currently_airing",
@@ -145,7 +91,7 @@
       "end_date": "2025-08-01",
       "mean": 8.2,
       "rank": 450,
-      "popularity": 11807,
+      "popularity": 11810,
       "nsfw": "white",
       "media_type": "ona",
       "status": "finished_airing",
@@ -200,7 +146,7 @@
       "start_date": "2023-06-24",
       "mean": 8.02,
       "rank": 741,
-      "popularity": 8259,
+      "popularity": 8261,
       "nsfw": "white",
       "media_type": "ona",
       "status": "currently_airing",
@@ -361,7 +307,7 @@
       "start_date": "2023-10-06",
       "end_date": "2023-12-22",
       "mean": 7.21,
-      "rank": 3767,
+      "rank": 3765,
       "popularity": 650,
       "nsfw": "white",
       "media_type": "tv",
@@ -420,7 +366,7 @@
       "start_date": "2023-10-07",
       "end_date": "2023-12-23",
       "mean": 6.22,
-      "rank": 9896,
+      "rank": 9895,
       "popularity": 1230,
       "nsfw": "white",
       "media_type": "tv",
@@ -479,7 +425,7 @@
       "start_date": "2020-10-04",
       "end_date": "2020-12-20",
       "mean": 6.95,
-      "rank": 5210,
+      "rank": 5211,
       "popularity": 1112,
       "nsfw": "white",
       "media_type": "tv",
@@ -555,8 +501,8 @@
       "id": 56062,
       "title": "Naze Boku no Sekai wo Daremo Oboeteinai no ka?",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1664/144272.webp",
-        "large": "https://cdn.myanimelist.net/images/anime/1664/144272l.webp"
+        "medium": "https://cdn.myanimelist.net/images/anime/1664/144272.jpg",
+        "large": "https://cdn.myanimelist.net/images/anime/1664/144272l.jpg"
       },
       "alternative_titles": {
         "synonyms": [
@@ -585,7 +531,7 @@
       "start_date": "2024-07-13",
       "end_date": "2024-09-28",
       "mean": 6.22,
-      "rank": 9915,
+      "rank": 9914,
       "popularity": 1841,
       "nsfw": "white",
       "media_type": "tv",
@@ -633,8 +579,8 @@
       "num_episodes": 580,
       "start_date": "2021-07-16",
       "mean": 7.25,
-      "rank": 3525,
-      "popularity": 10404,
+      "rank": 3524,
+      "popularity": 10403,
       "nsfw": "white",
       "media_type": "ona",
       "status": "currently_airing",
@@ -683,8 +629,8 @@
       "start_date": "2026-01-10",
       "end_date": "2026-03-28",
       "mean": 6.78,
-      "rank": 6281,
-      "popularity": 2541,
+      "rank": 6280,
+      "popularity": 2540,
       "nsfw": "white",
       "media_type": "tv",
       "status": "finished_airing",
@@ -704,8 +650,8 @@
       "id": 48895,
       "title": "Overlord IV",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1530/120110.jpg",
-        "large": "https://cdn.myanimelist.net/images/anime/1530/120110l.jpg"
+        "medium": "https://cdn.myanimelist.net/images/anime/1530/120110.webp",
+        "large": "https://cdn.myanimelist.net/images/anime/1530/120110l.webp"
       },
       "alternative_titles": {
         "synonyms": [],
@@ -843,7 +789,7 @@
       "end_date": "2026-04-23",
       "mean": 8.26,
       "rank": 383,
-      "popularity": 8053,
+      "popularity": 8055,
       "nsfw": "white",
       "media_type": "ona",
       "status": "finished_airing",
@@ -900,7 +846,7 @@
       "end_date": "2024-05-30",
       "mean": 7.62,
       "rank": 1750,
-      "popularity": 12346,
+      "popularity": 12347,
       "nsfw": "white",
       "media_type": "ona",
       "status": "finished_airing",
@@ -1064,8 +1010,8 @@
       "start_date": "2026-01-10",
       "end_date": "2026-03-28",
       "mean": 6.43,
-      "rank": 8631,
-      "popularity": 3546,
+      "rank": 8630,
+      "popularity": 3545,
       "nsfw": "white",
       "media_type": "tv",
       "status": "finished_airing",
@@ -1111,7 +1057,7 @@
       "end_date": "2026-06-29",
       "mean": 8.46,
       "rank": 191,
-      "popularity": 559,
+      "popularity": 558,
       "nsfw": "white",
       "media_type": "tv",
       "status": "finished_airing",
@@ -1167,8 +1113,8 @@
       "start_date": "2026-07-03",
       "end_date": "2026-12-25",
       "mean": 6.8,
-      "rank": 6172,
-      "popularity": 2217,
+      "rank": 6171,
+      "popularity": 2216,
       "nsfw": "white",
       "media_type": "tv",
       "status": "currently_airing",
@@ -1227,7 +1173,7 @@
       "start_date": "2023-10-03",
       "mean": 8.32,
       "rank": 320,
-      "popularity": 8710,
+      "popularity": 8709,
       "nsfw": "white",
       "media_type": "ona",
       "status": "currently_airing",
@@ -1282,8 +1228,8 @@
       "start_date": "2022-08-16",
       "end_date": "2024-10-01",
       "mean": 7.29,
-      "rank": 3302,
-      "popularity": 11754,
+      "rank": 3303,
+      "popularity": 11755,
       "nsfw": "white",
       "media_type": "ona",
       "status": "finished_airing",
@@ -1340,7 +1286,7 @@
       "start_date": "2021-04-23",
       "mean": 7.85,
       "rank": 1073,
-      "popularity": 6347,
+      "popularity": 6348,
       "nsfw": "white",
       "media_type": "ona",
       "status": "currently_airing",
@@ -1454,7 +1400,7 @@
       "start_date": "2023-09-25",
       "mean": 8.48,
       "rank": 181,
-      "popularity": 6576,
+      "popularity": 6577,
       "nsfw": "white",
       "media_type": "ona",
       "status": "currently_airing",
@@ -1473,8 +1419,8 @@
       "id": 56717,
       "title": "Xianwu Zhuan 2nd Season",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1878/157623.jpg",
-        "large": "https://cdn.myanimelist.net/images/anime/1878/157623l.jpg"
+        "medium": "https://cdn.myanimelist.net/images/anime/1878/157623.webp",
+        "large": "https://cdn.myanimelist.net/images/anime/1878/157623l.webp"
       },
       "alternative_titles": {
         "synonyms": [
@@ -1510,8 +1456,8 @@
       "start_date": "2023-09-24",
       "end_date": "2026-05-24",
       "mean": 7.29,
-      "rank": 3303,
-      "popularity": 12221,
+      "rank": 3304,
+      "popularity": 12222,
       "nsfw": "white",
       "media_type": "ona",
       "status": "finished_airing",
@@ -1574,7 +1520,7 @@
       "end_date": "2025-07-22",
       "mean": 8.28,
       "rank": 366,
-      "popularity": 9800,
+      "popularity": 9801,
       "nsfw": "white",
       "media_type": "ona",
       "status": "finished_airing",
@@ -1622,7 +1568,7 @@
       "start_date": "2026-01-04",
       "end_date": "2026-03-22",
       "mean": 6.66,
-      "rank": 7115,
+      "rank": 7113,
       "popularity": 1724,
       "nsfw": "white",
       "media_type": "tv",
