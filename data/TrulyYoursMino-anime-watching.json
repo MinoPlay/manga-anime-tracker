@@ -31,7 +31,7 @@
       "start_date": "2026-10-03",
       "mean": 8.89,
       "rank": 26,
-      "popularity": 1465,
+      "popularity": 1461,
       "nsfw": "white",
       "media_type": "tv",
       "status": "currently_airing",
@@ -146,7 +146,7 @@
       "start_date": "2023-06-24",
       "mean": 8.02,
       "rank": 741,
-      "popularity": 8261,
+      "popularity": 8260,
       "nsfw": "white",
       "media_type": "ona",
       "status": "currently_airing",
@@ -207,7 +207,7 @@
       "end_date": "2026-11-15",
       "mean": 8.52,
       "rank": 150,
-      "popularity": 6676,
+      "popularity": 6679,
       "nsfw": "white",
       "media_type": "ona",
       "status": "finished_airing",
@@ -307,7 +307,7 @@
       "start_date": "2023-10-06",
       "end_date": "2023-12-22",
       "mean": 7.21,
-      "rank": 3765,
+      "rank": 3766,
       "popularity": 650,
       "nsfw": "white",
       "media_type": "tv",
@@ -327,8 +327,8 @@
       "id": 54362,
       "title": "Hametsu no Oukoku",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1610/138189.jpg",
-        "large": "https://cdn.myanimelist.net/images/anime/1610/138189l.jpg"
+        "medium": "https://cdn.myanimelist.net/images/anime/1610/138189.webp",
+        "large": "https://cdn.myanimelist.net/images/anime/1610/138189l.webp"
       },
       "alternative_titles": {
         "synonyms": [],
@@ -366,7 +366,7 @@
       "start_date": "2023-10-07",
       "end_date": "2023-12-23",
       "mean": 6.22,
-      "rank": 9895,
+      "rank": 9894,
       "popularity": 1230,
       "nsfw": "white",
       "media_type": "tv",
@@ -386,8 +386,8 @@
       "id": 41312,
       "title": "Kami-tachi ni Hirowareta Otoko",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1654/108801.jpg",
-        "large": "https://cdn.myanimelist.net/images/anime/1654/108801l.jpg"
+        "medium": "https://cdn.myanimelist.net/images/anime/1654/108801.webp",
+        "large": "https://cdn.myanimelist.net/images/anime/1654/108801l.webp"
       },
       "alternative_titles": {
         "synonyms": [
@@ -425,7 +425,7 @@
       "start_date": "2020-10-04",
       "end_date": "2020-12-20",
       "mean": 6.95,
-      "rank": 5211,
+      "rank": 5210,
       "popularity": 1112,
       "nsfw": "white",
       "media_type": "tv",
@@ -501,8 +501,8 @@
       "id": 56062,
       "title": "Naze Boku no Sekai wo Daremo Oboeteinai no ka?",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1664/144272.jpg",
-        "large": "https://cdn.myanimelist.net/images/anime/1664/144272l.jpg"
+        "medium": "https://cdn.myanimelist.net/images/anime/1664/144272.webp",
+        "large": "https://cdn.myanimelist.net/images/anime/1664/144272l.webp"
       },
       "alternative_titles": {
         "synonyms": [
@@ -531,8 +531,8 @@
       "start_date": "2024-07-13",
       "end_date": "2024-09-28",
       "mean": 6.22,
-      "rank": 9914,
-      "popularity": 1841,
+      "rank": 9915,
+      "popularity": 1839,
       "nsfw": "white",
       "media_type": "tv",
       "status": "finished_airing",
@@ -551,8 +551,8 @@
       "id": 49448,
       "title": "Ni Tian Zhizun",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1114/150027.jpg",
-        "large": "https://cdn.myanimelist.net/images/anime/1114/150027l.jpg"
+        "medium": "https://cdn.myanimelist.net/images/anime/1114/150027.webp",
+        "large": "https://cdn.myanimelist.net/images/anime/1114/150027l.webp"
       },
       "alternative_titles": {
         "synonyms": [
@@ -579,7 +579,7 @@
       "num_episodes": 580,
       "start_date": "2021-07-16",
       "mean": 7.25,
-      "rank": 3524,
+      "rank": 3523,
       "popularity": 10403,
       "nsfw": "white",
       "media_type": "ona",
@@ -599,8 +599,8 @@
       "id": 61549,
       "title": "Okiraku Ryoushu no Tanoshii Ryouchi Bouei: Seisankei Majutsu de Na mo Naki Mura wo Saikyou no Jousai Toshi ni",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1264/153908.jpg",
-        "large": "https://cdn.myanimelist.net/images/anime/1264/153908l.jpg"
+        "medium": "https://cdn.myanimelist.net/images/anime/1264/153908.webp",
+        "large": "https://cdn.myanimelist.net/images/anime/1264/153908l.webp"
       },
       "alternative_titles": {
         "synonyms": [
@@ -629,7 +629,7 @@
       "start_date": "2026-01-10",
       "end_date": "2026-03-28",
       "mean": 6.78,
-      "rank": 6280,
+      "rank": 6281,
       "popularity": 2540,
       "nsfw": "white",
       "media_type": "tv",
@@ -650,8 +650,8 @@
       "id": 48895,
       "title": "Overlord IV",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1530/120110.webp",
-        "large": "https://cdn.myanimelist.net/images/anime/1530/120110l.webp"
+        "medium": "https://cdn.myanimelist.net/images/anime/1530/120110.jpg",
+        "large": "https://cdn.myanimelist.net/images/anime/1530/120110l.jpg"
       },
       "alternative_titles": {
         "synonyms": [],
@@ -702,8 +702,8 @@
       "id": 50380,
       "title": "Paripi Koumei",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1970/122297.jpg",
-        "large": "https://cdn.myanimelist.net/images/anime/1970/122297l.jpg"
+        "medium": "https://cdn.myanimelist.net/images/anime/1970/122297.webp",
+        "large": "https://cdn.myanimelist.net/images/anime/1970/122297l.webp"
       },
       "alternative_titles": {
         "synonyms": [
@@ -789,7 +789,7 @@
       "end_date": "2026-04-23",
       "mean": 8.26,
       "rank": 383,
-      "popularity": 8055,
+      "popularity": 8056,
       "nsfw": "white",
       "media_type": "ona",
       "status": "finished_airing",
@@ -846,7 +846,7 @@
       "end_date": "2024-05-30",
       "mean": 7.62,
       "rank": 1750,
-      "popularity": 12347,
+      "popularity": 12348,
       "nsfw": "white",
       "media_type": "ona",
       "status": "finished_airing",
@@ -865,8 +865,8 @@
       "id": 48736,
       "title": "Sono Bisque Doll wa Koi wo Suru",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1179/119897.jpg",
-        "large": "https://cdn.myanimelist.net/images/anime/1179/119897l.jpg"
+        "medium": "https://cdn.myanimelist.net/images/anime/1179/119897.webp",
+        "large": "https://cdn.myanimelist.net/images/anime/1179/119897l.webp"
       },
       "alternative_titles": {
         "synonyms": [
@@ -955,7 +955,7 @@
       "start_date": "2022-10-01",
       "end_date": "2022-12-24",
       "mean": 8.19,
-      "rank": 474,
+      "rank": 475,
       "popularity": 150,
       "nsfw": "white",
       "media_type": "tv",
@@ -1011,7 +1011,7 @@
       "end_date": "2026-03-28",
       "mean": 6.43,
       "rank": 8630,
-      "popularity": 3545,
+      "popularity": 3544,
       "nsfw": "white",
       "media_type": "tv",
       "status": "finished_airing",
@@ -1113,8 +1113,8 @@
       "start_date": "2026-07-03",
       "end_date": "2026-12-25",
       "mean": 6.8,
-      "rank": 6171,
-      "popularity": 2216,
+      "rank": 6172,
+      "popularity": 2210,
       "nsfw": "white",
       "media_type": "tv",
       "status": "currently_airing",
@@ -1173,7 +1173,7 @@
       "start_date": "2023-10-03",
       "mean": 8.32,
       "rank": 320,
-      "popularity": 8709,
+      "popularity": 8710,
       "nsfw": "white",
       "media_type": "ona",
       "status": "currently_airing",
@@ -1228,8 +1228,8 @@
       "start_date": "2022-08-16",
       "end_date": "2024-10-01",
       "mean": 7.29,
-      "rank": 3303,
-      "popularity": 11755,
+      "rank": 3302,
+      "popularity": 11756,
       "nsfw": "white",
       "media_type": "ona",
       "status": "finished_airing",
@@ -1285,7 +1285,7 @@
       "num_episodes": 338,
       "start_date": "2021-04-23",
       "mean": 7.85,
-      "rank": 1073,
+      "rank": 1074,
       "popularity": 6348,
       "nsfw": "white",
       "media_type": "ona",
@@ -1343,7 +1343,7 @@
       "num_episodes": 776,
       "start_date": "2020-03-08",
       "mean": 7.59,
-      "rank": 1873,
+      "rank": 1875,
       "popularity": 8581,
       "nsfw": "white",
       "media_type": "ona",
@@ -1399,7 +1399,7 @@
       "num_episodes": 180,
       "start_date": "2023-09-25",
       "mean": 8.48,
-      "rank": 181,
+      "rank": 182,
       "popularity": 6577,
       "nsfw": "white",
       "media_type": "ona",
@@ -1419,8 +1419,8 @@
       "id": 56717,
       "title": "Xianwu Zhuan 2nd Season",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1878/157623.webp",
-        "large": "https://cdn.myanimelist.net/images/anime/1878/157623l.webp"
+        "medium": "https://cdn.myanimelist.net/images/anime/1878/157623.jpg",
+        "large": "https://cdn.myanimelist.net/images/anime/1878/157623l.jpg"
       },
       "alternative_titles": {
         "synonyms": [
@@ -1456,8 +1456,8 @@
       "start_date": "2023-09-24",
       "end_date": "2026-05-24",
       "mean": 7.29,
-      "rank": 3304,
-      "popularity": 12222,
+      "rank": 3303,
+      "popularity": 12225,
       "nsfw": "white",
       "media_type": "ona",
       "status": "finished_airing",
@@ -1520,7 +1520,7 @@
       "end_date": "2025-07-22",
       "mean": 8.28,
       "rank": 366,
-      "popularity": 9801,
+      "popularity": 9800,
       "nsfw": "white",
       "media_type": "ona",
       "status": "finished_airing",
@@ -1539,8 +1539,8 @@
       "id": 61128,
       "title": "Yuusha Party wo Oidasareta Kiyoubinbou",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1486/153135.jpg",
-        "large": "https://cdn.myanimelist.net/images/anime/1486/153135l.jpg"
+        "medium": "https://cdn.myanimelist.net/images/anime/1486/153135.webp",
+        "large": "https://cdn.myanimelist.net/images/anime/1486/153135l.webp"
       },
       "alternative_titles": {
         "synonyms": [
@@ -1568,7 +1568,7 @@
       "start_date": "2026-01-04",
       "end_date": "2026-03-22",
       "mean": 6.66,
-      "rank": 7113,
+      "rank": 7112,
       "popularity": 1724,
       "nsfw": "white",
       "media_type": "tv",
