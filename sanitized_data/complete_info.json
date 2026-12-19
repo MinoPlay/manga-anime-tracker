@@ -42,7 +42,7 @@
         "start_date": "2023-04-12",
         "end_date": "2023-06-28",
         "mean": 8.52,
-        "rank": 156,
+        "rank": 155,
         "popularity": 173,
         "nsfw": "white",
         "media_type": "tv",
@@ -95,7 +95,7 @@
         "start_date": "2024-07-03",
         "end_date": "2024-10-06",
         "mean": 8.49,
-        "rank": 175,
+        "rank": 176,
         "popularity": 476,
         "nsfw": "white",
         "media_type": "tv",
@@ -198,7 +198,7 @@
         ],
         "synopsis": "Final season of [Oshi no Ko].",
         "num_episodes": 0,
-        "popularity": 2848,
+        "popularity": 2846,
         "nsfw": "white",
         "media_type": "tv",
         "status": "not_yet_aired",
@@ -307,7 +307,7 @@
         "start_date": "2025-01-12",
         "end_date": "2025-06-29",
         "mean": 6.54,
-        "rank": 7847,
+        "rank": 7849,
         "popularity": 2093,
         "nsfw": "white",
         "media_type": "tv",
@@ -365,7 +365,7 @@
         "start_date": "2012-04-07",
         "end_date": "2012-09-22",
         "mean": 7.19,
-        "rank": 3870,
+        "rank": 3873,
         "popularity": 316,
         "nsfw": "white",
         "media_type": "tv",
@@ -438,8 +438,8 @@
         "id": 22199,
         "title": "Akame ga Kill!",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1429/95946.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/1429/95946l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/1429/95946.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/1429/95946l.jpg"
         },
         "alternative_titles": {
           "synonyms": [
@@ -472,7 +472,7 @@
         "start_date": "2014-07-07",
         "end_date": "2014-12-15",
         "mean": 7.49,
-        "rank": 2260,
+        "rank": 2259,
         "popularity": 31,
         "nsfw": "white",
         "media_type": "tv",
@@ -492,8 +492,8 @@
         "id": 24833,
         "title": "Ansatsu Kyoushitsu",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/5/75639.jpg",
-          "large": "https://cdn.myanimelist.net/images/anime/5/75639l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/anime/5/75639.webp",
+          "large": "https://cdn.myanimelist.net/images/anime/5/75639l.webp"
         },
         "alternative_titles": {
           "synonyms": [],
@@ -630,7 +630,7 @@
         "start_date": "2025-10-07",
         "end_date": "2025-12-23",
         "mean": 6.55,
-        "rank": 7791,
+        "rank": 7794,
         "popularity": 1473,
         "nsfw": "white",
         "media_type": "tv",
@@ -651,8 +651,8 @@
         "id": 9919,
         "title": "Ao no Exorcist",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/10/75195.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/10/75195l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/10/75195.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/10/75195l.jpg"
         },
         "alternative_titles": {
           "synonyms": [
@@ -688,7 +688,7 @@
         "start_date": "2011-04-17",
         "end_date": "2011-10-02",
         "mean": 7.46,
-        "rank": 2391,
+        "rank": 2393,
         "popularity": 43,
         "nsfw": "white",
         "media_type": "tv",
@@ -709,8 +709,8 @@
         "id": 36882,
         "title": "Arifureta Shokugyou de Sekai Saikyou",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1776/97682.jpg",
-          "large": "https://cdn.myanimelist.net/images/anime/1776/97682l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/anime/1776/97682.webp",
+          "large": "https://cdn.myanimelist.net/images/anime/1776/97682l.webp"
         },
         "alternative_titles": {
           "synonyms": [
@@ -746,7 +746,7 @@
         "start_date": "2019-07-08",
         "end_date": "2019-10-07",
         "mean": 6.72,
-        "rank": 6644,
+        "rank": 6647,
         "popularity": 280,
         "nsfw": "white",
         "media_type": "tv",
@@ -767,8 +767,8 @@
         "id": 40507,
         "title": "Arifureta Shokugyou de Sekai Saikyou 2nd Season",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1877/119668.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/1877/119668l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/1877/119668.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/1877/119668l.jpg"
         },
         "alternative_titles": {
           "synonyms": [
@@ -804,7 +804,7 @@
         "start_date": "2022-01-13",
         "end_date": "2022-03-31",
         "mean": 7.12,
-        "rank": 4286,
+        "rank": 4288,
         "popularity": 567,
         "nsfw": "white",
         "media_type": "tv",
@@ -862,7 +862,7 @@
         "start_date": "2024-10-14",
         "end_date": "2025-02-17",
         "mean": 7.02,
-        "rank": 4853,
+        "rank": 4854,
         "popularity": 1337,
         "nsfw": "white",
         "media_type": "tv",
@@ -882,8 +882,8 @@
         "id": 28249,
         "title": "Arslan Senki (TV)",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1168/148973.jpg",
-          "large": "https://cdn.myanimelist.net/images/anime/1168/148973l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/anime/1168/148973.webp",
+          "large": "https://cdn.myanimelist.net/images/anime/1168/148973l.webp"
         },
         "alternative_titles": {
           "synonyms": [],
@@ -945,8 +945,8 @@
         "id": 21185,
         "title": "Baby Steps",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/5/63361.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/5/63361l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/5/63361.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/5/63361l.jpg"
         },
         "alternative_titles": {
           "synonyms": [
@@ -994,8 +994,8 @@
         "id": 27663,
         "title": "Baby Steps 2nd Season",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/9/73683.jpg",
-          "large": "https://cdn.myanimelist.net/images/anime/9/73683l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/anime/9/73683.webp",
+          "large": "https://cdn.myanimelist.net/images/anime/9/73683l.webp"
         },
         "alternative_titles": {
           "synonyms": [
@@ -1083,8 +1083,8 @@
         "start_date": "2022-11-04",
         "end_date": "2023-10-20",
         "mean": 7.26,
-        "rank": 3423,
-        "popularity": 10336,
+        "rank": 3424,
+        "popularity": 10333,
         "nsfw": "white",
         "media_type": "ona",
         "status": "finished_airing",
@@ -1163,8 +1163,8 @@
         "id": 34443,
         "title": "Baki",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1979/93135.jpg",
-          "large": "https://cdn.myanimelist.net/images/anime/1979/93135l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/anime/1979/93135.webp",
+          "large": "https://cdn.myanimelist.net/images/anime/1979/93135l.webp"
         },
         "alternative_titles": {
           "synonyms": [],
@@ -1194,7 +1194,7 @@
         "start_date": "2018-06-25",
         "end_date": "2018-12-17",
         "mean": 7.3,
-        "rank": 3181,
+        "rank": 3183,
         "popularity": 547,
         "nsfw": "white",
         "media_type": "ona",
@@ -1214,8 +1214,8 @@
         "id": 58573,
         "title": "Baki-dou",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1722/155148.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/1722/155148l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/1722/155148.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/1722/155148l.jpg"
         },
         "alternative_titles": {
           "synonyms": [
@@ -1300,7 +1300,7 @@
         "start_date": "2026-06-18",
         "end_date": "2026-06-18",
         "mean": 7.25,
-        "rank": 3493,
+        "rank": 3495,
         "popularity": 5385,
         "nsfw": "white",
         "media_type": "ona",
@@ -1320,8 +1320,8 @@
         "id": 39555,
         "title": "Baki: Dai Raitaisai-hen",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1924/109353.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/1924/109353l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/1924/109353.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/1924/109353l.jpg"
         },
         "alternative_titles": {
           "synonyms": [
@@ -1353,7 +1353,7 @@
         "start_date": "2020-06-04",
         "end_date": "2020-06-04",
         "mean": 7.52,
-        "rank": 2133,
+        "rank": 2132,
         "popularity": 1192,
         "nsfw": "white",
         "media_type": "ona",
@@ -1373,8 +1373,8 @@
         "id": 7674,
         "title": "Bakuman.",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/6/26138.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/6/26138l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/6/26138.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/6/26138l.jpg"
         },
         "alternative_titles": {
           "synonyms": [
@@ -1430,8 +1430,8 @@
         "id": 10030,
         "title": "Bakuman. 2nd Season",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/3/34923.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/3/34923l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/3/34923.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/3/34923l.jpg"
         },
         "alternative_titles": {
           "synonyms": [],
@@ -1485,8 +1485,8 @@
         "id": 12365,
         "title": "Bakuman. 3rd Season",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/6/41845.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/6/41845l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/6/41845.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/6/41845l.jpg"
         },
         "alternative_titles": {
           "synonyms": [
@@ -1522,7 +1522,7 @@
         "start_date": "2012-10-06",
         "end_date": "2013-03-30",
         "mean": 8.51,
-        "rank": 157,
+        "rank": 156,
         "popularity": 823,
         "nsfw": "white",
         "media_type": "tv",
@@ -1632,7 +1632,7 @@
         "start_date": "2011-01-09",
         "end_date": "2012-03-25",
         "mean": 7.84,
-        "rank": 1079,
+        "rank": 1078,
         "popularity": 400,
         "nsfw": "white",
         "media_type": "tv",
@@ -1684,7 +1684,7 @@
         "start_date": "2023-01-08",
         "end_date": "2023-03-26",
         "mean": 7.35,
-        "rank": 2924,
+        "rank": 2925,
         "popularity": 1234,
         "nsfw": "white",
         "media_type": "tv",
@@ -1760,7 +1760,7 @@
         "start_date": "2012-02-04",
         "end_date": "2012-02-04",
         "mean": 7.71,
-        "rank": 1450,
+        "rank": 1449,
         "popularity": 1164,
         "nsfw": "white",
         "media_type": "movie",
@@ -1780,8 +1780,8 @@
         "id": 12113,
         "title": "Berserk: Ougon Jidai-hen II - Doldrey Kouryaku",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/12/37193.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/12/37193l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/12/37193.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/12/37193l.jpg"
         },
         "alternative_titles": {
           "synonyms": [
@@ -1854,8 +1854,8 @@
         "id": 12115,
         "title": "Berserk: Ougon Jidai-hen III - Kourin",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/12/41305.jpg",
-          "large": "https://cdn.myanimelist.net/images/anime/12/41305l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/anime/12/41305.webp",
+          "large": "https://cdn.myanimelist.net/images/anime/12/41305l.webp"
         },
         "alternative_titles": {
           "synonyms": [
@@ -1929,8 +1929,8 @@
         "id": 50581,
         "title": "Binghuo Mochu",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1762/155903.jpg",
-          "large": "https://cdn.myanimelist.net/images/anime/1762/155903l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/anime/1762/155903.webp",
+          "large": "https://cdn.myanimelist.net/images/anime/1762/155903l.webp"
         },
         "alternative_titles": {
           "synonyms": [
@@ -1959,7 +1959,7 @@
         "start_date": "2021-12-11",
         "end_date": "2022-11-26",
         "mean": 7.18,
-        "rank": 3935,
+        "rank": 3936,
         "popularity": 10592,
         "nsfw": "white",
         "media_type": "ona",
@@ -1979,8 +1979,8 @@
         "id": 53477,
         "title": "Binghuo Mochu 2",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1020/155902.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/1020/155902l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/1020/155902.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/1020/155902l.jpg"
         },
         "alternative_titles": {
           "synonyms": [
@@ -2010,7 +2010,7 @@
         "end_date": "2024-08-10",
         "mean": 7.1,
         "rank": 4406,
-        "popularity": 13397,
+        "popularity": 13398,
         "nsfw": "white",
         "media_type": "ona",
         "status": "finished_airing",
@@ -2102,9 +2102,9 @@
         "synopsis": "As tyranny engulfs the Clover Kingdom, Asta and the Magic Knights launch a desperate raid on the Spade Kingdom to rescue their squad captains from the Dark Triad. But their mission leads them into a brutal battle against forces beyond anything they’ve ever faced. Now, Asta must rise above impossible odds to protect his friends and honor the promise he made to Yuno.\n\n(Source: Crunchyroll)",
         "num_episodes": 0,
         "start_date": "2026-10-03",
-        "mean": 8.89,
-        "rank": 26,
-        "popularity": 1461,
+        "mean": 8.88,
+        "rank": 27,
+        "popularity": 1455,
         "nsfw": "white",
         "media_type": "tv",
         "status": "currently_airing",
@@ -2305,8 +2305,8 @@
         "start_date": "2022-10-09",
         "end_date": "2023-03-26",
         "mean": 8.08,
-        "rank": 634,
-        "popularity": 221,
+        "rank": 633,
+        "popularity": 220,
         "nsfw": "white",
         "media_type": "tv",
         "status": "finished_airing",
@@ -2376,8 +2376,8 @@
         "id": 33486,
         "title": "Boku no Hero Academia 2nd Season",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/12/85221.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/12/85221l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/12/85221.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/12/85221l.jpg"
         },
         "alternative_titles": {
           "synonyms": [],
@@ -2427,8 +2427,8 @@
         "id": 36456,
         "title": "Boku no Hero Academia 3rd Season",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1319/92084.jpg",
-          "large": "https://cdn.myanimelist.net/images/anime/1319/92084l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/anime/1319/92084.webp",
+          "large": "https://cdn.myanimelist.net/images/anime/1319/92084l.webp"
         },
         "alternative_titles": {
           "synonyms": [],
@@ -2507,8 +2507,8 @@
         "start_date": "2025-01-07",
         "end_date": "2025-03-25",
         "mean": 6.08,
-        "rank": 10698,
-        "popularity": 2578,
+        "rank": 10700,
+        "popularity": 2577,
         "nsfw": "white",
         "media_type": "tv",
         "status": "finished_airing",
@@ -2554,7 +2554,7 @@
         "start_date": "2023-10-05",
         "end_date": "2023-12-21",
         "mean": 6.72,
-        "rank": 6648,
+        "rank": 6651,
         "popularity": 1056,
         "nsfw": "white",
         "media_type": "tv",
@@ -2574,8 +2574,8 @@
         "id": 14345,
         "title": "Btooom!",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/4/40977.jpg",
-          "large": "https://cdn.myanimelist.net/images/anime/4/40977l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/anime/4/40977.webp",
+          "large": "https://cdn.myanimelist.net/images/anime/4/40977l.webp"
         },
         "alternative_titles": {
           "synonyms": [],
@@ -2617,7 +2617,7 @@
         "start_date": "2012-10-04",
         "end_date": "2012-12-20",
         "mean": 7.25,
-        "rank": 3498,
+        "rank": 3500,
         "popularity": 232,
         "nsfw": "white",
         "media_type": "tv",
@@ -2637,8 +2637,8 @@
         "id": 1536,
         "title": "Busou Renkin",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/6/75566.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/6/75566l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/6/75566.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/6/75566l.jpg"
         },
         "alternative_titles": {
           "synonyms": [
@@ -2672,7 +2672,7 @@
         "start_date": "2006-10-05",
         "end_date": "2007-03-29",
         "mean": 7.29,
-        "rank": 3256,
+        "rank": 3257,
         "popularity": 1576,
         "nsfw": "white",
         "media_type": "tv",
@@ -2733,8 +2733,8 @@
         "start_date": "2011-04-15",
         "end_date": "2011-06-24",
         "mean": 7.14,
-        "rank": 4171,
-        "popularity": 841,
+        "rank": 4174,
+        "popularity": 842,
         "nsfw": "white",
         "media_type": "tv",
         "status": "finished_airing",
@@ -2793,7 +2793,7 @@
         "end_date": "2023-12-07",
         "mean": 8.13,
         "rank": 553,
-        "popularity": 9172,
+        "popularity": 9174,
         "nsfw": "white",
         "media_type": "ona",
         "status": "finished_airing",
@@ -2853,7 +2853,7 @@
         "end_date": "2025-08-01",
         "mean": 8.2,
         "rank": 450,
-        "popularity": 11810,
+        "popularity": 11806,
         "nsfw": "white",
         "media_type": "ona",
         "status": "finished_airing",
@@ -2872,8 +2872,8 @@
         "id": 59245,
         "title": "Cang Yuan Tu: Dongning Fu Fanwai Pian",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1425/155836.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/1425/155836l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/1425/155836.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/1425/155836l.jpg"
         },
         "alternative_titles": {
           "synonyms": [],
@@ -2907,8 +2907,8 @@
         "start_date": "2024-07-13",
         "end_date": "2024-08-03",
         "mean": 7.68,
-        "rank": 1542,
-        "popularity": 12474,
+        "rank": 1541,
+        "popularity": 12475,
         "nsfw": "white",
         "media_type": "ona",
         "status": "finished_airing",
@@ -2962,7 +2962,7 @@
         "start_date": "2008-10-02",
         "end_date": "2009-03-16",
         "mean": 7.51,
-        "rank": 2179,
+        "rank": 2180,
         "popularity": 1560,
         "nsfw": "white",
         "media_type": "tv",
@@ -3039,8 +3039,8 @@
         "id": 57555,
         "title": "Chainsaw Man Movie: Reze-hen",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1763/150638.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/1763/150638l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/1763/150638.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/1763/150638l.jpg"
         },
         "alternative_titles": {
           "synonyms": [
@@ -3096,8 +3096,8 @@
         "id": 49613,
         "title": "Chiyu Mahou no Machigatta Tsukaikata",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1733/140802.jpg",
-          "large": "https://cdn.myanimelist.net/images/anime/1733/140802l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/anime/1733/140802.webp",
+          "large": "https://cdn.myanimelist.net/images/anime/1733/140802l.webp"
         },
         "alternative_titles": {
           "synonyms": [],
@@ -3127,8 +3127,8 @@
         "start_date": "2024-01-06",
         "end_date": "2024-03-30",
         "mean": 7.52,
-        "rank": 2136,
-        "popularity": 819,
+        "rank": 2135,
+        "popularity": 818,
         "nsfw": "white",
         "media_type": "tv",
         "status": "finished_airing",
@@ -3149,8 +3149,8 @@
         "id": 1818,
         "title": "Claymore",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/3/21834.jpg",
-          "large": "https://cdn.myanimelist.net/images/anime/3/21834l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/anime/3/21834.webp",
+          "large": "https://cdn.myanimelist.net/images/anime/3/21834l.webp"
         },
         "alternative_titles": {
           "synonyms": [],
@@ -3330,8 +3330,8 @@
         "id": 1,
         "title": "Cowboy Bebop",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/4/19644.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/4/19644l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/4/19644.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/4/19644l.jpg"
         },
         "alternative_titles": {
           "synonyms": [],
@@ -3385,8 +3385,8 @@
         "id": 42310,
         "title": "Cyberpunk: Edgerunners",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1818/126435.jpg",
-          "large": "https://cdn.myanimelist.net/images/anime/1818/126435l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/anime/1818/126435.webp",
+          "large": "https://cdn.myanimelist.net/images/anime/1818/126435l.webp"
         },
         "alternative_titles": {
           "synonyms": [],
@@ -3527,7 +3527,7 @@
         "start_date": "2021-12-03",
         "end_date": "2022-02-11",
         "mean": 7.49,
-        "rank": 2269,
+        "rank": 2268,
         "popularity": 2164,
         "nsfw": "white",
         "media_type": "ona",
@@ -3548,8 +3548,8 @@
         "id": 51898,
         "title": "Da Wang Rao Ming 2",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1749/126734.jpg",
-          "large": "https://cdn.myanimelist.net/images/anime/1749/126734l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/anime/1749/126734.webp",
+          "large": "https://cdn.myanimelist.net/images/anime/1749/126734l.webp"
         },
         "alternative_titles": {
           "synonyms": [
@@ -3582,7 +3582,7 @@
         "end_date": "2024-01-27",
         "mean": 7.59,
         "rank": 1840,
-        "popularity": 4874,
+        "popularity": 4873,
         "nsfw": "white",
         "media_type": "ona",
         "status": "finished_airing",
@@ -3651,8 +3651,8 @@
         "start_date": "2023-06-30",
         "end_date": "2024-06-07",
         "mean": 7.75,
-        "rank": 1328,
-        "popularity": 10755,
+        "rank": 1326,
+        "popularity": 10756,
         "nsfw": "white",
         "media_type": "ona",
         "status": "finished_airing",
@@ -3715,9 +3715,9 @@
         "num_episodes": 52,
         "start_date": "2026-01-09",
         "end_date": "2026-12-18",
-        "mean": 7.2,
-        "rank": 3884,
-        "popularity": 13792,
+        "mean": 7.21,
+        "rank": 3762,
+        "popularity": 13788,
         "nsfw": "white",
         "media_type": "ona",
         "status": "finished_airing",
@@ -3834,7 +3834,7 @@
         "start_date": "2011-04-17",
         "end_date": "2011-07-03",
         "mean": 7.13,
-        "rank": 4223,
+        "rank": 4225,
         "popularity": 123,
         "nsfw": "white",
         "media_type": "tv",
@@ -4020,8 +4020,8 @@
         "id": 18689,
         "title": "Diamond no Ace",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/5/54235.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/5/54235l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/5/54235.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/5/54235l.jpg"
         },
         "alternative_titles": {
           "synonyms": [
@@ -4175,7 +4175,7 @@
         "end_date": "2018-07-14",
         "mean": 7.94,
         "rank": 869,
-        "popularity": 4490,
+        "popularity": 4491,
         "nsfw": "white",
         "media_type": "ona",
         "status": "finished_airing",
@@ -4229,7 +4229,7 @@
         "start_date": "2018-12-01",
         "end_date": "2023-06-10",
         "mean": 8.34,
-        "rank": 293,
+        "rank": 294,
         "popularity": 5219,
         "nsfw": "white",
         "media_type": "ona",
@@ -4285,7 +4285,7 @@
         "start_date": "2023-06-24",
         "mean": 8.02,
         "rank": 741,
-        "popularity": 8260,
+        "popularity": 8262,
         "nsfw": "white",
         "media_type": "ona",
         "status": "currently_airing",
@@ -4304,8 +4304,8 @@
         "id": 36491,
         "title": "Doupo Cangqiong",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/6/88942.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/6/88942l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/6/88942.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/6/88942l.jpg"
         },
         "alternative_titles": {
           "synonyms": [
@@ -4350,7 +4350,7 @@
         "start_date": "2017-01-07",
         "end_date": "2017-04-01",
         "mean": 7.23,
-        "rank": 3626,
+        "rank": 3628,
         "popularity": 6004,
         "nsfw": "white",
         "media_type": "ona",
@@ -4370,8 +4370,8 @@
         "id": 37176,
         "title": "Doupo Cangqiong 2nd Season",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1283/90230.jpg",
-          "large": "https://cdn.myanimelist.net/images/anime/1283/90230l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/anime/1283/90230.webp",
+          "large": "https://cdn.myanimelist.net/images/anime/1283/90230l.webp"
         },
         "alternative_titles": {
           "synonyms": [
@@ -4413,8 +4413,8 @@
         "start_date": "2018-03-03",
         "end_date": "2018-05-13",
         "mean": 7.64,
-        "rank": 1667,
-        "popularity": 6825,
+        "rank": 1668,
+        "popularity": 6827,
         "nsfw": "white",
         "media_type": "ona",
         "status": "finished_airing",
@@ -4433,8 +4433,8 @@
         "id": 38436,
         "title": "Doupo Cangqiong 3rd Season",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1643/102418.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/1643/102418l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/1643/102418.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/1643/102418l.jpg"
         },
         "alternative_titles": {
           "synonyms": [
@@ -4477,7 +4477,7 @@
         "end_date": "2019-09-29",
         "mean": 7.88,
         "rank": 986,
-        "popularity": 6936,
+        "popularity": 6938,
         "nsfw": "white",
         "media_type": "ona",
         "status": "finished_airing",
@@ -4540,7 +4540,7 @@
         "end_date": "2021-08-29",
         "mean": 8.24,
         "rank": 406,
-        "popularity": 7245,
+        "popularity": 7242,
         "nsfw": "white",
         "media_type": "ona",
         "status": "finished_airing",
@@ -4600,7 +4600,7 @@
         "start_date": "2022-07-31",
         "end_date": "2026-11-15",
         "mean": 8.52,
-        "rank": 150,
+        "rank": 149,
         "popularity": 6679,
         "nsfw": "white",
         "media_type": "ona",
@@ -4620,8 +4620,8 @@
         "id": 49701,
         "title": "Doupo Cangqiong: San Nian Zhi Yue",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1029/118861.jpg",
-          "large": "https://cdn.myanimelist.net/images/anime/1029/118861l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/anime/1029/118861.webp",
+          "large": "https://cdn.myanimelist.net/images/anime/1029/118861l.webp"
         },
         "alternative_titles": {
           "synonyms": [
@@ -4661,8 +4661,8 @@
         "start_date": "2021-10-31",
         "end_date": "2022-01-16",
         "mean": 8.51,
-        "rank": 158,
-        "popularity": 6937,
+        "rank": 157,
+        "popularity": 6939,
         "nsfw": "white",
         "media_type": "ona",
         "status": "finished_airing",
@@ -4806,7 +4806,7 @@
         "start_date": "2022-07-10",
         "end_date": "2022-07-10",
         "mean": 8.1,
-        "rank": 606,
+        "rank": 607,
         "popularity": 680,
         "nsfw": "white",
         "media_type": "tv_special",
@@ -4827,8 +4827,8 @@
         "id": 40852,
         "title": "Dr. Stone: Stone Wars",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1711/110614.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/1711/110614l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/1711/110614.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/1711/110614l.jpg"
         },
         "alternative_titles": {
           "synonyms": [
@@ -4982,7 +4982,7 @@
         "start_date": "1996-02-07",
         "end_date": "1997-11-19",
         "mean": 6.53,
-        "rank": 7929,
+        "rank": 7930,
         "popularity": 359,
         "nsfw": "white",
         "media_type": "tv",
@@ -5065,8 +5065,8 @@
         "id": 6033,
         "title": "Dragon Ball Kai",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1102/133990.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/1102/133990l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/1102/133990.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/1102/133990l.jpg"
         },
         "alternative_titles": {
           "synonyms": [
@@ -5194,8 +5194,8 @@
         "id": 36946,
         "title": "Dragon Ball Super: Broly",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1575/93498.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/1575/93498l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/1575/93498.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/1575/93498l.jpg"
         },
         "alternative_titles": {
           "synonyms": [],
@@ -5249,8 +5249,8 @@
         "id": 48903,
         "title": "Dragon Ball Super: Super Hero",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1501/122797.jpg",
-          "large": "https://cdn.myanimelist.net/images/anime/1501/122797l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/anime/1501/122797.webp",
+          "large": "https://cdn.myanimelist.net/images/anime/1501/122797l.webp"
         },
         "alternative_titles": {
           "synonyms": [
@@ -5368,8 +5368,8 @@
         "id": 985,
         "title": "Dragon Ball Z Special 2: Zetsubou e no Hankou!! Nokosareta Chousenshi - Gohan to Trunks",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/7/10207.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/7/10207l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/7/10207.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/7/10207l.jpg"
         },
         "alternative_titles": {
           "synonyms": [
@@ -5401,7 +5401,7 @@
         "start_date": "1993-02-24",
         "end_date": "1993-02-24",
         "mean": 7.84,
-        "rank": 1082,
+        "rank": 1081,
         "popularity": 1961,
         "nsfw": "white",
         "media_type": "tv_special",
@@ -5464,7 +5464,7 @@
         "start_date": "2011-12-17",
         "end_date": "2011-12-17",
         "mean": 7.23,
-        "rank": 3627,
+        "rank": 3629,
         "popularity": 2069,
         "nsfw": "white",
         "media_type": "special",
@@ -5592,7 +5592,7 @@
         "start_date": "2015-04-04",
         "end_date": "2015-06-27",
         "mean": 7.52,
-        "rank": 2140,
+        "rank": 2139,
         "popularity": 78,
         "nsfw": "white",
         "media_type": "tv",
@@ -5642,7 +5642,7 @@
         "start_date": "2019-07-13",
         "end_date": "2019-09-28",
         "mean": 7.24,
-        "rank": 3563,
+        "rank": 3565,
         "popularity": 231,
         "nsfw": "white",
         "media_type": "tv",
@@ -5692,7 +5692,7 @@
         "start_date": "2020-10-03",
         "end_date": "2020-12-19",
         "mean": 7.47,
-        "rank": 2355,
+        "rank": 2356,
         "popularity": 356,
         "nsfw": "white",
         "media_type": "tv",
@@ -5742,7 +5742,7 @@
         "start_date": "2022-07-23",
         "end_date": "2022-10-01",
         "mean": 7.75,
-        "rank": 1329,
+        "rank": 1327,
         "popularity": 657,
         "nsfw": "white",
         "media_type": "tv",
@@ -5762,8 +5762,8 @@
         "id": 53111,
         "title": "Dungeon ni Deai wo Motomeru no wa Machigatteiru Darou ka IV: Shin Shou - Yakusai-hen",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1476/128693.jpg",
-          "large": "https://cdn.myanimelist.net/images/anime/1476/128693l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/anime/1476/128693.webp",
+          "large": "https://cdn.myanimelist.net/images/anime/1476/128693l.webp"
         },
         "alternative_titles": {
           "synonyms": [
@@ -5811,8 +5811,8 @@
         "id": 57066,
         "title": "Dungeon ni Deai wo Motomeru no wa Machigatteiru Darou ka V: Houjou no Megami-hen",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1299/144738.jpg",
-          "large": "https://cdn.myanimelist.net/images/anime/1299/144738l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/anime/1299/144738.webp",
+          "large": "https://cdn.myanimelist.net/images/anime/1299/144738l.webp"
         },
         "alternative_titles": {
           "synonyms": [
@@ -5894,7 +5894,7 @@
         "start_date": "2010-01-08",
         "end_date": "2010-06-25",
         "mean": 8.08,
-        "rank": 640,
+        "rank": 639,
         "popularity": 101,
         "nsfw": "white",
         "media_type": "tv",
@@ -5915,8 +5915,8 @@
         "id": 38671,
         "title": "Enen no Shouboutai",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1664/103275.jpg",
-          "large": "https://cdn.myanimelist.net/images/anime/1664/103275l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/anime/1664/103275.webp",
+          "large": "https://cdn.myanimelist.net/images/anime/1664/103275l.webp"
         },
         "alternative_titles": {
           "synonyms": [
@@ -5952,7 +5952,7 @@
         "start_date": "2019-07-06",
         "end_date": "2019-12-28",
         "mean": 7.71,
-        "rank": 1453,
+        "rank": 1452,
         "popularity": 90,
         "nsfw": "white",
         "media_type": "tv",
@@ -6021,8 +6021,8 @@
         "id": 6702,
         "title": "Fairy Tail",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/5/18179.jpg",
-          "large": "https://cdn.myanimelist.net/images/anime/5/18179l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/anime/5/18179.webp",
+          "large": "https://cdn.myanimelist.net/images/anime/5/18179l.webp"
         },
         "alternative_titles": {
           "synonyms": [],
@@ -6052,7 +6052,7 @@
         "start_date": "2009-10-12",
         "end_date": "2013-03-30",
         "mean": 7.57,
-        "rank": 1926,
+        "rank": 1927,
         "popularity": 61,
         "nsfw": "white",
         "media_type": "tv",
@@ -6072,8 +6072,8 @@
         "id": 22043,
         "title": "Fairy Tail (2014)",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/3/60551.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/3/60551l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/3/60551.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/3/60551l.jpg"
         },
         "alternative_titles": {
           "synonyms": [
@@ -6151,7 +6151,7 @@
         "end_date": "2026-04-20",
         "mean": 8.18,
         "rank": 485,
-        "popularity": 4192,
+        "popularity": 4188,
         "nsfw": "white",
         "media_type": "ona",
         "status": "finished_airing",
@@ -6214,8 +6214,8 @@
         "start_date": "2020-07-25",
         "end_date": "2020-11-29",
         "mean": 7.75,
-        "rank": 1331,
-        "popularity": 7804,
+        "rank": 1329,
+        "popularity": 7805,
         "nsfw": "white",
         "media_type": "ona",
         "status": "finished_airing",
@@ -6277,7 +6277,7 @@
         "end_date": "2022-10-15",
         "mean": 8,
         "rank": 773,
-        "popularity": 9303,
+        "popularity": 9306,
         "nsfw": "white",
         "media_type": "ona",
         "status": "finished_airing",
@@ -6296,8 +6296,8 @@
         "id": 60557,
         "title": "Fanren Xiu Xian Zhuan 4th Season",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1421/153427.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/1421/153427l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/1421/153427.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/1421/153427l.jpg"
         },
         "alternative_titles": {
           "synonyms": [
@@ -6336,8 +6336,8 @@
         "start_date": "2025-01-18",
         "end_date": "2026-01-03",
         "mean": 8.51,
-        "rank": 159,
-        "popularity": 10784,
+        "rank": 158,
+        "popularity": 10785,
         "nsfw": "white",
         "media_type": "ona",
         "status": "finished_airing",
@@ -6403,7 +6403,7 @@
         "end_date": "2024-10-19",
         "mean": 8.37,
         "rank": 265,
-        "popularity": 10107,
+        "popularity": 10105,
         "nsfw": "white",
         "media_type": "ona",
         "status": "finished_airing",
@@ -6462,8 +6462,8 @@
         "start_date": "2023-07-30",
         "end_date": "2023-08-20",
         "mean": 7.95,
-        "rank": 851,
-        "popularity": 6301,
+        "rank": 853,
+        "popularity": 6302,
         "nsfw": "white",
         "media_type": "ona",
         "status": "finished_airing",
@@ -6523,8 +6523,8 @@
         "start_date": "2021-01-31",
         "end_date": "2021-02-14",
         "mean": 7.62,
-        "rank": 1730,
-        "popularity": 10210,
+        "rank": 1731,
+        "popularity": 10212,
         "nsfw": "white",
         "media_type": "ona",
         "status": "finished_airing",
@@ -6576,7 +6576,7 @@
         "start_date": "2006-01-07",
         "end_date": "2006-06-17",
         "mean": 7.27,
-        "rank": 3369,
+        "rank": 3371,
         "popularity": 195,
         "nsfw": "white",
         "media_type": "tv",
@@ -6646,8 +6646,8 @@
         "id": 10087,
         "title": "Fate/Zero",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1887/117644.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/1887/117644l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/1887/117644.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/1887/117644l.jpg"
         },
         "alternative_titles": {
           "synonyms": [],
@@ -6718,7 +6718,7 @@
         "start_date": "2013-07-04",
         "end_date": "2013-09-26",
         "mean": 7.32,
-        "rank": 3086,
+        "rank": 3087,
         "popularity": 264,
         "nsfw": "white",
         "media_type": "tv",
@@ -6805,8 +6805,8 @@
         "id": 5114,
         "title": "Fullmetal Alchemist: Brotherhood",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1208/94745.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/1208/94745l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/1208/94745.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/1208/94745l.jpg"
         },
         "alternative_titles": {
           "synonyms": [
@@ -6869,8 +6869,8 @@
         "id": 384,
         "title": "Gantz",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/13/5998.jpg",
-          "large": "https://cdn.myanimelist.net/images/anime/13/5998l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/anime/13/5998.webp",
+          "large": "https://cdn.myanimelist.net/images/anime/13/5998l.webp"
         },
         "alternative_titles": {
           "synonyms": [
@@ -6926,7 +6926,7 @@
         "start_date": "2004-04-13",
         "end_date": "2004-06-22",
         "mean": 6.97,
-        "rank": 5105,
+        "rank": 5107,
         "popularity": 720,
         "nsfw": "white",
         "media_type": "tv",
@@ -6946,8 +6946,8 @@
         "id": 132,
         "title": "GetBackers",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1056/109721.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/1056/109721l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/1056/109721.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/1056/109721l.jpg"
         },
         "alternative_titles": {
           "synonyms": [
@@ -7003,8 +7003,8 @@
         "id": 37349,
         "title": "Goblin Slayer",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1719/95621.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/1719/95621l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/1719/95621.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/1719/95621l.jpg"
         },
         "alternative_titles": {
           "synonyms": [],
@@ -7087,7 +7087,7 @@
         "start_date": "2023-10-06",
         "end_date": "2023-12-22",
         "mean": 7.21,
-        "rank": 3766,
+        "rank": 3767,
         "popularity": 650,
         "nsfw": "white",
         "media_type": "tv",
@@ -7107,8 +7107,8 @@
         "id": 33783,
         "title": "Godzilla 1: Kaijuu Wakusei",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1847/93081.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/1847/93081l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/1847/93081.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/1847/93081l.jpg"
         },
         "alternative_titles": {
           "synonyms": [],
@@ -7134,8 +7134,8 @@
         "start_date": "2017-11-17",
         "end_date": "2017-11-17",
         "mean": 6.43,
-        "rank": 8601,
-        "popularity": 3121,
+        "rank": 8602,
+        "popularity": 3122,
         "nsfw": "white",
         "media_type": "movie",
         "status": "finished_airing",
@@ -7363,7 +7363,7 @@
         "synopsis": "After his resurrection, Klein, now known as Sherlock, becomes a private detective. While taking on cases, he inadvertently provokes a spy organization. With the help of his bodyguard Sharron, as well as the assistance of Audrey and others, he faces many enemies, including the powerful Ambassador of Intis. In a later case, Klein unexpectedly discovers ruins from the Tudor dynasty. While continuing his detective work, Klein searches for clues to his advancement while also pursuing his enemies, Lanevus and Ince…\n\n(Source: Tencent, translated & edited)",
         "num_episodes": 0,
         "start_date": "2027-01",
-        "popularity": 5499,
+        "popularity": 5483,
         "nsfw": "white",
         "media_type": "ona",
         "status": "not_yet_aired",
@@ -7382,8 +7382,8 @@
         "id": 49818,
         "title": "Guimi Zhi Zhu: Xiaochou Pian",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1952/149229.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/1952/149229l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/1952/149229.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/1952/149229l.jpg"
         },
         "alternative_titles": {
           "synonyms": [
@@ -7426,7 +7426,7 @@
         "end_date": "2025-08-16",
         "mean": 8.61,
         "rank": 110,
-        "popularity": 1220,
+        "popularity": 1219,
         "nsfw": "white",
         "media_type": "ona",
         "status": "finished_airing",
@@ -7660,8 +7660,8 @@
         "id": 264,
         "title": "Hajime no Ippo: Champion Road",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1521/137978.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/1521/137978l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/1521/137978.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/1521/137978l.jpg"
         },
         "alternative_titles": {
           "synonyms": [
@@ -7737,7 +7737,7 @@
         "end_date": "2003-09-05",
         "mean": 8.26,
         "rank": 378,
-        "popularity": 2021,
+        "popularity": 2022,
         "nsfw": "white",
         "media_type": "ova",
         "status": "finished_airing",
@@ -7756,8 +7756,8 @@
         "id": 5258,
         "title": "Hajime no Ippo: New Challenger",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/8/56617.jpg",
-          "large": "https://cdn.myanimelist.net/images/anime/8/56617l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/anime/8/56617.webp",
+          "large": "https://cdn.myanimelist.net/images/anime/8/56617l.webp"
         },
         "alternative_titles": {
           "synonyms": [
@@ -7807,8 +7807,8 @@
         "id": 19647,
         "title": "Hajime no Ippo: Rising",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/6/56147.jpg",
-          "large": "https://cdn.myanimelist.net/images/anime/6/56147l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/anime/6/56147.webp",
+          "large": "https://cdn.myanimelist.net/images/anime/6/56147l.webp"
         },
         "alternative_titles": {
           "synonyms": [
@@ -7857,8 +7857,8 @@
         "id": 54362,
         "title": "Hametsu no Oukoku",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1610/138189.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/1610/138189l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/1610/138189.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/1610/138189l.jpg"
         },
         "alternative_titles": {
           "synonyms": [],
@@ -7896,8 +7896,8 @@
         "start_date": "2023-10-07",
         "end_date": "2023-12-23",
         "mean": 6.22,
-        "rank": 9894,
-        "popularity": 1230,
+        "rank": 9898,
+        "popularity": 1229,
         "nsfw": "white",
         "media_type": "tv",
         "status": "finished_airing",
@@ -7916,8 +7916,8 @@
         "id": 42940,
         "title": "Hanma Baki: Son of Ogre",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1628/119353.jpg",
-          "large": "https://cdn.myanimelist.net/images/anime/1628/119353l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/anime/1628/119353.webp",
+          "large": "https://cdn.myanimelist.net/images/anime/1628/119353l.webp"
         },
         "alternative_titles": {
           "synonyms": [
@@ -7949,7 +7949,7 @@
         "start_date": "2021-09-30",
         "end_date": "2021-09-30",
         "mean": 7.62,
-        "rank": 1735,
+        "rank": 1737,
         "popularity": 1392,
         "nsfw": "white",
         "media_type": "ona",
@@ -7969,8 +7969,8 @@
         "id": 51318,
         "title": "Hanma Baki: Son of Ogre 2nd Season",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1800/135847.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/1800/135847l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/1800/135847.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/1800/135847l.jpg"
         },
         "alternative_titles": {
           "synonyms": [
@@ -8022,8 +8022,8 @@
         "id": 57892,
         "title": "Hazurewaku no \"Joutai Ijou Skill\" de Saikyou ni Natta Ore ga Subete wo Juurin suru made",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1914/143630.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/1914/143630l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/1914/143630.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/1914/143630l.jpg"
         },
         "alternative_titles": {
           "synonyms": [
@@ -8056,7 +8056,7 @@
         "start_date": "2024-07-05",
         "end_date": "2024-09-27",
         "mean": 6.46,
-        "rank": 8401,
+        "rank": 8402,
         "popularity": 1185,
         "nsfw": "white",
         "media_type": "tv",
@@ -8111,7 +8111,7 @@
         "start_date": "2026-01-10",
         "end_date": "2026-03-28",
         "mean": 7.2,
-        "rank": 3834,
+        "rank": 3836,
         "popularity": 2304,
         "nsfw": "white",
         "media_type": "tv",
@@ -8180,7 +8180,7 @@
         "start_date": "2006-02-10",
         "end_date": "2012-12-26",
         "mean": 8.34,
-        "rank": 295,
+        "rank": 296,
         "popularity": 184,
         "nsfw": "white",
         "media_type": "ova",
@@ -8200,8 +8200,8 @@
         "id": 11077,
         "title": "Hellsing: The Dawn",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/5/30667.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/5/30667l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/5/30667.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/5/30667l.jpg"
         },
         "alternative_titles": {
           "synonyms": [
@@ -8244,7 +8244,7 @@
         "start_date": "2011-07-27",
         "end_date": "2012-12-26",
         "mean": 7.11,
-        "rank": 4361,
+        "rank": 4362,
         "popularity": 2305,
         "nsfw": "white",
         "media_type": "special",
@@ -8264,8 +8264,8 @@
         "id": 5630,
         "title": "Higashi no Eden",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/9/15033.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/9/15033l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/9/15033.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/9/15033l.jpg"
         },
         "alternative_titles": {
           "synonyms": [
@@ -8329,8 +8329,8 @@
         "id": 8074,
         "title": "Highschool of the Dead",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/11/78311.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/11/78311l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/11/78311.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/11/78311l.jpg"
         },
         "alternative_titles": {
           "synonyms": [
@@ -8376,7 +8376,7 @@
         "start_date": "2010-07-05",
         "end_date": "2010-09-20",
         "mean": 7.06,
-        "rank": 4642,
+        "rank": 4643,
         "popularity": 83,
         "nsfw": "white",
         "media_type": "tv",
@@ -8437,7 +8437,7 @@
         "start_date": "2001-10-10",
         "end_date": "2003-03-26",
         "mean": 8.08,
-        "rank": 643,
+        "rank": 642,
         "popularity": 1805,
         "nsfw": "white",
         "media_type": "tv",
@@ -8484,7 +8484,7 @@
         "start_date": "2019-10-03",
         "end_date": "2019-12-26",
         "mean": 7.95,
-        "rank": 854,
+        "rank": 856,
         "popularity": 723,
         "nsfw": "white",
         "media_type": "tv",
@@ -8814,7 +8814,7 @@
         "start_date": "2017-07-11",
         "end_date": "2017-09-26",
         "mean": 6.08,
-        "rank": 10712,
+        "rank": 10717,
         "popularity": 399,
         "nsfw": "white",
         "media_type": "tv",
@@ -8834,8 +8834,8 @@
         "id": 49438,
         "title": "Isekai Yakkyoku",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1120/124644.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/1120/124644l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/1120/124644.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/1120/124644l.jpg"
         },
         "alternative_titles": {
           "synonyms": [
@@ -8867,7 +8867,7 @@
         "start_date": "2022-07-10",
         "end_date": "2022-09-25",
         "mean": 7.25,
-        "rank": 3511,
+        "rank": 3512,
         "popularity": 1010,
         "nsfw": "white",
         "media_type": "tv",
@@ -8925,7 +8925,7 @@
         "start_date": "2020-10-03",
         "end_date": "2021-03-27",
         "mean": 8.48,
-        "rank": 177,
+        "rank": 178,
         "popularity": 10,
         "nsfw": "white",
         "media_type": "tv",
@@ -8945,8 +8945,8 @@
         "id": 48561,
         "title": "Jujutsu Kaisen 0 Movie",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1121/119044.jpg",
-          "large": "https://cdn.myanimelist.net/images/anime/1121/119044l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/anime/1121/119044.webp",
+          "large": "https://cdn.myanimelist.net/images/anime/1121/119044l.webp"
         },
         "alternative_titles": {
           "synonyms": [
@@ -8979,7 +8979,7 @@
         "start_date": "2021-12-24",
         "end_date": "2021-12-24",
         "mean": 8.35,
-        "rank": 286,
+        "rank": 287,
         "popularity": 122,
         "nsfw": "white",
         "media_type": "movie",
@@ -8999,8 +8999,8 @@
         "id": 51009,
         "title": "Jujutsu Kaisen 2nd Season",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1792/138022.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/1792/138022l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/1792/138022.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/1792/138022l.jpg"
         },
         "alternative_titles": {
           "synonyms": [
@@ -9367,8 +9367,8 @@
         "id": 40221,
         "title": "Kami no Tou",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1702/106229.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/1702/106229l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/1702/106229.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/1702/106229l.jpg"
         },
         "alternative_titles": {
           "synonyms": [
@@ -9405,7 +9405,7 @@
         "start_date": "2020-04-02",
         "end_date": "2020-06-25",
         "mean": 7.55,
-        "rank": 2017,
+        "rank": 2018,
         "popularity": 175,
         "nsfw": "white",
         "media_type": "tv",
@@ -9426,8 +9426,8 @@
         "id": 41312,
         "title": "Kami-tachi ni Hirowareta Otoko",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1654/108801.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/1654/108801l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/1654/108801.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/1654/108801l.jpg"
         },
         "alternative_titles": {
           "synonyms": [
@@ -9465,7 +9465,7 @@
         "start_date": "2020-10-04",
         "end_date": "2020-12-20",
         "mean": 6.95,
-        "rank": 5210,
+        "rank": 5211,
         "popularity": 1112,
         "nsfw": "white",
         "media_type": "tv",
@@ -9486,8 +9486,8 @@
         "id": 1604,
         "title": "Katekyou Hitman Reborn!",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1531/142751.jpg",
-          "large": "https://cdn.myanimelist.net/images/anime/1531/142751l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/anime/1531/142751.webp",
+          "large": "https://cdn.myanimelist.net/images/anime/1531/142751l.webp"
         },
         "alternative_titles": {
           "synonyms": [
@@ -9544,8 +9544,8 @@
         "id": 36903,
         "title": "Kengan Ashura",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1421/100770.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/1421/100770l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/1421/100770.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/1421/100770l.jpg"
         },
         "alternative_titles": {
           "synonyms": [],
@@ -9629,7 +9629,7 @@
         "start_date": "2019-04-10",
         "end_date": "2019-06-26",
         "mean": 6.61,
-        "rank": 7427,
+        "rank": 7430,
         "popularity": 369,
         "nsfw": "white",
         "media_type": "tv",
@@ -9649,8 +9649,8 @@
         "id": 33,
         "title": "Kenpuu Denki Berserk",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1384/119988.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/1384/119988l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/1384/119988.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/1384/119988l.jpg"
         },
         "alternative_titles": {
           "synonyms": [
@@ -9724,8 +9724,8 @@
         "id": 93,
         "title": "Kidou Senshi Gundam SEED",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1792/91081.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/1792/91081l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/1792/91081.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/1792/91081l.jpg"
         },
         "alternative_titles": {
           "synonyms": [
@@ -9831,8 +9831,8 @@
         "start_date": "2004-10-09",
         "end_date": "2005-10-01",
         "mean": 7.17,
-        "rank": 4007,
-        "popularity": 2199,
+        "rank": 4008,
+        "popularity": 2200,
         "nsfw": "white",
         "media_type": "tv",
         "status": "finished_airing",
@@ -9890,8 +9890,8 @@
         "start_date": "2005-12-26",
         "end_date": "2005-12-26",
         "mean": 7.36,
-        "rank": 2877,
-        "popularity": 5101,
+        "rank": 2879,
+        "popularity": 5103,
         "nsfw": "white",
         "media_type": "tv_special",
         "status": "finished_airing",
@@ -9946,7 +9946,7 @@
         "start_date": "2024-01-26",
         "end_date": "2024-01-26",
         "mean": 7.49,
-        "rank": 2281,
+        "rank": 2280,
         "popularity": 5831,
         "nsfw": "white",
         "media_type": "movie",
@@ -9967,8 +9967,8 @@
         "id": 38000,
         "title": "Kimetsu no Yaiba",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1286/99889.jpg",
-          "large": "https://cdn.myanimelist.net/images/anime/1286/99889l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/anime/1286/99889.webp",
+          "large": "https://cdn.myanimelist.net/images/anime/1286/99889l.webp"
         },
         "alternative_titles": {
           "synonyms": [
@@ -10024,8 +10024,8 @@
         "id": 59192,
         "title": "Kimetsu no Yaiba Movie 1: Mugenjou-hen - Akaza Sairai",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1681/148216.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/1681/148216l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/1681/148216.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/1681/148216l.jpg"
         },
         "alternative_titles": {
           "synonyms": [
@@ -10111,7 +10111,7 @@
         ],
         "synopsis": "Second anime movie of the trilogy adaptation of the Infinity Castle Arc.",
         "num_episodes": 1,
-        "popularity": 2218,
+        "popularity": 2219,
         "nsfw": "white",
         "media_type": "movie",
         "status": "not_yet_aired",
@@ -10165,7 +10165,7 @@
         "start_date": "2020-10-16",
         "end_date": "2020-10-16",
         "mean": 8.52,
-        "rank": 153,
+        "rank": 152,
         "popularity": 63,
         "nsfw": "white",
         "media_type": "movie",
@@ -10535,8 +10535,8 @@
         "id": 32937,
         "title": "Kono Subarashii Sekai ni Shukufuku wo! 2",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/2/83188.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/2/83188l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/2/83188.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/2/83188l.jpg"
         },
         "alternative_titles": {
           "synonyms": [
@@ -10652,8 +10652,8 @@
         "id": 51064,
         "title": "Kuro no Shoukanshi",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1517/125496.jpg",
-          "large": "https://cdn.myanimelist.net/images/anime/1517/125496l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/anime/1517/125496.webp",
+          "large": "https://cdn.myanimelist.net/images/anime/1517/125496l.webp"
         },
         "alternative_titles": {
           "synonyms": [
@@ -10685,7 +10685,7 @@
         "start_date": "2022-07-09",
         "end_date": "2022-09-24",
         "mean": 6.99,
-        "rank": 5018,
+        "rank": 5023,
         "popularity": 934,
         "nsfw": "white",
         "media_type": "tv",
@@ -10815,8 +10815,8 @@
         "id": 4898,
         "title": "Kuroshitsuji",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1467/137783.jpg",
-          "large": "https://cdn.myanimelist.net/images/anime/1467/137783l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/anime/1467/137783.webp",
+          "large": "https://cdn.myanimelist.net/images/anime/1467/137783l.webp"
         },
         "alternative_titles": {
           "synonyms": [
@@ -10967,7 +10967,7 @@
         "end_date": "2025-07-04",
         "mean": 8.9,
         "rank": 23,
-        "popularity": 442,
+        "popularity": 441,
         "nsfw": "white",
         "media_type": "tv",
         "status": "finished_airing",
@@ -10987,8 +10987,8 @@
         "id": 39675,
         "title": "Ling Long: Incarnation",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1292/157575.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/1292/157575l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/1292/157575.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/1292/157575l.jpg"
         },
         "alternative_titles": {
           "synonyms": [
@@ -11026,7 +11026,7 @@
         "end_date": "2019-09-21",
         "mean": 7.59,
         "rank": 1857,
-        "popularity": 7706,
+        "popularity": 7707,
         "nsfw": "white",
         "media_type": "ona",
         "status": "finished_airing",
@@ -11045,8 +11045,8 @@
         "id": 17265,
         "title": "Log Horizon",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/5/84004.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/5/84004l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/5/84004.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/5/84004l.jpg"
         },
         "alternative_titles": {
           "synonyms": [],
@@ -11100,8 +11100,8 @@
         "id": 56923,
         "title": "Lv2 kara Cheat datta Motoyuusha Kouho no Mattari Isekai Life",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1103/142513.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/1103/142513l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/1103/142513.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/1103/142513l.jpg"
         },
         "alternative_titles": {
           "synonyms": [
@@ -11134,7 +11134,7 @@
         "start_date": "2024-04-08",
         "end_date": "2024-06-24",
         "mean": 6.83,
-        "rank": 5937,
+        "rank": 5938,
         "popularity": 1054,
         "nsfw": "white",
         "media_type": "tv",
@@ -11156,8 +11156,8 @@
         "id": 22097,
         "title": "Magi: Sinbad no Bouken",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/13/60471.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/13/60471l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/13/60471.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/13/60471l.jpg"
         },
         "alternative_titles": {
           "synonyms": [
@@ -11240,7 +11240,7 @@
         "start_date": "2016-04-16",
         "end_date": "2016-07-02",
         "mean": 7.83,
-        "rank": 1119,
+        "rank": 1118,
         "popularity": 508,
         "nsfw": "white",
         "media_type": "tv",
@@ -11396,7 +11396,7 @@
         "start_date": "2025-01-09",
         "end_date": "2025-03-27",
         "mean": 6.77,
-        "rank": 6336,
+        "rank": 6338,
         "popularity": 2643,
         "nsfw": "white",
         "media_type": "tv",
@@ -11511,7 +11511,7 @@
         "start_date": "2020-01-07",
         "end_date": "2020-03-31",
         "mean": 5.85,
-        "rank": 11965,
+        "rank": 11967,
         "popularity": 2876,
         "nsfw": "white",
         "media_type": "tv",
@@ -11531,8 +11531,8 @@
         "id": 52211,
         "title": "Mashle",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1218/135107.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/1218/135107l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/1218/135107.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/1218/135107l.jpg"
         },
         "alternative_titles": {
           "synonyms": [],
@@ -11595,8 +11595,8 @@
         "id": 55813,
         "title": "Mashle: Shinkakusha Kouho Senbatsu Shiken-hen",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1912/140804.jpg",
-          "large": "https://cdn.myanimelist.net/images/anime/1912/140804l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/anime/1912/140804.webp",
+          "large": "https://cdn.myanimelist.net/images/anime/1912/140804l.webp"
         },
         "alternative_titles": {
           "synonyms": [
@@ -11641,7 +11641,7 @@
         "end_date": "2024-03-30",
         "mean": 7.77,
         "rank": 1287,
-        "popularity": 487,
+        "popularity": 486,
         "nsfw": "white",
         "media_type": "tv",
         "status": "finished_airing",
@@ -11661,8 +11661,8 @@
         "id": 50392,
         "title": "Mato Seihei no Slave",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1114/140805.jpg",
-          "large": "https://cdn.myanimelist.net/images/anime/1114/140805l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/anime/1114/140805.webp",
+          "large": "https://cdn.myanimelist.net/images/anime/1114/140805l.webp"
         },
         "alternative_titles": {
           "synonyms": [
@@ -11898,8 +11898,8 @@
         "id": 1735,
         "title": "Naruto: Shippuuden",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1565/111305.jpg",
-          "large": "https://cdn.myanimelist.net/images/anime/1565/111305l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/anime/1565/111305.webp",
+          "large": "https://cdn.myanimelist.net/images/anime/1565/111305l.webp"
         },
         "alternative_titles": {
           "synonyms": [
@@ -11935,7 +11935,7 @@
         "start_date": "2007-02-15",
         "end_date": "2017-03-23",
         "mean": 8.29,
-        "rank": 346,
+        "rank": 345,
         "popularity": 15,
         "nsfw": "white",
         "media_type": "tv",
@@ -11985,7 +11985,7 @@
         "start_date": "2024-07-13",
         "end_date": "2024-09-28",
         "mean": 6.22,
-        "rank": 9915,
+        "rank": 9919,
         "popularity": 1839,
         "nsfw": "white",
         "media_type": "tv",
@@ -12005,8 +12005,8 @@
         "id": 49448,
         "title": "Ni Tian Zhizun",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1114/150027.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/1114/150027l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/1114/150027.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/1114/150027l.jpg"
         },
         "alternative_titles": {
           "synonyms": [
@@ -12033,8 +12033,8 @@
         "num_episodes": 580,
         "start_date": "2021-07-16",
         "mean": 7.25,
-        "rank": 3523,
-        "popularity": 10403,
+        "rank": 3524,
+        "popularity": 10405,
         "nsfw": "white",
         "media_type": "ona",
         "status": "currently_airing",
@@ -12089,7 +12089,7 @@
         "end_date": "2024-03-30",
         "mean": 7.79,
         "rank": 1228,
-        "popularity": 11630,
+        "popularity": 11633,
         "nsfw": "white",
         "media_type": "ona",
         "status": "finished_airing",
@@ -12145,8 +12145,8 @@
         "num_episodes": 52,
         "start_date": "2026-04-16",
         "mean": 7.36,
-        "rank": 2888,
-        "popularity": 14730,
+        "rank": 2889,
+        "popularity": 14732,
         "nsfw": "white",
         "media_type": "ona",
         "status": "currently_airing",
@@ -12165,8 +12165,8 @@
         "id": 19815,
         "title": "No Game No Life",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1074/111944.jpg",
-          "large": "https://cdn.myanimelist.net/images/anime/1074/111944l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/anime/1074/111944.webp",
+          "large": "https://cdn.myanimelist.net/images/anime/1074/111944l.webp"
         },
         "alternative_titles": {
           "synonyms": [
@@ -12256,7 +12256,7 @@
         "start_date": "2017-07-15",
         "end_date": "2017-07-15",
         "mean": 8.16,
-        "rank": 521,
+        "rank": 522,
         "popularity": 213,
         "nsfw": "white",
         "media_type": "movie",
@@ -12276,8 +12276,8 @@
         "id": 20507,
         "title": "Noragami",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1886/128266.jpg",
-          "large": "https://cdn.myanimelist.net/images/anime/1886/128266l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/anime/1886/128266.webp",
+          "large": "https://cdn.myanimelist.net/images/anime/1886/128266l.webp"
         },
         "alternative_titles": {
           "synonyms": [],
@@ -12327,8 +12327,8 @@
         "id": 61549,
         "title": "Okiraku Ryoushu no Tanoshii Ryouchi Bouei: Seisankei Majutsu de Na mo Naki Mura wo Saikyou no Jousai Toshi ni",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1264/153908.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/1264/153908l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/1264/153908.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/1264/153908l.jpg"
         },
         "alternative_titles": {
           "synonyms": [
@@ -12357,7 +12357,7 @@
         "start_date": "2026-01-10",
         "end_date": "2026-03-28",
         "mean": 6.78,
-        "rank": 6281,
+        "rank": 6284,
         "popularity": 2540,
         "nsfw": "white",
         "media_type": "tv",
@@ -12378,8 +12378,8 @@
         "id": 5040,
         "title": "One Outs",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/7/21065.jpg",
-          "large": "https://cdn.myanimelist.net/images/anime/7/21065l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/anime/7/21065.webp",
+          "large": "https://cdn.myanimelist.net/images/anime/7/21065l.webp"
         },
         "alternative_titles": {
           "synonyms": [
@@ -12672,8 +12672,8 @@
         "id": 57058,
         "title": "Ore wa Subete wo \"Parry\" suru: Gyaku Kanchigai no Sekai Saikyou wa Boukensha ni Naritai",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1747/143101.jpg",
-          "large": "https://cdn.myanimelist.net/images/anime/1747/143101l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/anime/1747/143101.webp",
+          "large": "https://cdn.myanimelist.net/images/anime/1747/143101l.webp"
         },
         "alternative_titles": {
           "synonyms": [
@@ -12702,7 +12702,7 @@
         "start_date": "2024-07-05",
         "end_date": "2024-09-20",
         "mean": 6.86,
-        "rank": 5763,
+        "rank": 5764,
         "popularity": 1252,
         "nsfw": "white",
         "media_type": "tv",
@@ -12770,7 +12770,7 @@
         "start_date": "2022-04-03",
         "end_date": "2022-06-19",
         "mean": 7.3,
-        "rank": 3219,
+        "rank": 3220,
         "popularity": 673,
         "nsfw": "white",
         "media_type": "tv",
@@ -12835,8 +12835,8 @@
         "start_date": "2026-07-08",
         "end_date": "2026-09-23",
         "mean": 6.91,
-        "rank": 5445,
-        "popularity": 2022,
+        "rank": 5450,
+        "popularity": 2021,
         "nsfw": "white",
         "media_type": "tv",
         "status": "finished_airing",
@@ -12884,8 +12884,8 @@
         "start_date": "2007-04-04",
         "end_date": "2007-09-26",
         "mean": 7.52,
-        "rank": 2157,
-        "popularity": 3888,
+        "rank": 2156,
+        "popularity": 3889,
         "nsfw": "white",
         "media_type": "tv",
         "status": "finished_airing",
@@ -12987,7 +12987,7 @@
         "start_date": "2018-01-09",
         "end_date": "2018-04-03",
         "mean": 7.75,
-        "rank": 1339,
+        "rank": 1338,
         "popularity": 161,
         "nsfw": "white",
         "media_type": "tv",
@@ -13155,7 +13155,7 @@
         "start_date": "2015-04-04",
         "end_date": "2015-06-20",
         "mean": 7.49,
-        "rank": 2290,
+        "rank": 2289,
         "popularity": 105,
         "nsfw": "white",
         "media_type": "tv",
@@ -13207,7 +13207,7 @@
         "start_date": "2009-04-03",
         "end_date": "2009-09-25",
         "mean": 7.64,
-        "rank": 1680,
+        "rank": 1682,
         "popularity": 595,
         "nsfw": "white",
         "media_type": "tv",
@@ -13227,8 +13227,8 @@
         "id": 50380,
         "title": "Paripi Koumei",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1970/122297.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/1970/122297l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/1970/122297.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/1970/122297l.jpg"
         },
         "alternative_titles": {
           "synonyms": [
@@ -13264,7 +13264,7 @@
         "start_date": "2022-04-05",
         "end_date": "2022-06-21",
         "mean": 8.08,
-        "rank": 651,
+        "rank": 650,
         "popularity": 866,
         "nsfw": "white",
         "media_type": "tv",
@@ -13409,8 +13409,8 @@
         "id": 45,
         "title": "Rurouni Kenshin: Meiji Kenkaku Romantan",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1346/119505.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/1346/119505l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/1346/119505.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/1346/119505l.jpg"
         },
         "alternative_titles": {
           "synonyms": [
@@ -13471,8 +13471,8 @@
         "id": 48761,
         "title": "Saihate no Paladin",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1176/118382.jpg",
-          "large": "https://cdn.myanimelist.net/images/anime/1176/118382l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/anime/1176/118382.webp",
+          "large": "https://cdn.myanimelist.net/images/anime/1176/118382l.webp"
         },
         "alternative_titles": {
           "synonyms": [
@@ -13566,7 +13566,7 @@
         "start_date": "2023-01-07",
         "end_date": "2023-04-01",
         "mean": 7.08,
-        "rank": 4575,
+        "rank": 4577,
         "popularity": 991,
         "nsfw": "white",
         "media_type": "tv",
@@ -13586,8 +13586,8 @@
         "id": 56845,
         "title": "Saikyou Tank no Meikyuu Kouryaku: Tairyoku 9999 no Rare Skill-mochi Tank, Yuusha Party wo Tsuihou sareru",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1384/140829.jpg",
-          "large": "https://cdn.myanimelist.net/images/anime/1384/140829l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/anime/1384/140829.webp",
+          "large": "https://cdn.myanimelist.net/images/anime/1384/140829l.webp"
         },
         "alternative_titles": {
           "synonyms": [
@@ -13615,7 +13615,7 @@
         "start_date": "2024-01-07",
         "end_date": "2024-03-24",
         "mean": 6.14,
-        "rank": 10372,
+        "rank": 10377,
         "popularity": 2355,
         "nsfw": "white",
         "media_type": "tv",
@@ -13635,8 +13635,8 @@
         "id": 6171,
         "title": "Saint Seiya: The Lost Canvas - Meiou Shinwa",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/8/75546.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/8/75546l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/8/75546.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/8/75546l.jpg"
         },
         "alternative_titles": {
           "synonyms": [],
@@ -13675,7 +13675,7 @@
         "end_date": "2010-04-21",
         "mean": 8.01,
         "rank": 765,
-        "popularity": 2204,
+        "popularity": 2207,
         "nsfw": "white",
         "media_type": "ova",
         "status": "finished_airing",
@@ -13731,7 +13731,7 @@
         "start_date": "2023-10-03",
         "end_date": "2023-12-19",
         "mean": 6.21,
-        "rank": 9968,
+        "rank": 9971,
         "popularity": 1526,
         "nsfw": "white",
         "media_type": "tv",
@@ -13752,8 +13752,8 @@
         "id": 47790,
         "title": "Sekai Saikou no Ansatsusha, Isekai Kizoku ni Tensei suru",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1928/117620.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/1928/117620l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/1928/117620.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/1928/117620l.jpg"
         },
         "alternative_titles": {
           "synonyms": [
@@ -13798,7 +13798,7 @@
         "start_date": "2021-10-06",
         "end_date": "2021-12-22",
         "mean": 7.3,
-        "rank": 3231,
+        "rank": 3232,
         "popularity": 380,
         "nsfw": "white",
         "media_type": "tv",
@@ -13899,8 +13899,8 @@
         "num_episodes": 26,
         "start_date": "2022-04-28",
         "end_date": "2022-09-29",
-        "mean": 8.09,
-        "rank": 630,
+        "mean": 8.08,
+        "rank": 651,
         "popularity": 7014,
         "nsfw": "white",
         "media_type": "ona",
@@ -13950,7 +13950,7 @@
         "end_date": "2026-04-23",
         "mean": 8.26,
         "rank": 383,
-        "popularity": 8056,
+        "popularity": 8057,
         "nsfw": "white",
         "media_type": "ona",
         "status": "finished_airing",
@@ -13969,8 +13969,8 @@
         "id": 1559,
         "title": "Shijou Saikyou no Deshi Kenichi",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/9/75515.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/9/75515l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/9/75515.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/9/75515l.jpg"
         },
         "alternative_titles": {
           "synonyms": [
@@ -14026,8 +14026,8 @@
         "id": 44037,
         "title": "Shin no Nakama ja Nai to Yuusha no Party wo Oidasareta node, Henkyou de Slow Life suru Koto ni Shimashita",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1723/117854.jpg",
-          "large": "https://cdn.myanimelist.net/images/anime/1723/117854l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/anime/1723/117854.webp",
+          "large": "https://cdn.myanimelist.net/images/anime/1723/117854l.webp"
         },
         "alternative_titles": {
           "synonyms": [
@@ -14052,7 +14052,7 @@
         "start_date": "2021-10-06",
         "end_date": "2021-12-29",
         "mean": 6.91,
-        "rank": 5459,
+        "rank": 5464,
         "popularity": 696,
         "nsfw": "white",
         "media_type": "tv",
@@ -14073,8 +14073,8 @@
         "id": 53488,
         "title": "Shin no Nakama ja Nai to Yuusha no Party wo Oidasareta node, Henkyou de Slow Life suru Koto ni Shimashita 2nd",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1873/139792.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/1873/139792l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/1873/139792.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/1873/139792l.jpg"
         },
         "alternative_titles": {
           "synonyms": [
@@ -14098,7 +14098,7 @@
         "start_date": "2024-01-07",
         "end_date": "2024-03-24",
         "mean": 6.76,
-        "rank": 6419,
+        "rank": 6423,
         "popularity": 1689,
         "nsfw": "white",
         "media_type": "tv",
@@ -14120,8 +14120,8 @@
         "id": 16498,
         "title": "Shingeki no Kyojin",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/10/47347.jpg",
-          "large": "https://cdn.myanimelist.net/images/anime/10/47347l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/anime/10/47347.webp",
+          "large": "https://cdn.myanimelist.net/images/anime/10/47347l.webp"
         },
         "alternative_titles": {
           "synonyms": [
@@ -14233,7 +14233,7 @@
         "start_date": "2017-04-01",
         "end_date": "2017-06-17",
         "mean": 8.55,
-        "rank": 144,
+        "rank": 143,
         "popularity": 12,
         "nsfw": "white",
         "media_type": "tv",
@@ -14449,8 +14449,8 @@
         "id": 51535,
         "title": "Shingeki no Kyojin: The Final Season - Kanketsu-hen",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1279/131078.jpg",
-          "large": "https://cdn.myanimelist.net/images/anime/1279/131078l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/anime/1279/131078.webp",
+          "large": "https://cdn.myanimelist.net/images/anime/1279/131078l.webp"
         },
         "alternative_titles": {
           "synonyms": [
@@ -14610,7 +14610,7 @@
         "end_date": "2025-12-19",
         "mean": 7.06,
         "rank": 4676,
-        "popularity": 1838,
+        "popularity": 1837,
         "nsfw": "white",
         "media_type": "tv",
         "status": "finished_airing",
@@ -14659,7 +14659,7 @@
         "start_date": "2024-07-02",
         "end_date": "2024-09-24",
         "mean": 7.34,
-        "rank": 3014,
+        "rank": 3015,
         "popularity": 1299,
         "nsfw": "white",
         "media_type": "tv",
@@ -14719,7 +14719,7 @@
         "end_date": "2023-04-06",
         "mean": 7.61,
         "rank": 1786,
-        "popularity": 11175,
+        "popularity": 11170,
         "nsfw": "white",
         "media_type": "ona",
         "status": "finished_airing",
@@ -14775,8 +14775,8 @@
         "start_date": "2023-12-14",
         "end_date": "2024-05-30",
         "mean": 7.62,
-        "rank": 1750,
-        "popularity": 12348,
+        "rank": 1752,
+        "popularity": 12349,
         "nsfw": "white",
         "media_type": "ona",
         "status": "finished_airing",
@@ -14959,8 +14959,8 @@
         "id": 44942,
         "title": "Shuumatsu no Walküre",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1456/115123.jpg",
-          "large": "https://cdn.myanimelist.net/images/anime/1456/115123l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/anime/1456/115123.webp",
+          "large": "https://cdn.myanimelist.net/images/anime/1456/115123l.webp"
         },
         "alternative_titles": {
           "synonyms": [
@@ -15002,7 +15002,7 @@
         "start_date": "2021-06-17",
         "end_date": "2021-06-17",
         "mean": 6.84,
-        "rank": 5891,
+        "rank": 5893,
         "popularity": 683,
         "nsfw": "white",
         "media_type": "ona",
@@ -15086,8 +15086,8 @@
         "id": 48736,
         "title": "Sono Bisque Doll wa Koi wo Suru",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1179/119897.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/1179/119897l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/1179/119897.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/1179/119897l.jpg"
         },
         "alternative_titles": {
           "synonyms": [
@@ -15120,7 +15120,7 @@
         "start_date": "2022-01-09",
         "end_date": "2022-03-27",
         "mean": 8.11,
-        "rank": 600,
+        "rank": 601,
         "popularity": 112,
         "nsfw": "white",
         "media_type": "tv",
@@ -15141,8 +15141,8 @@
         "id": 3588,
         "title": "Soul Eater",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1071/149486.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/1071/149486l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/1071/149486.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/1071/149486l.jpg"
         },
         "alternative_titles": {
           "synonyms": [],
@@ -15255,8 +15255,8 @@
         "id": 59978,
         "title": "Sousou no Frieren 2nd Season",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1921/154528.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/1921/154528l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/1921/154528.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/1921/154528l.jpg"
         },
         "alternative_titles": {
           "synonyms": [
@@ -15308,8 +15308,8 @@
         "id": 61174,
         "title": "Sozai Saishuka no Isekai Ryokouki",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1289/151136.jpg",
-          "large": "https://cdn.myanimelist.net/images/anime/1289/151136l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/anime/1289/151136.webp",
+          "large": "https://cdn.myanimelist.net/images/anime/1289/151136l.webp"
         },
         "alternative_titles": {
           "synonyms": [
@@ -15337,7 +15337,7 @@
         "start_date": "2025-10-07",
         "end_date": "2025-12-23",
         "mean": 6.13,
-        "rank": 10449,
+        "rank": 10451,
         "popularity": 2654,
         "nsfw": "white",
         "media_type": "tv",
@@ -15359,8 +15359,8 @@
         "id": 50265,
         "title": "Spy x Family",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1441/122795.jpg",
-          "large": "https://cdn.myanimelist.net/images/anime/1441/122795l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/anime/1441/122795.webp",
+          "large": "https://cdn.myanimelist.net/images/anime/1441/122795l.webp"
         },
         "alternative_titles": {
           "synonyms": [],
@@ -15473,8 +15473,8 @@
         "id": 2418,
         "title": "Stranger: Mukou Hadan",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/9/87066.jpg",
-          "large": "https://cdn.myanimelist.net/images/anime/9/87066l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/anime/9/87066.webp",
+          "large": "https://cdn.myanimelist.net/images/anime/9/87066l.webp"
         },
         "alternative_titles": {
           "synonyms": [],
@@ -15562,7 +15562,7 @@
         "start_date": "2012-07-08",
         "end_date": "2012-12-23",
         "mean": 7.23,
-        "rank": 3668,
+        "rank": 3671,
         "popularity": 7,
         "nsfw": "white",
         "media_type": "tv",
@@ -15582,8 +15582,8 @@
         "id": 36474,
         "title": "Sword Art Online: Alicization",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1993/93837.jpg",
-          "large": "https://cdn.myanimelist.net/images/anime/1993/93837l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/anime/1993/93837.webp",
+          "large": "https://cdn.myanimelist.net/images/anime/1993/93837l.webp"
         },
         "alternative_titles": {
           "synonyms": [
@@ -15789,7 +15789,7 @@
         "start_date": "2022-04-06",
         "end_date": "2022-06-29",
         "mean": 6.53,
-        "rank": 7977,
+        "rank": 7978,
         "popularity": 249,
         "nsfw": "white",
         "media_type": "tv",
@@ -15847,7 +15847,7 @@
         "start_date": "2023-10-06",
         "end_date": "2023-12-22",
         "mean": 7.07,
-        "rank": 4616,
+        "rank": 4619,
         "popularity": 490,
         "nsfw": "white",
         "media_type": "tv",
@@ -15924,8 +15924,8 @@
         "id": 4565,
         "title": "Tengen Toppa Gurren Lagann Movie 2: Lagann-hen",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/12/19698.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/12/19698l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/12/19698.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/12/19698l.jpg"
         },
         "alternative_titles": {
           "synonyms": [
@@ -16027,8 +16027,8 @@
         "id": 5751,
         "title": "Tennis no Oujisama: Another Story - Kako to Mirai no Message",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1907/133535.jpg",
-          "large": "https://cdn.myanimelist.net/images/anime/1907/133535l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/anime/1907/133535.webp",
+          "large": "https://cdn.myanimelist.net/images/anime/1907/133535l.webp"
         },
         "alternative_titles": {
           "synonyms": [
@@ -16176,8 +16176,8 @@
         "id": 4053,
         "title": "Tennis no Oujisama: Zenkoku Taikai-hen - Final",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1142/133867.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/1142/133867l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/1142/133867.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/1142/133867l.jpg"
         },
         "alternative_titles": {
           "synonyms": [],
@@ -16199,7 +16199,7 @@
         "start_date": "2008-04-25",
         "end_date": "2009-01-23",
         "mean": 7.95,
-        "rank": 863,
+        "rank": 864,
         "popularity": 4250,
         "nsfw": "white",
         "media_type": "ova",
@@ -16219,8 +16219,8 @@
         "id": 2752,
         "title": "Tennis no Oujisama: Zenkoku Taikai-hen - Semifinal",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1640/133533.jpg",
-          "large": "https://cdn.myanimelist.net/images/anime/1640/133533l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/anime/1640/133533.webp",
+          "large": "https://cdn.myanimelist.net/images/anime/1640/133533l.webp"
         },
         "alternative_titles": {
           "synonyms": [
@@ -16265,8 +16265,8 @@
         "id": 47163,
         "title": "Tensei Kenja no Isekai Life: Dai-2 no Shokugyou wo Ete, Sekai Saikyou ni Narimashita",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1563/148868.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/1563/148868l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/1563/148868.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/1563/148868l.jpg"
         },
         "alternative_titles": {
           "synonyms": [
@@ -16298,7 +16298,7 @@
         "start_date": "2022-07-04",
         "end_date": "2022-09-12",
         "mean": 6.32,
-        "rank": 9313,
+        "rank": 9318,
         "popularity": 1114,
         "nsfw": "white",
         "media_type": "tv",
@@ -16318,8 +16318,8 @@
         "id": 53516,
         "title": "Tensei shitara Dainana Ouji Datta node, Kimama ni Majutsu wo Kiwamemasu",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1580/141243.jpg",
-          "large": "https://cdn.myanimelist.net/images/anime/1580/141243l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/anime/1580/141243.webp",
+          "large": "https://cdn.myanimelist.net/images/anime/1580/141243l.webp"
         },
         "alternative_titles": {
           "synonyms": [
@@ -16405,8 +16405,8 @@
         "start_date": "2026-01-10",
         "end_date": "2026-03-28",
         "mean": 6.43,
-        "rank": 8630,
-        "popularity": 3544,
+        "rank": 8632,
+        "popularity": 3542,
         "nsfw": "white",
         "media_type": "tv",
         "status": "finished_airing",
@@ -16487,8 +16487,8 @@
         "id": 39551,
         "title": "Tensei shitara Slime Datta Ken 2nd Season",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1271/109841.jpg",
-          "large": "https://cdn.myanimelist.net/images/anime/1271/109841l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/anime/1271/109841.webp",
+          "large": "https://cdn.myanimelist.net/images/anime/1271/109841l.webp"
         },
         "alternative_titles": {
           "synonyms": [
@@ -16609,8 +16609,8 @@
         "id": 53580,
         "title": "Tensei shitara Slime Datta Ken 3rd Season",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1211/143476.jpg",
-          "large": "https://cdn.myanimelist.net/images/anime/1211/143476l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/anime/1211/143476.webp",
+          "large": "https://cdn.myanimelist.net/images/anime/1211/143476l.webp"
         },
         "alternative_titles": {
           "synonyms": [
@@ -16650,7 +16650,7 @@
         "start_date": "2024-04-05",
         "end_date": "2024-09-27",
         "mean": 7.72,
-        "rank": 1439,
+        "rank": 1438,
         "popularity": 518,
         "nsfw": "white",
         "media_type": "tv",
@@ -16714,7 +16714,7 @@
         "end_date": "2026-09-25",
         "mean": 8.21,
         "rank": 449,
-        "popularity": 1003,
+        "popularity": 1002,
         "nsfw": "white",
         "media_type": "tv",
         "status": "finished_airing",
@@ -16733,8 +16733,8 @@
         "id": 41353,
         "title": "The God of High School",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1722/107269.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/1722/107269l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/1722/107269.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/1722/107269l.jpg"
         },
         "alternative_titles": {
           "synonyms": [
@@ -16768,7 +16768,7 @@
         "start_date": "2020-07-06",
         "end_date": "2020-09-28",
         "mean": 7.07,
-        "rank": 4617,
+        "rank": 4620,
         "popularity": 193,
         "nsfw": "white",
         "media_type": "tv",
@@ -16819,7 +16819,7 @@
         "start_date": "2024-04-14",
         "end_date": "2024-06-30",
         "mean": 6.47,
-        "rank": 8370,
+        "rank": 8371,
         "popularity": 1716,
         "nsfw": "white",
         "media_type": "tv",
@@ -16840,8 +16840,8 @@
         "id": 22319,
         "title": "Tokyo Ghoul",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1498/134443.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/1498/134443l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/1498/134443.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/1498/134443l.jpg"
         },
         "alternative_titles": {
           "synonyms": [
@@ -17061,8 +17061,8 @@
         "id": 10033,
         "title": "Toriko",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1757/100671.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/1757/100671l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/1757/100671.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/1757/100671l.jpg"
         },
         "alternative_titles": {
           "synonyms": [
@@ -17104,7 +17104,7 @@
         "start_date": "2011-04-03",
         "end_date": "2014-03-30",
         "mean": 7.52,
-        "rank": 2166,
+        "rank": 2167,
         "popularity": 1897,
         "nsfw": "white",
         "media_type": "tv",
@@ -17179,8 +17179,8 @@
         "id": 25157,
         "title": "Trinity Seven",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/12/67795.jpg",
-          "large": "https://cdn.myanimelist.net/images/anime/12/67795l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/anime/12/67795.webp",
+          "large": "https://cdn.myanimelist.net/images/anime/12/67795l.webp"
         },
         "alternative_titles": {
           "synonyms": [],
@@ -17226,7 +17226,7 @@
         "start_date": "2014-10-08",
         "end_date": "2014-12-24",
         "mean": 7.02,
-        "rank": 4890,
+        "rank": 4892,
         "popularity": 234,
         "nsfw": "white",
         "media_type": "tv",
@@ -17287,7 +17287,7 @@
         "start_date": "2005-04-09",
         "end_date": "2005-10-15",
         "mean": 7.52,
-        "rank": 2167,
+        "rank": 2168,
         "popularity": 1204,
         "nsfw": "white",
         "media_type": "tv",
@@ -17307,8 +17307,8 @@
         "id": 969,
         "title": "Tsubasa Chronicle 2nd Season",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/4/6554.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/4/6554l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/4/6554.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/4/6554l.jpg"
         },
         "alternative_titles": {
           "synonyms": [
@@ -17349,7 +17349,7 @@
         "start_date": "2006-04-29",
         "end_date": "2006-11-04",
         "mean": 7.58,
-        "rank": 1913,
+        "rank": 1914,
         "popularity": 2126,
         "nsfw": "white",
         "media_type": "tv",
@@ -17465,7 +17465,7 @@
         "end_date": "2024-09-29",
         "mean": 7.85,
         "rank": 1073,
-        "popularity": 632,
+        "popularity": 630,
         "nsfw": "white",
         "media_type": "tv",
         "status": "finished_airing",
@@ -17522,7 +17522,7 @@
         "end_date": "2026-12-25",
         "mean": 6.8,
         "rank": 6172,
-        "popularity": 2210,
+        "popularity": 2206,
         "nsfw": "white",
         "media_type": "tv",
         "status": "currently_airing",
@@ -17579,7 +17579,7 @@
         "start_date": "2021-07-07",
         "end_date": "2021-09-22",
         "mean": 7.71,
-        "rank": 1471,
+        "rank": 1470,
         "popularity": 443,
         "nsfw": "white",
         "media_type": "tv",
@@ -17600,8 +17600,8 @@
         "id": 49889,
         "title": "Tsuki ga Michibiku Isekai Douchuu 2nd Season",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1794/142621.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/1794/142621l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/1794/142621.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/1794/142621l.jpg"
         },
         "alternative_titles": {
           "synonyms": [],
@@ -17635,7 +17635,7 @@
         "start_date": "2024-01-08",
         "end_date": "2024-06-24",
         "mean": 7.84,
-        "rank": 1102,
+        "rank": 1101,
         "popularity": 815,
         "nsfw": "white",
         "media_type": "tv",
@@ -17693,7 +17693,7 @@
         "end_date": "2021-05-16",
         "mean": 8.06,
         "rank": 680,
-        "popularity": 6572,
+        "popularity": 6573,
         "nsfw": "white",
         "media_type": "ona",
         "status": "finished_airing",
@@ -17712,8 +17712,8 @@
         "id": 49571,
         "title": "Tunshi Xingkong 2nd Season",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1558/117008.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/1558/117008l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/1558/117008.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/1558/117008l.jpg"
         },
         "alternative_titles": {
           "synonyms": [
@@ -17751,7 +17751,7 @@
         "end_date": "2022-09-07",
         "mean": 8.28,
         "rank": 364,
-        "popularity": 7584,
+        "popularity": 7587,
         "nsfw": "white",
         "media_type": "ona",
         "status": "finished_airing",
@@ -17806,8 +17806,8 @@
         "start_date": "2022-09-14",
         "end_date": "2023-04-26",
         "mean": 8.35,
-        "rank": 289,
-        "popularity": 9299,
+        "rank": 290,
+        "popularity": 9302,
         "nsfw": "white",
         "media_type": "ona",
         "status": "finished_airing",
@@ -17866,7 +17866,7 @@
         "start_date": "2023-10-03",
         "mean": 8.32,
         "rank": 320,
-        "popularity": 8710,
+        "popularity": 8711,
         "nsfw": "white",
         "media_type": "ona",
         "status": "currently_airing",
@@ -17924,7 +17924,7 @@
         "end_date": "2024-12-07",
         "mean": 8.02,
         "rank": 751,
-        "popularity": 12290,
+        "popularity": 12291,
         "nsfw": "white",
         "media_type": "ona",
         "status": "finished_airing",
@@ -17978,7 +17978,7 @@
         "start_date": "2005-04-04",
         "end_date": "2006-03-27",
         "mean": 7.72,
-        "rank": 1443,
+        "rank": 1442,
         "popularity": 2078,
         "nsfw": "white",
         "media_type": "tv",
@@ -17998,8 +17998,8 @@
         "id": 37521,
         "title": "Vinland Saga",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1500/103005.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/1500/103005l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/1500/103005.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/1500/103005l.jpg"
         },
         "alternative_titles": {
           "synonyms": [],
@@ -18058,8 +18058,8 @@
         "id": 49387,
         "title": "Vinland Saga Season 2",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1170/124312.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/1170/124312l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/1170/124312.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/1170/124312l.jpg"
         },
         "alternative_titles": {
           "synonyms": [],
@@ -18098,7 +18098,7 @@
         "end_date": "2023-06-20",
         "mean": 8.83,
         "rank": 36,
-        "popularity": 239,
+        "popularity": 238,
         "nsfw": "white",
         "media_type": "tv",
         "status": "finished_airing",
@@ -18119,8 +18119,8 @@
         "id": 33352,
         "title": "Violet Evergarden",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1795/95088.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/1795/95088l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/1795/95088.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/1795/95088l.jpg"
         },
         "alternative_titles": {
           "synonyms": [],
@@ -18189,8 +18189,8 @@
         "start_date": "2021-04-06",
         "end_date": "2021-09-18",
         "mean": 7.2,
-        "rank": 3865,
-        "popularity": 10271,
+        "rank": 3868,
+        "popularity": 10273,
         "nsfw": "white",
         "media_type": "ona",
         "status": "finished_airing",
@@ -18246,7 +18246,7 @@
         "end_date": "2024-10-01",
         "mean": 7.29,
         "rank": 3302,
-        "popularity": 11756,
+        "popularity": 11758,
         "nsfw": "white",
         "media_type": "ona",
         "status": "finished_airing",
@@ -18303,8 +18303,8 @@
         "start_date": "2020-12-21",
         "end_date": "2021-06-18",
         "mean": 7.35,
-        "rank": 2969,
-        "popularity": 10936,
+        "rank": 2970,
+        "popularity": 10939,
         "nsfw": "white",
         "media_type": "ona",
         "status": "finished_airing",
@@ -18466,7 +18466,7 @@
         "start_date": "2019-01-27",
         "end_date": "2019-04-07",
         "mean": 7.41,
-        "rank": 2676,
+        "rank": 2677,
         "popularity": 7472,
         "nsfw": "white",
         "media_type": "ona",
@@ -18528,7 +18528,7 @@
         "end_date": "2020-09-20",
         "mean": 7.66,
         "rank": 1623,
-        "popularity": 8924,
+        "popularity": 8925,
         "nsfw": "white",
         "media_type": "ona",
         "status": "finished_airing",
@@ -18585,7 +18585,7 @@
         "end_date": "2022-07-10",
         "mean": 7.85,
         "rank": 1075,
-        "popularity": 9304,
+        "popularity": 9305,
         "nsfw": "white",
         "media_type": "ona",
         "status": "finished_airing",
@@ -18604,8 +18604,8 @@
         "id": 57183,
         "title": "Wu Dong Qian Kun 4th Season",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1323/153745.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/1323/153745l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/1323/153745.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/1323/153745l.jpg"
         },
         "alternative_titles": {
           "synonyms": [
@@ -18640,8 +18640,8 @@
         "num_episodes": 12,
         "start_date": "2023-11-25",
         "end_date": "2023-12-09",
-        "mean": 7.85,
-        "rank": 1076,
+        "mean": 7.86,
+        "rank": 1056,
         "popularity": 11207,
         "nsfw": "white",
         "media_type": "ona",
@@ -18700,7 +18700,7 @@
         "end_date": "2025-01-16",
         "mean": 7.91,
         "rank": 942,
-        "popularity": 11935,
+        "popularity": 11930,
         "nsfw": "white",
         "media_type": "ona",
         "status": "finished_airing",
@@ -18755,8 +18755,8 @@
         "start_date": "2016-06-24",
         "end_date": "2017-08-24",
         "mean": 7.3,
-        "rank": 3243,
-        "popularity": 8946,
+        "rank": 3244,
+        "popularity": 8947,
         "nsfw": "white",
         "media_type": "ona",
         "status": "finished_airing",
@@ -18775,8 +18775,8 @@
         "id": 49398,
         "title": "Wu Geng Ji 4th Season",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1875/116414.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/1875/116414l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/1875/116414.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/1875/116414l.jpg"
         },
         "alternative_titles": {
           "synonyms": [
@@ -18810,8 +18810,8 @@
         "start_date": "2021-07-22",
         "end_date": "2021-12-23",
         "mean": 7,
-        "rank": 4986,
-        "popularity": 13038,
+        "rank": 4990,
+        "popularity": 13040,
         "nsfw": "white",
         "media_type": "ona",
         "status": "finished_airing",
@@ -18865,8 +18865,8 @@
         "start_date": "2023-01-03",
         "end_date": "2023-04-25",
         "mean": 6.83,
-        "rank": 5966,
-        "popularity": 15045,
+        "rank": 5967,
+        "popularity": 15051,
         "nsfw": "white",
         "media_type": "ona",
         "status": "finished_airing",
@@ -18885,8 +18885,8 @@
         "id": 38467,
         "title": "Wu Geng Ji: San Jie",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1732/105204.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/1732/105204l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/1732/105204.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/1732/105204l.jpg"
         },
         "alternative_titles": {
           "synonyms": [
@@ -18921,8 +18921,8 @@
         "start_date": "2019-12-20",
         "end_date": "2020-10-09",
         "mean": 7.28,
-        "rank": 3352,
-        "popularity": 11392,
+        "rank": 3355,
+        "popularity": 11394,
         "nsfw": "white",
         "media_type": "ona",
         "status": "finished_airing",
@@ -19094,7 +19094,7 @@
         "start_date": "2023-09-25",
         "mean": 8.48,
         "rank": 182,
-        "popularity": 6577,
+        "popularity": 6574,
         "nsfw": "white",
         "media_type": "ona",
         "status": "currently_airing",
@@ -19154,8 +19154,8 @@
         "start_date": "2023-03-19",
         "end_date": "2023-09-03",
         "mean": 7.23,
-        "rank": 3676,
-        "popularity": 11773,
+        "rank": 3680,
+        "popularity": 11772,
         "nsfw": "white",
         "media_type": "ona",
         "status": "finished_airing",
@@ -19231,8 +19231,8 @@
         "id": 44410,
         "title": "Xing Hai Qishi",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1505/116189.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/1505/116189l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/1505/116189.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/1505/116189l.jpg"
         },
         "alternative_titles": {
           "synonyms": [
@@ -19260,8 +19260,8 @@
         "start_date": "2020-12-30",
         "end_date": "2021-02-03",
         "mean": 6.84,
-        "rank": 5903,
-        "popularity": 13058,
+        "rank": 5904,
+        "popularity": 13061,
         "nsfw": "white",
         "media_type": "ona",
         "status": "finished_airing",
@@ -19280,8 +19280,8 @@
         "id": 51390,
         "title": "Xing Yu Siwan Nian",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1176/126778.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/1176/126778l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/1176/126778.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/1176/126778l.jpg"
         },
         "alternative_titles": {
           "synonyms": [
@@ -19313,7 +19313,7 @@
         "end_date": "2023-01-10",
         "mean": 7.65,
         "rank": 1659,
-        "popularity": 11385,
+        "popularity": 11387,
         "nsfw": "white",
         "media_type": "ona",
         "status": "finished_airing",
@@ -19374,8 +19374,8 @@
         "start_date": "2018-10-05",
         "end_date": "2018-12-14",
         "mean": 7.5,
-        "rank": 2254,
-        "popularity": 7446,
+        "rank": 2253,
+        "popularity": 7448,
         "nsfw": "white",
         "media_type": "ona",
         "status": "finished_airing",
@@ -19394,8 +19394,8 @@
         "id": 41528,
         "title": "Xingchen Bian 2nd Season",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1548/107365.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/1548/107365l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/1548/107365.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/1548/107365l.jpg"
         },
         "alternative_titles": {
           "synonyms": [
@@ -19439,8 +19439,8 @@
         "start_date": "2020-05-03",
         "end_date": "2020-05-31",
         "mean": 7.36,
-        "rank": 2911,
-        "popularity": 9334,
+        "rank": 2912,
+        "popularity": 9333,
         "nsfw": "white",
         "media_type": "ona",
         "status": "finished_airing",
@@ -19503,8 +19503,8 @@
         "start_date": "2021-09-05",
         "end_date": "2021-10-03",
         "mean": 7.47,
-        "rank": 2386,
-        "popularity": 10291,
+        "rank": 2387,
+        "popularity": 10293,
         "nsfw": "white",
         "media_type": "ona",
         "status": "finished_airing",
@@ -19567,7 +19567,7 @@
         "start_date": "2022-12-26",
         "end_date": "2023-07-31",
         "mean": 7.71,
-        "rank": 1473,
+        "rank": 1472,
         "popularity": 11565,
         "nsfw": "white",
         "media_type": "ona",
@@ -19632,7 +19632,7 @@
         "end_date": "2025-07-17",
         "mean": 7.89,
         "rank": 983,
-        "popularity": 13340,
+        "popularity": 13339,
         "nsfw": "white",
         "media_type": "ona",
         "status": "finished_airing",
@@ -19651,8 +19651,8 @@
         "id": 38741,
         "title": "Xue Ying Ling Zhu",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1761/124124.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/1761/124124l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/1761/124124.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/1761/124124l.jpg"
         },
         "alternative_titles": {
           "synonyms": [
@@ -19694,7 +19694,7 @@
         "start_date": "2018-12-20",
         "end_date": "2019-06-06",
         "mean": 7.35,
-        "rank": 2971,
+        "rank": 2972,
         "popularity": 9309,
         "nsfw": "white",
         "media_type": "ona",
@@ -19756,8 +19756,8 @@
         "start_date": "2020-12-31",
         "end_date": "2021-03-04",
         "mean": 7.48,
-        "rank": 2343,
-        "popularity": 11564,
+        "rank": 2344,
+        "popularity": 11566,
         "nsfw": "white",
         "media_type": "ona",
         "status": "finished_airing",
@@ -19776,8 +19776,8 @@
         "id": 49569,
         "title": "Xue Ying Ling Zhu 3rd Season",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1070/156613.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/1070/156613l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/1070/156613.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/1070/156613l.jpg"
         },
         "alternative_titles": {
           "synonyms": [
@@ -19819,7 +19819,7 @@
         "end_date": "2022-06-13",
         "mean": 7.25,
         "rank": 3548,
-        "popularity": 12009,
+        "popularity": 12012,
         "nsfw": "white",
         "media_type": "ona",
         "status": "finished_airing",
@@ -19881,7 +19881,7 @@
         "start_date": "2020-01-02",
         "end_date": "2020-01-23",
         "mean": 7.41,
-        "rank": 2677,
+        "rank": 2678,
         "popularity": 11649,
         "nsfw": "white",
         "media_type": "ona",
@@ -19901,8 +19901,8 @@
         "id": 53126,
         "title": "Yamada-kun to Lv999 no Koi wo Suru",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1298/134178.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/1298/134178l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/1298/134178.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/1298/134178l.jpg"
         },
         "alternative_titles": {
           "synonyms": [
@@ -20047,7 +20047,7 @@
         "end_date": "2023-07-12",
         "mean": 8.19,
         "rank": 479,
-        "popularity": 7447,
+        "popularity": 7446,
         "nsfw": "white",
         "media_type": "ona",
         "status": "finished_airing",
@@ -20110,7 +20110,7 @@
         "end_date": "2025-07-22",
         "mean": 8.28,
         "rank": 366,
-        "popularity": 9800,
+        "popularity": 9803,
         "nsfw": "white",
         "media_type": "ona",
         "status": "finished_airing",
@@ -20168,7 +20168,7 @@
         "end_date": "2022-04-09",
         "mean": 7.45,
         "rank": 2481,
-        "popularity": 10637,
+        "popularity": 10640,
         "nsfw": "white",
         "media_type": "ona",
         "status": "finished_airing",
@@ -20225,8 +20225,8 @@
         "num_episodes": 16,
         "start_date": "2024-04-19",
         "end_date": "2024-07-19",
-        "mean": 7.57,
-        "rank": 1952,
+        "mean": 7.56,
+        "rank": 1995,
         "popularity": 12973,
         "nsfw": "white",
         "media_type": "ona",
@@ -20246,8 +20246,8 @@
         "id": 55684,
         "title": "Yong Sheng: Shi Nian Zhi Yue",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1590/156203.jpg",
-          "large": "https://cdn.myanimelist.net/images/anime/1590/156203l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/anime/1590/156203.webp",
+          "large": "https://cdn.myanimelist.net/images/anime/1590/156203l.webp"
         },
         "alternative_titles": {
           "synonyms": [
@@ -20285,8 +20285,8 @@
         "start_date": "2023-07-08",
         "end_date": "2023-09-16",
         "mean": 7.52,
-        "rank": 2173,
-        "popularity": 12326,
+        "rank": 2174,
+        "popularity": 12327,
         "nsfw": "white",
         "media_type": "ona",
         "status": "finished_airing",
@@ -20305,8 +20305,8 @@
         "id": 18179,
         "title": "Yowamushi Pedal",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/5/53211.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/5/53211l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/5/53211.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/5/53211l.jpg"
         },
         "alternative_titles": {
           "synonyms": [
@@ -20445,7 +20445,7 @@
         "start_date": "2000-04-18",
         "end_date": "2004-09-29",
         "mean": 7.52,
-        "rank": 2174,
+        "rank": 2175,
         "popularity": 634,
         "nsfw": "white",
         "media_type": "tv",
@@ -20465,8 +20465,8 @@
         "id": 392,
         "title": "Yuu☆Yuu☆Hakusho",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1228/111372.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/1228/111372l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/1228/111372.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/1228/111372l.jpg"
         },
         "alternative_titles": {
           "synonyms": [
@@ -20525,8 +20525,8 @@
         "id": 61128,
         "title": "Yuusha Party wo Oidasareta Kiyoubinbou",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1486/153135.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/1486/153135l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/1486/153135.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/1486/153135l.jpg"
         },
         "alternative_titles": {
           "synonyms": [
@@ -20554,8 +20554,8 @@
         "start_date": "2026-01-04",
         "end_date": "2026-03-22",
         "mean": 6.66,
-        "rank": 7112,
-        "popularity": 1724,
+        "rank": 7114,
+        "popularity": 1723,
         "nsfw": "white",
         "media_type": "tv",
         "status": "finished_airing",
@@ -20575,8 +20575,8 @@
         "id": 50175,
         "title": "Yuusha, Yamemasu",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1934/122301.jpg",
-          "large": "https://cdn.myanimelist.net/images/anime/1934/122301l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/anime/1934/122301.webp",
+          "large": "https://cdn.myanimelist.net/images/anime/1934/122301l.webp"
         },
         "alternative_titles": {
           "synonyms": [
@@ -20608,7 +20608,7 @@
         "start_date": "2022-04-05",
         "end_date": "2022-06-21",
         "mean": 6.99,
-        "rank": 5044,
+        "rank": 5047,
         "popularity": 772,
         "nsfw": "white",
         "media_type": "tv",
@@ -20665,7 +20665,7 @@
         "end_date": "2023-01-17",
         "mean": 7.55,
         "rank": 2050,
-        "popularity": 9138,
+        "popularity": 9141,
         "nsfw": "white",
         "media_type": "ona",
         "status": "finished_airing",
@@ -20723,7 +20723,7 @@
         "start_date": "2025-06-19",
         "mean": 8.09,
         "rank": 691,
-        "popularity": 4090,
+        "popularity": 4064,
         "nsfw": "white",
         "media_type": "manhwa",
         "status": "currently_publishing"
@@ -20743,8 +20743,8 @@
         "id": 172750,
         "title": "Absolute Regression",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/manga/2/308267.jpg",
-          "large": "https://cdn.myanimelist.net/images/manga/2/308267l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/manga/2/308267.webp",
+          "large": "https://cdn.myanimelist.net/images/manga/2/308267l.webp"
         },
         "alternative_titles": {
           "synonyms": [
@@ -20775,8 +20775,8 @@
         "num_chapters": 0,
         "start_date": "2024-07-29",
         "mean": 8.21,
-        "rank": 483,
-        "popularity": 1314,
+        "rank": 482,
+        "popularity": 1312,
         "nsfw": "white",
         "media_type": "manhwa",
         "status": "currently_publishing"
@@ -20834,8 +20834,8 @@
         "num_chapters": 0,
         "start_date": "2024-06-08",
         "mean": 7.59,
-        "rank": 2645,
-        "popularity": 1112,
+        "rank": 2646,
+        "popularity": 1110,
         "nsfw": "white",
         "media_type": "manhwa",
         "status": "currently_publishing"
@@ -20884,8 +20884,8 @@
         "num_chapters": 0,
         "start_date": "2021-06-14",
         "mean": 7.69,
-        "rank": 2014,
-        "popularity": 1242,
+        "rank": 2013,
+        "popularity": 1240,
         "nsfw": "white",
         "media_type": "manhwa",
         "status": "currently_publishing"
@@ -20939,7 +20939,7 @@
         "start_date": "2020-05-01",
         "mean": 8.01,
         "rank": 841,
-        "popularity": 976,
+        "popularity": 975,
         "nsfw": "white",
         "media_type": "manhwa",
         "status": "currently_publishing"
@@ -20988,7 +20988,7 @@
         "num_chapters": 0,
         "start_date": "2020-08-31",
         "mean": 7.75,
-        "rank": 1716,
+        "rank": 1715,
         "popularity": 574,
         "nsfw": "white",
         "media_type": "manhwa",
@@ -21033,8 +21033,8 @@
         "num_chapters": 0,
         "start_date": "2023-11-29",
         "mean": 7.74,
-        "rank": 1790,
-        "popularity": 2242,
+        "rank": 1791,
+        "popularity": 2241,
         "nsfw": "white",
         "media_type": "manhwa",
         "status": "currently_publishing"
@@ -21053,8 +21053,8 @@
         "id": 164754,
         "title": "Necromancer Academy and the Genius Summoner",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/manga/1/292639.webp",
-          "large": "https://cdn.myanimelist.net/images/manga/1/292639l.webp"
+          "medium": "https://cdn.myanimelist.net/images/manga/1/292639.jpg",
+          "large": "https://cdn.myanimelist.net/images/manga/1/292639l.jpg"
         },
         "alternative_titles": {
           "synonyms": [
@@ -21081,8 +21081,8 @@
         "num_chapters": 0,
         "start_date": "2023-10-07",
         "mean": 7.1,
-        "rank": 8271,
-        "popularity": 3249,
+        "rank": 8276,
+        "popularity": 3247,
         "nsfw": "white",
         "media_type": "manhwa",
         "status": "currently_publishing"
@@ -21101,8 +21101,8 @@
         "id": 152612,
         "title": "Returning With Absolutely Nothing",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/manga/2/270200.jpg",
-          "large": "https://cdn.myanimelist.net/images/manga/2/270200l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/manga/2/270200.webp",
+          "large": "https://cdn.myanimelist.net/images/manga/2/270200l.webp"
         },
         "alternative_titles": {
           "synonyms": [
@@ -21136,7 +21136,7 @@
         "start_date": "2022-03-27",
         "end_date": "2025-12-04",
         "mean": 7.43,
-        "rank": 3890,
+        "rank": 3888,
         "popularity": 2114,
         "nsfw": "white",
         "media_type": "manhwa",
@@ -21157,8 +21157,8 @@
         "id": 121496,
         "title": "Solo Leveling",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/manga/3/222295.jpg",
-          "large": "https://cdn.myanimelist.net/images/manga/3/222295l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/manga/3/222295.webp",
+          "large": "https://cdn.myanimelist.net/images/manga/3/222295l.webp"
         },
         "alternative_titles": {
           "synonyms": [
@@ -21251,8 +21251,8 @@
         "num_chapters": 0,
         "start_date": "2023-08-29",
         "mean": 6.56,
-        "rank": 17652,
-        "popularity": 4585,
+        "rank": 17653,
+        "popularity": 4580,
         "nsfw": "white",
         "media_type": "manhwa",
         "status": "currently_publishing"
@@ -21271,8 +21271,8 @@
         "id": 67617,
         "title": "Tate no Yuusha no Nariagari",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/manga/3/115755.webp",
-          "large": "https://cdn.myanimelist.net/images/manga/3/115755l.webp"
+          "medium": "https://cdn.myanimelist.net/images/manga/3/115755.jpg",
+          "large": "https://cdn.myanimelist.net/images/manga/3/115755l.jpg"
         },
         "alternative_titles": {
           "synonyms": [],
@@ -21394,7 +21394,7 @@
         "num_chapters": 0,
         "start_date": "2021-03-05",
         "mean": 7.19,
-        "rank": 6788,
+        "rank": 6790,
         "popularity": 1082,
         "nsfw": "white",
         "media_type": "manhwa",
@@ -21444,7 +21444,7 @@
         "num_chapters": 0,
         "start_date": "2022-12-30",
         "mean": 7.83,
-        "rank": 1397,
+        "rank": 1396,
         "popularity": 486,
         "nsfw": "white",
         "media_type": "manhwa",
@@ -21514,8 +21514,8 @@
         "id": 168907,
         "title": "The Last Adventurer",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/manga/3/299926.webp",
-          "large": "https://cdn.myanimelist.net/images/manga/3/299926l.webp"
+          "medium": "https://cdn.myanimelist.net/images/manga/3/299926.jpg",
+          "large": "https://cdn.myanimelist.net/images/manga/3/299926l.jpg"
         },
         "alternative_titles": {
           "synonyms": [
@@ -21547,7 +21547,7 @@
         "start_date": "2024-03-30",
         "end_date": "2026-04-25",
         "mean": 7.01,
-        "rank": 9648,
+        "rank": 9652,
         "popularity": 2236,
         "nsfw": "white",
         "media_type": "manhwa",
@@ -21601,8 +21601,8 @@
         "num_chapters": 0,
         "start_date": "2024-12-28",
         "mean": 7.19,
-        "rank": 6812,
-        "popularity": 2577,
+        "rank": 6817,
+        "popularity": 2573,
         "nsfw": "white",
         "media_type": "manhwa",
         "status": "currently_publishing"
@@ -21622,8 +21622,8 @@
         "id": 147536,
         "title": "The Legendary Moonlight Sculptor",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/manga/1/261859.jpg",
-          "large": "https://cdn.myanimelist.net/images/manga/1/261859l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/manga/1/261859.webp",
+          "large": "https://cdn.myanimelist.net/images/manga/1/261859l.webp"
         },
         "alternative_titles": {
           "synonyms": [
@@ -21655,8 +21655,8 @@
         "start_date": "2015-02-16",
         "end_date": "2020-11-30",
         "mean": 7.48,
-        "rank": 3496,
-        "popularity": 2289,
+        "rank": 3498,
+        "popularity": 2287,
         "nsfw": "white",
         "media_type": "manhwa",
         "status": "on_hiatus"
@@ -21700,7 +21700,7 @@
         "num_chapters": 0,
         "start_date": "2021-12-23",
         "mean": 7.34,
-        "rank": 4890,
+        "rank": 4892,
         "popularity": 618,
         "nsfw": "white",
         "media_type": "manhwa",
@@ -21721,8 +21721,8 @@
         "id": 122663,
         "title": "Tower of God",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/manga/2/223694.jpg",
-          "large": "https://cdn.myanimelist.net/images/manga/2/223694l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/manga/2/223694.webp",
+          "large": "https://cdn.myanimelist.net/images/manga/2/223694l.webp"
         },
         "alternative_titles": {
           "synonyms": [
@@ -21773,5 +21773,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-18T10:58:12.922Z"
+  "lastUpdated": "2026-12-19T10:30:11.389Z"
 }
