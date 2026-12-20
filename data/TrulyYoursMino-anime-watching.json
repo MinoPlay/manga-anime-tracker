@@ -29,9 +29,9 @@
       "synopsis": "As tyranny engulfs the Clover Kingdom, Asta and the Magic Knights launch a desperate raid on the Spade Kingdom to rescue their squad captains from the Dark Triad. But their mission leads them into a brutal battle against forces beyond anything they’ve ever faced. Now, Asta must rise above impossible odds to protect his friends and honor the promise he made to Yuno.\n\n(Source: Crunchyroll)",
       "num_episodes": 0,
       "start_date": "2026-10-03",
-      "mean": 8.88,
-      "rank": 27,
-      "popularity": 1455,
+      "mean": 8.89,
+      "rank": 26,
+      "popularity": 1452,
       "nsfw": "white",
       "media_type": "tv",
       "status": "currently_airing",
@@ -91,7 +91,7 @@
       "end_date": "2025-08-01",
       "mean": 8.2,
       "rank": 450,
-      "popularity": 11806,
+      "popularity": 11814,
       "nsfw": "white",
       "media_type": "ona",
       "status": "finished_airing",
@@ -253,7 +253,7 @@
       "start_date": "2022-07-10",
       "end_date": "2022-07-10",
       "mean": 8.1,
-      "rank": 607,
+      "rank": 606,
       "popularity": 680,
       "nsfw": "white",
       "media_type": "tv_special",
@@ -307,7 +307,7 @@
       "start_date": "2023-10-06",
       "end_date": "2023-12-22",
       "mean": 7.21,
-      "rank": 3767,
+      "rank": 3766,
       "popularity": 650,
       "nsfw": "white",
       "media_type": "tv",
@@ -366,7 +366,7 @@
       "start_date": "2023-10-07",
       "end_date": "2023-12-23",
       "mean": 6.22,
-      "rank": 9898,
+      "rank": 9904,
       "popularity": 1229,
       "nsfw": "white",
       "media_type": "tv",
@@ -501,8 +501,8 @@
       "id": 56062,
       "title": "Naze Boku no Sekai wo Daremo Oboeteinai no ka?",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1664/144272.webp",
-        "large": "https://cdn.myanimelist.net/images/anime/1664/144272l.webp"
+        "medium": "https://cdn.myanimelist.net/images/anime/1664/144272.jpg",
+        "large": "https://cdn.myanimelist.net/images/anime/1664/144272l.jpg"
       },
       "alternative_titles": {
         "synonyms": [
@@ -531,7 +531,7 @@
       "start_date": "2024-07-13",
       "end_date": "2024-09-28",
       "mean": 6.22,
-      "rank": 9919,
+      "rank": 9923,
       "popularity": 1839,
       "nsfw": "white",
       "media_type": "tv",
@@ -579,8 +579,8 @@
       "num_episodes": 580,
       "start_date": "2021-07-16",
       "mean": 7.25,
-      "rank": 3524,
-      "popularity": 10405,
+      "rank": 3525,
+      "popularity": 10406,
       "nsfw": "white",
       "media_type": "ona",
       "status": "currently_airing",
@@ -592,57 +592,6 @@
       "num_episodes_watched": 329,
       "is_rewatching": false,
       "updated_at": "2024-09-15T14:10:28+00:00"
-    }
-  },
-  {
-    "node": {
-      "id": 61549,
-      "title": "Okiraku Ryoushu no Tanoshii Ryouchi Bouei: Seisankei Majutsu de Na mo Naki Mura wo Saikyou no Jousai Toshi ni",
-      "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1264/153908.jpg",
-        "large": "https://cdn.myanimelist.net/images/anime/1264/153908l.jpg"
-      },
-      "alternative_titles": {
-        "synonyms": [
-          "Easygoing Territory Defense by the Optimistic Lord: Production Magic Turns a Nameless Village into the Strongest Fortified City",
-          "Fun Territory Defense by the Optimistic Lord"
-        ],
-        "en": "Easygoing Territory Defense by the Optimistic Lord: Production Magic Turns a Nameless Village into the Strongest Fortified City",
-        "ja": "お気楽領主の楽しい領地防衛～生産系魔術で名もなき村を最強の城塞都市に～"
-      },
-      "genres": [
-        {
-          "id": 10,
-          "name": "Fantasy"
-        },
-        {
-          "id": 62,
-          "name": "Isekai"
-        },
-        {
-          "id": 72,
-          "name": "Reincarnation"
-        }
-      ],
-      "synopsis": "Van Nei Fertio started his journey earlier than most. Born the fourth son of a powerful noble family, the young prodigy discovers his inherent talents after recalling memories of a past life. Yet the promise of his early brilliance vanishes when he manifests Production Magic: an ability deemed useless within a household that values power in battle above all else. To cover up this humiliation, he is banished away to oversee a remote, struggling territory.\n\nVan's unique power comes with its advantages, however, and a gift he once thought disgraceful instead presents itself to him as an opportunity. With an outlook shaped by experiences beyond his years and a skill suited more to creation than combat, Van begins steadily developing his land. Supported by a small retinue, he approaches governance less as punishment and more as a chance to build something of his own.\n\nAs the neglected village slowly changes under his direction, Van must navigate the realities of territorial management. He sets forth hoping to prove that a territory built through production and foresight may stand stronger than one forged solely through force.\n\n[Written by MAL Rewrite]",
-      "num_episodes": 12,
-      "start_date": "2026-01-10",
-      "end_date": "2026-03-28",
-      "mean": 6.78,
-      "rank": 6284,
-      "popularity": 2540,
-      "nsfw": "white",
-      "media_type": "tv",
-      "status": "finished_airing",
-      "average_episode_duration": 1420
-    },
-    "list_status": {
-      "status": "watching",
-      "score": 0,
-      "num_episodes_watched": 10,
-      "is_rewatching": false,
-      "updated_at": "2026-03-12T19:39:40+00:00",
-      "start_date": "2026-03-12"
     }
   },
   {
@@ -789,7 +738,7 @@
       "end_date": "2026-04-23",
       "mean": 8.26,
       "rank": 383,
-      "popularity": 8057,
+      "popularity": 8060,
       "nsfw": "white",
       "media_type": "ona",
       "status": "finished_airing",
@@ -845,7 +794,7 @@
       "start_date": "2023-12-14",
       "end_date": "2024-05-30",
       "mean": 7.62,
-      "rank": 1752,
+      "rank": 1751,
       "popularity": 12349,
       "nsfw": "white",
       "media_type": "ona",
@@ -865,8 +814,8 @@
       "id": 48736,
       "title": "Sono Bisque Doll wa Koi wo Suru",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1179/119897.jpg",
-        "large": "https://cdn.myanimelist.net/images/anime/1179/119897l.jpg"
+        "medium": "https://cdn.myanimelist.net/images/anime/1179/119897.webp",
+        "large": "https://cdn.myanimelist.net/images/anime/1179/119897l.webp"
       },
       "alternative_titles": {
         "synonyms": [
@@ -899,7 +848,7 @@
       "start_date": "2022-01-09",
       "end_date": "2022-03-27",
       "mean": 8.11,
-      "rank": 601,
+      "rank": 600,
       "popularity": 112,
       "nsfw": "white",
       "media_type": "tv",
@@ -955,7 +904,7 @@
       "start_date": "2022-10-01",
       "end_date": "2022-12-24",
       "mean": 8.19,
-      "rank": 475,
+      "rank": 474,
       "popularity": 150,
       "nsfw": "white",
       "media_type": "tv",
@@ -1009,9 +958,9 @@
       "num_episodes": 12,
       "start_date": "2026-01-10",
       "end_date": "2026-03-28",
-      "mean": 6.43,
-      "rank": 8632,
-      "popularity": 3542,
+      "mean": 6.42,
+      "rank": 8713,
+      "popularity": 3540,
       "nsfw": "white",
       "media_type": "tv",
       "status": "finished_airing",
@@ -1076,8 +1025,8 @@
       "id": 59741,
       "title": "Tsuihou sareta Tensei Juukishi wa Game Chishiki de Musou suru",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1322/158711.jpg",
-        "large": "https://cdn.myanimelist.net/images/anime/1322/158711l.jpg"
+        "medium": "https://cdn.myanimelist.net/images/anime/1322/158711.webp",
+        "large": "https://cdn.myanimelist.net/images/anime/1322/158711l.webp"
       },
       "alternative_titles": {
         "synonyms": [
@@ -1113,7 +1062,7 @@
       "start_date": "2026-07-03",
       "end_date": "2026-12-25",
       "mean": 6.8,
-      "rank": 6172,
+      "rank": 6174,
       "popularity": 2206,
       "nsfw": "white",
       "media_type": "tv",
@@ -1173,7 +1122,7 @@
       "start_date": "2023-10-03",
       "mean": 8.32,
       "rank": 320,
-      "popularity": 8711,
+      "popularity": 8712,
       "nsfw": "white",
       "media_type": "ona",
       "status": "currently_airing",
@@ -1228,8 +1177,8 @@
       "start_date": "2022-08-16",
       "end_date": "2024-10-01",
       "mean": 7.29,
-      "rank": 3302,
-      "popularity": 11758,
+      "rank": 3303,
+      "popularity": 11762,
       "nsfw": "white",
       "media_type": "ona",
       "status": "finished_airing",
@@ -1286,7 +1235,7 @@
       "start_date": "2021-04-23",
       "mean": 7.85,
       "rank": 1074,
-      "popularity": 6348,
+      "popularity": 6346,
       "nsfw": "white",
       "media_type": "ona",
       "status": "currently_airing",
@@ -1343,8 +1292,8 @@
       "num_episodes": 776,
       "start_date": "2020-03-08",
       "mean": 7.59,
-      "rank": 1875,
-      "popularity": 8581,
+      "rank": 1876,
+      "popularity": 8584,
       "nsfw": "white",
       "media_type": "ona",
       "status": "currently_airing",
@@ -1399,8 +1348,8 @@
       "num_episodes": 180,
       "start_date": "2023-09-25",
       "mean": 8.48,
-      "rank": 182,
-      "popularity": 6574,
+      "rank": 181,
+      "popularity": 6572,
       "nsfw": "white",
       "media_type": "ona",
       "status": "currently_airing",
@@ -1456,8 +1405,8 @@
       "start_date": "2023-09-24",
       "end_date": "2026-05-24",
       "mean": 7.29,
-      "rank": 3303,
-      "popularity": 12225,
+      "rank": 3304,
+      "popularity": 12232,
       "nsfw": "white",
       "media_type": "ona",
       "status": "finished_airing",
@@ -1520,7 +1469,7 @@
       "end_date": "2025-07-22",
       "mean": 8.28,
       "rank": 366,
-      "popularity": 9803,
+      "popularity": 9801,
       "nsfw": "white",
       "media_type": "ona",
       "status": "finished_airing",
@@ -1568,8 +1517,8 @@
       "start_date": "2026-01-04",
       "end_date": "2026-03-22",
       "mean": 6.66,
-      "rank": 7114,
-      "popularity": 1723,
+      "rank": 7119,
+      "popularity": 1722,
       "nsfw": "white",
       "media_type": "tv",
       "status": "finished_airing",
