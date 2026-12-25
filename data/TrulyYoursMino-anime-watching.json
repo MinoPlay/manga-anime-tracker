@@ -32,7 +32,7 @@
       "end_date": "2026-12-26",
       "mean": 8.9,
       "rank": 23,
-      "popularity": 1437,
+      "popularity": 1433,
       "nsfw": "white",
       "media_type": "tv",
       "status": "currently_airing",
@@ -92,7 +92,7 @@
       "end_date": "2025-08-01",
       "mean": 8.2,
       "rank": 450,
-      "popularity": 11813,
+      "popularity": 11810,
       "nsfw": "white",
       "media_type": "ona",
       "status": "finished_airing",
@@ -147,7 +147,7 @@
       "start_date": "2023-06-24",
       "mean": 8.02,
       "rank": 741,
-      "popularity": 8265,
+      "popularity": 8264,
       "nsfw": "white",
       "media_type": "ona",
       "status": "currently_airing",
@@ -207,8 +207,8 @@
       "start_date": "2022-07-31",
       "end_date": "2026-11-15",
       "mean": 8.52,
-      "rank": 149,
-      "popularity": 6683,
+      "rank": 150,
+      "popularity": 6684,
       "nsfw": "white",
       "media_type": "ona",
       "status": "finished_airing",
@@ -254,7 +254,7 @@
       "start_date": "2022-07-10",
       "end_date": "2022-07-10",
       "mean": 8.1,
-      "rank": 607,
+      "rank": 608,
       "popularity": 680,
       "nsfw": "white",
       "media_type": "tv_special",
@@ -275,8 +275,8 @@
       "id": 47160,
       "title": "Goblin Slayer II",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1100/138338.jpg",
-        "large": "https://cdn.myanimelist.net/images/anime/1100/138338l.jpg"
+        "medium": "https://cdn.myanimelist.net/images/anime/1100/138338.webp",
+        "large": "https://cdn.myanimelist.net/images/anime/1100/138338l.webp"
       },
       "alternative_titles": {
         "synonyms": [
@@ -308,7 +308,7 @@
       "start_date": "2023-10-06",
       "end_date": "2023-12-22",
       "mean": 7.21,
-      "rank": 3767,
+      "rank": 3766,
       "popularity": 650,
       "nsfw": "white",
       "media_type": "tv",
@@ -328,8 +328,8 @@
       "id": 54362,
       "title": "Hametsu no Oukoku",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1610/138189.jpg",
-        "large": "https://cdn.myanimelist.net/images/anime/1610/138189l.jpg"
+        "medium": "https://cdn.myanimelist.net/images/anime/1610/138189.webp",
+        "large": "https://cdn.myanimelist.net/images/anime/1610/138189l.webp"
       },
       "alternative_titles": {
         "synonyms": [],
@@ -367,7 +367,7 @@
       "start_date": "2023-10-07",
       "end_date": "2023-12-23",
       "mean": 6.22,
-      "rank": 9911,
+      "rank": 9905,
       "popularity": 1228,
       "nsfw": "white",
       "media_type": "tv",
@@ -426,8 +426,8 @@
       "start_date": "2020-10-04",
       "end_date": "2020-12-20",
       "mean": 6.95,
-      "rank": 5219,
-      "popularity": 1112,
+      "rank": 5221,
+      "popularity": 1113,
       "nsfw": "white",
       "media_type": "tv",
       "status": "finished_airing",
@@ -447,8 +447,8 @@
       "id": 58514,
       "title": "Kusuriya no Hitorigoto 2nd Season",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1025/147458.webp",
-        "large": "https://cdn.myanimelist.net/images/anime/1025/147458l.webp"
+        "medium": "https://cdn.myanimelist.net/images/anime/1025/147458.jpg",
+        "large": "https://cdn.myanimelist.net/images/anime/1025/147458l.jpg"
       },
       "alternative_titles": {
         "synonyms": [
@@ -532,7 +532,7 @@
       "start_date": "2024-07-13",
       "end_date": "2024-09-28",
       "mean": 6.22,
-      "rank": 9929,
+      "rank": 9925,
       "popularity": 1839,
       "nsfw": "white",
       "media_type": "tv",
@@ -580,8 +580,8 @@
       "num_episodes": 580,
       "start_date": "2021-07-16",
       "mean": 7.25,
-      "rank": 3525,
-      "popularity": 10415,
+      "rank": 3524,
+      "popularity": 10418,
       "nsfw": "white",
       "media_type": "ona",
       "status": "currently_airing",
@@ -631,7 +631,7 @@
       "start_date": "2022-07-05",
       "end_date": "2022-09-27",
       "mean": 8.05,
-      "rank": 694,
+      "rank": 693,
       "popularity": 384,
       "nsfw": "white",
       "media_type": "tv",
@@ -689,7 +689,7 @@
       "start_date": "2022-04-05",
       "end_date": "2022-06-21",
       "mean": 8.08,
-      "rank": 648,
+      "rank": 649,
       "popularity": 866,
       "nsfw": "white",
       "media_type": "tv",
@@ -739,7 +739,7 @@
       "end_date": "2026-04-23",
       "mean": 8.26,
       "rank": 383,
-      "popularity": 8067,
+      "popularity": 8070,
       "nsfw": "white",
       "media_type": "ona",
       "status": "finished_airing",
@@ -794,9 +794,9 @@
       "num_episodes": 26,
       "start_date": "2023-12-14",
       "end_date": "2024-05-30",
-      "mean": 7.62,
-      "rank": 1753,
-      "popularity": 12359,
+      "mean": 7.61,
+      "rank": 1786,
+      "popularity": 12360,
       "nsfw": "white",
       "media_type": "ona",
       "status": "finished_airing",
@@ -815,8 +815,8 @@
       "id": 48736,
       "title": "Sono Bisque Doll wa Koi wo Suru",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1179/119897.webp",
-        "large": "https://cdn.myanimelist.net/images/anime/1179/119897l.webp"
+        "medium": "https://cdn.myanimelist.net/images/anime/1179/119897.jpg",
+        "large": "https://cdn.myanimelist.net/images/anime/1179/119897l.jpg"
       },
       "alternative_titles": {
         "synonyms": [
@@ -870,8 +870,8 @@
       "id": 50602,
       "title": "Spy x Family Part 2",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1111/127508.webp",
-        "large": "https://cdn.myanimelist.net/images/anime/1111/127508l.webp"
+        "medium": "https://cdn.myanimelist.net/images/anime/1111/127508.jpg",
+        "large": "https://cdn.myanimelist.net/images/anime/1111/127508l.jpg"
       },
       "alternative_titles": {
         "synonyms": [],
@@ -960,8 +960,8 @@
       "start_date": "2026-01-10",
       "end_date": "2026-03-28",
       "mean": 6.43,
-      "rank": 8639,
-      "popularity": 3542,
+      "rank": 8638,
+      "popularity": 3539,
       "nsfw": "white",
       "media_type": "tv",
       "status": "finished_airing",
@@ -1062,12 +1062,12 @@
       "num_episodes": 26,
       "start_date": "2026-07-03",
       "end_date": "2026-12-25",
-      "mean": 6.8,
-      "rank": 6184,
-      "popularity": 2195,
+      "mean": 6.98,
+      "rank": 5095,
+      "popularity": 2161,
       "nsfw": "white",
       "media_type": "tv",
-      "status": "currently_airing",
+      "status": "finished_airing",
       "average_episode_duration": 1420
     },
     "list_status": {
@@ -1123,7 +1123,7 @@
       "start_date": "2023-10-03",
       "mean": 8.33,
       "rank": 302,
-      "popularity": 8719,
+      "popularity": 8720,
       "nsfw": "white",
       "media_type": "ona",
       "status": "currently_airing",
@@ -1178,7 +1178,7 @@
       "start_date": "2022-08-16",
       "end_date": "2024-10-01",
       "mean": 7.28,
-      "rank": 3351,
+      "rank": 3352,
       "popularity": 11767,
       "nsfw": "white",
       "media_type": "ona",
@@ -1199,8 +1199,8 @@
       "id": 47405,
       "title": "Wanmei Shijie",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1809/153679.jpg",
-        "large": "https://cdn.myanimelist.net/images/anime/1809/153679l.jpg"
+        "medium": "https://cdn.myanimelist.net/images/anime/1809/153679.webp",
+        "large": "https://cdn.myanimelist.net/images/anime/1809/153679l.webp"
       },
       "alternative_titles": {
         "synonyms": [
@@ -1293,8 +1293,8 @@
       "num_episodes": 776,
       "start_date": "2020-03-08",
       "mean": 7.59,
-      "rank": 1875,
-      "popularity": 8591,
+      "rank": 1874,
+      "popularity": 8597,
       "nsfw": "white",
       "media_type": "ona",
       "status": "currently_airing",
@@ -1348,9 +1348,9 @@
       "synopsis": "Wang Lin is a very smart boy with loving parents. Although he and his parents are shunned by the rest of their relatives, his parents have always held high hopes that he will one day achieve greatness. One day, Wang Lin suddenly gained the chance to walk the path of an immortal but found that he only had mediocre talent at best. Watch Wang Lin as he breaks through his lack of talent and walks the path towards becoming a real immortal!\n\n(Source: Xian Ni Wiki)",
       "num_episodes": 180,
       "start_date": "2023-09-25",
-      "mean": 8.48,
-      "rank": 181,
-      "popularity": 6565,
+      "mean": 8.47,
+      "rank": 183,
+      "popularity": 6564,
       "nsfw": "white",
       "media_type": "ona",
       "status": "currently_airing",
@@ -1406,8 +1406,8 @@
       "start_date": "2023-09-24",
       "end_date": "2026-05-24",
       "mean": 7.29,
-      "rank": 3308,
-      "popularity": 12241,
+      "rank": 3310,
+      "popularity": 12238,
       "nsfw": "white",
       "media_type": "ona",
       "status": "finished_airing",
