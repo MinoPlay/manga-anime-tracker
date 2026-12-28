@@ -30,9 +30,9 @@
       "num_episodes": 13,
       "start_date": "2026-10-03",
       "end_date": "2026-12-26",
-      "mean": 8.93,
-      "rank": 18,
-      "popularity": 1418,
+      "mean": 8.91,
+      "rank": 23,
+      "popularity": 1406,
       "nsfw": "white",
       "media_type": "tv",
       "status": "finished_airing",
@@ -44,66 +44,6 @@
       "num_episodes_watched": 2,
       "is_rewatching": false,
       "updated_at": "2026-12-02T13:16:43+00:00"
-    }
-  },
-  {
-    "node": {
-      "id": 60420,
-      "title": "Cang Yuan Tu 2",
-      "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1403/155838.jpg",
-        "large": "https://cdn.myanimelist.net/images/anime/1403/155838l.jpg"
-      },
-      "alternative_titles": {
-        "synonyms": [
-          "Cang Yuan Tu 2nd Season",
-          "The Demon Hunter 2nd Season",
-          "沧元图 第二季",
-          "Azure Legacy 2nd Season"
-        ],
-        "en": "The Demon Hunter 2",
-        "ja": "沧元图2"
-      },
-      "genres": [
-        {
-          "id": 1,
-          "name": "Action"
-        },
-        {
-          "id": 2,
-          "name": "Adventure"
-        },
-        {
-          "id": 10,
-          "name": "Fantasy"
-        },
-        {
-          "id": 13,
-          "name": "Historical"
-        },
-        {
-          "id": 17,
-          "name": "Martial Arts"
-        }
-      ],
-      "synopsis": "Second season of Cang Yuan Tu.",
-      "num_episodes": 36,
-      "start_date": "2024-12-06",
-      "end_date": "2025-08-01",
-      "mean": 8.2,
-      "rank": 450,
-      "popularity": 11814,
-      "nsfw": "white",
-      "media_type": "ona",
-      "status": "finished_airing",
-      "average_episode_duration": 1304
-    },
-    "list_status": {
-      "status": "watching",
-      "score": 0,
-      "num_episodes_watched": 15,
-      "is_rewatching": false,
-      "updated_at": "2025-03-16T11:01:13+00:00"
     }
   },
   {
@@ -147,7 +87,7 @@
       "start_date": "2023-06-24",
       "mean": 8.02,
       "rank": 741,
-      "popularity": 8269,
+      "popularity": 8270,
       "nsfw": "white",
       "media_type": "ona",
       "status": "currently_airing",
@@ -227,8 +167,8 @@
       "id": 50612,
       "title": "Dr. Stone: Ryuusui",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1071/124921.webp",
-        "large": "https://cdn.myanimelist.net/images/anime/1071/124921l.webp"
+        "medium": "https://cdn.myanimelist.net/images/anime/1071/124921.jpg",
+        "large": "https://cdn.myanimelist.net/images/anime/1071/124921l.jpg"
       },
       "alternative_titles": {
         "synonyms": [],
@@ -255,7 +195,7 @@
       "end_date": "2022-07-10",
       "mean": 8.1,
       "rank": 607,
-      "popularity": 680,
+      "popularity": 679,
       "nsfw": "white",
       "media_type": "tv_special",
       "status": "finished_airing",
@@ -308,7 +248,7 @@
       "start_date": "2023-10-06",
       "end_date": "2023-12-22",
       "mean": 7.21,
-      "rank": 3764,
+      "rank": 3766,
       "popularity": 650,
       "nsfw": "white",
       "media_type": "tv",
@@ -367,7 +307,7 @@
       "start_date": "2023-10-07",
       "end_date": "2023-12-23",
       "mean": 6.22,
-      "rank": 9911,
+      "rank": 9912,
       "popularity": 1228,
       "nsfw": "white",
       "media_type": "tv",
@@ -447,8 +387,8 @@
       "id": 58514,
       "title": "Kusuriya no Hitorigoto 2nd Season",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1025/147458.jpg",
-        "large": "https://cdn.myanimelist.net/images/anime/1025/147458l.jpg"
+        "medium": "https://cdn.myanimelist.net/images/anime/1025/147458.webp",
+        "large": "https://cdn.myanimelist.net/images/anime/1025/147458l.webp"
       },
       "alternative_titles": {
         "synonyms": [
@@ -502,8 +442,8 @@
       "id": 56062,
       "title": "Naze Boku no Sekai wo Daremo Oboeteinai no ka?",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1664/144272.webp",
-        "large": "https://cdn.myanimelist.net/images/anime/1664/144272l.webp"
+        "medium": "https://cdn.myanimelist.net/images/anime/1664/144272.jpg",
+        "large": "https://cdn.myanimelist.net/images/anime/1664/144272l.jpg"
       },
       "alternative_titles": {
         "synonyms": [
@@ -532,8 +472,8 @@
       "start_date": "2024-07-13",
       "end_date": "2024-09-28",
       "mean": 6.22,
-      "rank": 9930,
-      "popularity": 1839,
+      "rank": 9932,
+      "popularity": 1838,
       "nsfw": "white",
       "media_type": "tv",
       "status": "finished_airing",
@@ -580,8 +520,8 @@
       "num_episodes": 580,
       "start_date": "2021-07-16",
       "mean": 7.25,
-      "rank": 3524,
-      "popularity": 10423,
+      "rank": 3525,
+      "popularity": 10428,
       "nsfw": "white",
       "media_type": "ona",
       "status": "currently_airing",
@@ -600,8 +540,8 @@
       "id": 48895,
       "title": "Overlord IV",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1530/120110.jpg",
-        "large": "https://cdn.myanimelist.net/images/anime/1530/120110l.jpg"
+        "medium": "https://cdn.myanimelist.net/images/anime/1530/120110.webp",
+        "large": "https://cdn.myanimelist.net/images/anime/1530/120110l.webp"
       },
       "alternative_titles": {
         "synonyms": [],
@@ -631,7 +571,7 @@
       "start_date": "2022-07-05",
       "end_date": "2022-09-27",
       "mean": 8.05,
-      "rank": 695,
+      "rank": 694,
       "popularity": 384,
       "nsfw": "white",
       "media_type": "tv",
@@ -689,7 +629,7 @@
       "start_date": "2022-04-05",
       "end_date": "2022-06-21",
       "mean": 8.08,
-      "rank": 649,
+      "rank": 650,
       "popularity": 866,
       "nsfw": "white",
       "media_type": "tv",
@@ -738,8 +678,8 @@
       "start_date": "2022-11-10",
       "end_date": "2026-04-23",
       "mean": 8.26,
-      "rank": 384,
-      "popularity": 8072,
+      "rank": 385,
+      "popularity": 8074,
       "nsfw": "white",
       "media_type": "ona",
       "status": "finished_airing",
@@ -795,8 +735,8 @@
       "start_date": "2023-12-14",
       "end_date": "2024-05-30",
       "mean": 7.61,
-      "rank": 1784,
-      "popularity": 12363,
+      "rank": 1785,
+      "popularity": 12362,
       "nsfw": "white",
       "media_type": "ona",
       "status": "finished_airing",
@@ -815,8 +755,8 @@
       "id": 48736,
       "title": "Sono Bisque Doll wa Koi wo Suru",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1179/119897.jpg",
-        "large": "https://cdn.myanimelist.net/images/anime/1179/119897l.jpg"
+        "medium": "https://cdn.myanimelist.net/images/anime/1179/119897.webp",
+        "large": "https://cdn.myanimelist.net/images/anime/1179/119897l.webp"
       },
       "alternative_titles": {
         "synonyms": [
@@ -849,7 +789,7 @@
       "start_date": "2022-01-09",
       "end_date": "2022-03-27",
       "mean": 8.11,
-      "rank": 603,
+      "rank": 602,
       "popularity": 112,
       "nsfw": "white",
       "media_type": "tv",
@@ -870,8 +810,8 @@
       "id": 50602,
       "title": "Spy x Family Part 2",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1111/127508.webp",
-        "large": "https://cdn.myanimelist.net/images/anime/1111/127508l.webp"
+        "medium": "https://cdn.myanimelist.net/images/anime/1111/127508.jpg",
+        "large": "https://cdn.myanimelist.net/images/anime/1111/127508l.jpg"
       },
       "alternative_titles": {
         "synonyms": [],
@@ -905,7 +845,7 @@
       "start_date": "2022-10-01",
       "end_date": "2022-12-24",
       "mean": 8.19,
-      "rank": 474,
+      "rank": 475,
       "popularity": 150,
       "nsfw": "white",
       "media_type": "tv",
@@ -925,8 +865,8 @@
       "id": 61207,
       "title": "Tensei shitara Dragon no Tamago datta",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1250/156107.webp",
-        "large": "https://cdn.myanimelist.net/images/anime/1250/156107l.webp"
+        "medium": "https://cdn.myanimelist.net/images/anime/1250/156107.jpg",
+        "large": "https://cdn.myanimelist.net/images/anime/1250/156107l.jpg"
       },
       "alternative_titles": {
         "synonyms": [],
@@ -981,8 +921,8 @@
       "id": 51553,
       "title": "Tongari Boushi no Atelier",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1726/155542.webp",
-        "large": "https://cdn.myanimelist.net/images/anime/1726/155542l.webp"
+        "medium": "https://cdn.myanimelist.net/images/anime/1726/155542.jpg",
+        "large": "https://cdn.myanimelist.net/images/anime/1726/155542l.jpg"
       },
       "alternative_titles": {
         "synonyms": [
@@ -1007,7 +947,7 @@
       "end_date": "2026-06-29",
       "mean": 8.46,
       "rank": 188,
-      "popularity": 556,
+      "popularity": 555,
       "nsfw": "white",
       "media_type": "tv",
       "status": "finished_airing",
@@ -1063,8 +1003,8 @@
       "start_date": "2026-07-03",
       "end_date": "2026-12-25",
       "mean": 7,
-      "rank": 4996,
-      "popularity": 2128,
+      "rank": 4999,
+      "popularity": 2122,
       "nsfw": "white",
       "media_type": "tv",
       "status": "finished_airing",
@@ -1122,8 +1062,8 @@
       "num_episodes": 175,
       "start_date": "2023-10-03",
       "mean": 8.33,
-      "rank": 303,
-      "popularity": 8722,
+      "rank": 302,
+      "popularity": 8721,
       "nsfw": "white",
       "media_type": "ona",
       "status": "currently_airing",
@@ -1143,8 +1083,8 @@
       "id": 52765,
       "title": "Wan Jie Du Zun 2nd Season",
       "main_picture": {
-        "medium": "https://cdn.myanimelist.net/images/anime/1937/127040.webp",
-        "large": "https://cdn.myanimelist.net/images/anime/1937/127040l.webp"
+        "medium": "https://cdn.myanimelist.net/images/anime/1937/127040.jpg",
+        "large": "https://cdn.myanimelist.net/images/anime/1937/127040l.jpg"
       },
       "alternative_titles": {
         "synonyms": [],
@@ -1178,8 +1118,8 @@
       "start_date": "2022-08-16",
       "end_date": "2024-10-01",
       "mean": 7.28,
-      "rank": 3350,
-      "popularity": 11775,
+      "rank": 3351,
+      "popularity": 11779,
       "nsfw": "white",
       "media_type": "ona",
       "status": "finished_airing",
@@ -1294,7 +1234,7 @@
       "start_date": "2020-03-08",
       "mean": 7.59,
       "rank": 1876,
-      "popularity": 8601,
+      "popularity": 8603,
       "nsfw": "white",
       "media_type": "ona",
       "status": "currently_airing",
@@ -1350,7 +1290,7 @@
       "start_date": "2023-09-25",
       "mean": 8.48,
       "rank": 181,
-      "popularity": 6563,
+      "popularity": 6564,
       "nsfw": "white",
       "media_type": "ona",
       "status": "currently_airing",
@@ -1406,7 +1346,7 @@
       "start_date": "2023-09-24",
       "end_date": "2026-05-24",
       "mean": 7.29,
-      "rank": 3307,
+      "rank": 3309,
       "popularity": 12243,
       "nsfw": "white",
       "media_type": "ona",
@@ -1470,7 +1410,7 @@
       "end_date": "2025-07-22",
       "mean": 8.28,
       "rank": 364,
-      "popularity": 9804,
+      "popularity": 9802,
       "nsfw": "white",
       "media_type": "ona",
       "status": "finished_airing",
