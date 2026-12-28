@@ -1,0 +1,51 @@
+[
+  {
+    "node": {
+      "id": 179629,
+      "title": "Island of Stars and Chains",
+      "main_picture": {
+        "medium": "https://cdn.myanimelist.net/images/manga/2/320375.jpg",
+        "large": "https://cdn.myanimelist.net/images/manga/2/320375l.jpg"
+      },
+      "alternative_titles": {
+        "synonyms": [
+          "The Island Where Stars and Chains Rise",
+          "Byeol-gwa Saseur-i Tteuneun Seom"
+        ],
+        "en": "Island of Stars and Chains",
+        "ja": "별과 사슬이 뜨는 섬"
+      },
+      "genres": [
+        {
+          "id": 1,
+          "name": "Action"
+        },
+        {
+          "id": 10,
+          "name": "Fantasy"
+        },
+        {
+          "id": 83,
+          "name": "Urban Fantasy"
+        }
+      ],
+      "synopsis": "The bond of family can be a star that guides us in the night, or a chain that drags us down. For aspiring hunter Seunghyeon Gi, both are true. He dreams of becoming a legendary hunter like his father, despite his bitterness at his family's preoccupation with his comatose sister, Sohyeon. Everything changes when Sohyeon suddenly regains consciousness and reveals herself as a \"Homecomer,\" possessing powerful abilities from transmigrating to another world while comatose. Seunghyeon realizes that if he wants to protect his sister, he'll need to grow stronger, and there's no better place than the Seonghan Academy for the Gifted...\n\n(Source: Webtoon Entertainment)",
+      "num_chapters": 0,
+      "start_date": "2025-03-04",
+      "mean": 6.81,
+      "rank": 13120,
+      "popularity": 13518,
+      "nsfw": "white",
+      "media_type": "manhwa",
+      "status": "currently_publishing"
+    },
+    "list_status": {
+      "status": "dropped",
+      "is_rereading": false,
+      "num_volumes_read": 0,
+      "num_chapters_read": 5,
+      "score": 0,
+      "updated_at": "2026-12-28T11:00:28+00:00"
+    }
+  }
+]
